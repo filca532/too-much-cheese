@@ -1,0 +1,22 @@
+extends SceneTree
+
+func _initialize() -> void:
+	var bag := Inventory.new()
+	var wallet := Wallet.new()
+	var market := Market.new()
+	var raw: CheeseProduct = preload("res://data/raw.tres")
+	assert(market.sell(bag, wallet) == 0)
+	assert(bag.deposit(raw, -1) == 0)
+	assert(bag.deposit(raw, 4997) == 4997)
+	assert(bag.deposit(raw, 250) == 3)
+	assert(bag.deposit(raw, 250) == 0)
+	assert(market.sell(bag, wallet) == 500)
+	assert(market.sell(bag, wallet) == 0)
+	bag.deposit(raw, 5)
+	assert(market.sell(bag, wallet) == 1)
+	assert(bag.grams == 0 and wallet.cents == 501)
+	bag.free()
+	wallet.free()
+	market.free()
+	print("PASS economy")
+	quit()
