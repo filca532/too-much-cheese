@@ -4,4 +4,4 @@
 
 [resource]
 script = ExtResource("1")
-cents_per_kg = 100
+cents_per_kg = 1000

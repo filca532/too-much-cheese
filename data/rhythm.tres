@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Upgrade" format=3]
+
+[ext_resource type="Script" path="res://data/upgrade.gd" id="1"]
+[ext_resource type="Texture2D" path="res://data/icons/star.svg" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "rhythm"
+title = "Ritmo perfecto"
+description = "Combina extracciones rápidas con lotes grandes."
+icon = ExtResource("2")
+category = "Agilidad"
+position = Vector2(145, 680)
+base_cents = 55000
+dependencies = ["artisan"]
+modifiers = {"rate_pct":35,"batch_g":100}
+special = true

@@ -1,0 +1,15 @@
+extends RefCounted
+
+const CHEESE := Color("#f5c64d")
+const OCHRE := Color("#d88b32")
+const GRASS := Color("#a8bd69")
+const MEADOW := Color("#728b50")
+const SKY := Color("#a6c9df")
+const CLOUD := Color("#fff3d9")
+const WOOD := Color("#a97950")
+const EARTH := Color("#d8b18b")
+const INK := Color("#302b26")
+const CREAM := Color("#fff1d8")
+const PINE := Color("#28665a")
+const RED := Color("#bc493a")
+const STEEL := Color("#c2d6d3")

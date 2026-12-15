@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Upgrade" format=3]
+
+[ext_resource type="Script" path="res://data/upgrade.gd" id="1"]
+[ext_resource type="Texture2D" path="res://data/icons/speed.svg" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "swift"
+title = "Sin pausa"
+description = "Encadena extracciones más deprisa."
+icon = ExtResource("2")
+category = "Agilidad"
+position = Vector2(145, 272)
+base_cents = 920
+dependencies = ["tempo"]
+modifiers = {"rate_pct":30}
+special = false

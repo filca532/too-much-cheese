@@ -1,0 +1,177 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://data/catalog.gd" id="catalog"]
+[ext_resource type="Script" path="res://data/upgrade.gd" id="skill"]
+[ext_resource type="Texture2D" path="res://data/icons/power.svg" id="power"]
+[ext_resource type="Texture2D" path="res://data/icons/reach.svg" id="reach"]
+[ext_resource type="Texture2D" path="res://data/icons/knife.svg" id="knife"]
+[ext_resource type="Texture2D" path="res://data/icons/bag.svg" id="bag"]
+[ext_resource type="Texture2D" path="res://data/icons/move.svg" id="move"]
+[ext_resource type="Texture2D" path="res://data/icons/discount.svg" id="discount"]
+[ext_resource type="Texture2D" path="res://data/icons/grater.svg" id="grater"]
+[ext_resource type="Texture2D" path="res://data/icons/clock.svg" id="clock"]
+[ext_resource type="Texture2D" path="res://data/icons/sale.svg" id="sale"]
+[ext_resource type="Texture2D" path="res://data/icons/cheese.svg" id="cheese"]
+[ext_resource type="Texture2D" path="res://data/icons/star.svg" id="star"]
+
+[sub_resource type="Resource" id="cumbre_grip"]
+script = ExtResource("skill")
+id = "cumbre_grip"
+title = "Pulso de montaña"
+description = "Arranca porciones mayores con las manos y el cuchillo."
+icon = ExtResource("power")
+category = "Fuerza"
+position = Vector2(-330, 3808)
+base_cents = 1247000
+dependencies = ["comarca_master"]
+modifiers = {"power_pct":90}
+
+[sub_resource type="Resource" id="cumbre_reach"]
+script = ExtResource("skill")
+id = "cumbre_reach"
+title = "Última cavidad"
+description = "Llega más lejos al extraer queso con ambas herramientas."
+icon = ExtResource("reach")
+category = "Fuerza"
+position = Vector2(-330, 3968)
+base_cents = 1742000
+dependencies = ["cumbre_grip"]
+modifiers = {"reach_m":0.2}
+
+[sub_resource type="Resource" id="cumbre_blade"]
+script = ExtResource("skill")
+id = "cumbre_blade"
+title = "Corte de cantera"
+description = "Extrae más masa y profundiza el corte del cuchillo."
+icon = ExtResource("knife")
+category = "Fuerza"
+position = Vector2(-330, 4128)
+base_cents = 2416000
+dependencies = ["cumbre_reach"]
+modifiers = {"depth_pct":10,"power_pct":25}
+
+[sub_resource type="Resource" id="cumbre_bag"]
+script = ExtResource("skill")
+id = "cumbre_bag"
+title = "Carga de montaña"
+description = "Aumenta la capacidad compartida de la mochila."
+icon = ExtResource("bag")
+category = "Transporte"
+position = Vector2(-110, 3808)
+base_cents = 1287000
+dependencies = ["comarca_master"]
+modifiers = {"capacity_g":5000}
+
+[sub_resource type="Resource" id="cumbre_walk"]
+script = ExtResource("skill")
+id = "cumbre_walk"
+title = "Marcha libre"
+description = "Avanza mientras mantienes R para cortar o rallar. La velocidad se calcula sobre la marcha normal."
+icon = ExtResource("move")
+category = "Transporte"
+position = Vector2(-110, 3968)
+base_cents = 1683000
+dependencies = ["cumbre_bag"]
+modifiers = {"work_move_pct":20}
+
+[sub_resource type="Resource" id="cumbre_counter"]
+script = ExtResource("skill")
+id = "cumbre_counter"
+title = "Entrega a distancia"
+description = "Vende y abre los puestos desde más lejos."
+icon = ExtResource("discount")
+category = "Transporte"
+position = Vector2(-110, 4128)
+base_cents = 2257000
+dependencies = ["cumbre_walk"]
+modifiers = {"counter_m":0.25}
+
+[sub_resource type="Resource" id="cumbre_cut"]
+script = ExtResource("skill")
+id = "cumbre_cut"
+title = "Corte magistral"
+description = "Acorta el tiempo de cada lote de corte."
+icon = ExtResource("knife")
+category = "Agilidad"
+position = Vector2(110, 3808)
+base_cents = 1188000
+dependencies = ["comarca_master"]
+modifiers = {"cut_pct":25}
+
+[sub_resource type="Resource" id="cumbre_grate"]
+script = ExtResource("skill")
+id = "cumbre_grate"
+title = "Rallado experto"
+description = "Termina antes cada lote de queso rallado."
+icon = ExtResource("grater")
+category = "Agilidad"
+position = Vector2(110, 3968)
+base_cents = 1604000
+dependencies = ["cumbre_cut"]
+modifiers = {"grate_pct":25}
+
+[sub_resource type="Resource" id="cumbre_batch"]
+script = ExtResource("skill")
+id = "cumbre_batch"
+title = "Obrador de altura"
+description = "Procesa más gramos por lote con ambos utensilios."
+icon = ExtResource("clock")
+category = "Agilidad"
+position = Vector2(110, 4128)
+base_cents = 2336000
+dependencies = ["cumbre_grate"]
+modifiers = {"batch_g":100}
+
+[sub_resource type="Resource" id="cumbre_sale"]
+script = ExtResource("skill")
+id = "cumbre_sale"
+title = "Sello de origen"
+description = "Mejora el precio de los tres tipos de queso."
+icon = ExtResource("sale")
+category = "Economía"
+position = Vector2(330, 3808)
+base_cents = 1386000
+dependencies = ["comarca_master"]
+modifiers = {"sale_pct":5}
+
+[sub_resource type="Resource" id="cumbre_quality"]
+script = ExtResource("skill")
+id = "cumbre_quality"
+title = "Gran reserva"
+description = "Cobra más por el queso cortado y rallado."
+icon = ExtResource("cheese")
+category = "Economía"
+position = Vector2(330, 3968)
+base_cents = 1881000
+dependencies = ["cumbre_sale"]
+modifiers = {"processed_pct":7}
+
+[sub_resource type="Resource" id="cumbre_order"]
+script = ExtResource("skill")
+id = "cumbre_order"
+title = "Pedido de la cumbre"
+description = "Gana una prima en toda la venta si llenas la mochila, incluso con una mezcla."
+icon = ExtResource("bag")
+category = "Economía"
+position = Vector2(330, 4128)
+base_cents = 2455000
+dependencies = ["cumbre_quality"]
+modifiers = {"full_pct":6}
+
+[sub_resource type="Resource" id="cumbre_master"]
+script = ExtResource("skill")
+id = "cumbre_master"
+title = "Leyenda del queso"
+description = "Domina la extracción, el procesamiento por lotes y la venta de todos los quesos."
+icon = ExtResource("star")
+category = "Maestría"
+position = Vector2(0, 4288)
+base_cents = 4158000
+dependencies = ["cumbre_blade","cumbre_counter","cumbre_batch","cumbre_order"]
+modifiers = {"batch_g":250,"power_pct":100,"sale_pct":12}
+special = true
+
+[resource]
+script = ExtResource("catalog")
+title = "Cumbre"
+items = Array[ExtResource("skill")]([SubResource("cumbre_grip"), SubResource("cumbre_reach"), SubResource("cumbre_blade"), SubResource("cumbre_bag"), SubResource("cumbre_walk"), SubResource("cumbre_counter"), SubResource("cumbre_cut"), SubResource("cumbre_grate"), SubResource("cumbre_batch"), SubResource("cumbre_sale"), SubResource("cumbre_quality"), SubResource("cumbre_order"), SubResource("cumbre_master")])

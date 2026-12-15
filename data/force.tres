@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Upgrade" format=3]
+
+[ext_resource type="Script" path="res://data/upgrade.gd" id="1"]
+[ext_resource type="Texture2D" path="res://data/icons/power.svg" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "force"
+title = "Pulso de hierro"
+description = "Extrae porciones mayores con cada gesto."
+icon = ExtResource("2")
+category = "Fuerza"
+position = Vector2(-330, 544)
+base_cents = 9000
+dependencies = ["depth"]
+modifiers = {"power_pct":80}
+special = false

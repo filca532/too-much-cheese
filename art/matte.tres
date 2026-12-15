@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://art/cel.gdshader" id="1"]
+
+[resource]
+shader = ExtResource("1")
+shader_parameter/levels = 3
+shader_parameter/low = 0.09
+shader_parameter/high = 0.62

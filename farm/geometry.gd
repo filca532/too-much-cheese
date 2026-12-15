@@ -1,11 +1,21 @@
 class_name Geometry
 extends RefCounted
 
-static func paint(color: Color) -> StandardMaterial3D:
-	var mat := StandardMaterial3D.new()
-	mat.albedo_color = color
-	mat.roughness = 0.92
-	return mat
+const P := preload("res://art/palette.gd")
+static var paints: Dictionary[Color, ShaderMaterial] = {}
+
+static func paint(color: Color) -> ShaderMaterial:
+	if not paints.has(color):
+		var mat := preload("res://art/matte.tres").duplicate() as ShaderMaterial
+		var shade := color * Color(.72,.72,.77)
+		if color == P.GRASS:
+			shade = P.MEADOW
+		elif color == P.CHEESE:
+			shade = P.OCHRE
+		mat.set_shader_parameter("base_color",color)
+		mat.set_shader_parameter("shadow_color",shade)
+		paints[color] = mat
+	return paints[color]
 
 static func piece(parent: Node3D, mesh: Mesh, pos: Vector3, color: Color) -> MeshInstance3D:
 	var part := MeshInstance3D.new()

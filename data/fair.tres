@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Upgrade" format=3]
+
+[ext_resource type="Script" path="res://data/upgrade.gd" id="1"]
+[ext_resource type="Texture2D" path="res://data/icons/sale.svg" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "fair"
+title = "Día de feria"
+description = "Suben las tres tarifas del puesto de venta."
+icon = ExtResource("2")
+category = "Economía"
+position = Vector2(390, 408)
+base_cents = 3600
+dependencies = ["deli"]
+modifiers = {"sale_pct":6}
+special = false

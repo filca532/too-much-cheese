@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="Upgrade" format=3]
+
+[ext_resource type="Script" path="res://data/upgrade.gd" id="1"]
+[ext_resource type="Resource" path="res://tools/knife.tres" id="2"]
+[ext_resource type="Texture2D" path="res://data/icons/knife.svg" id="3"]
+
+[resource]
+script = ExtResource("1")
+id = "knife"
+title = "Cuchillo de queso"
+description = "Extrae en láminas con el clic izquierdo. Mantén R para cortar el queso bruto."
+icon = ExtResource("3")
+category = "Manual"
+base_cents = 6800
+dependencies = []
+tool = ExtResource("2")

@@ -1,0 +1,1037 @@
+{
+	"Bloques": {
+		"acquired_s": {
+			"artisan": 1154.80095482881,
+			"bag": 60.5575361688932,
+			"bag2": 83.8142751733462,
+			"bag3": 165.375675888856,
+			"bag4": 227.798097878641,
+			"bag5": 343.669821780656,
+			"bag6": 461.666101809474,
+			"bag7": 830.265960011726,
+			"bag8": 1278.70213914555,
+			"cut": 591.262568527214,
+			"deli": 561.22186734706,
+			"depth": 744.828378069829,
+			"discount": 287.884036346585,
+			"expert": 394.809886138088,
+			"fair": 871.954009464371,
+			"force": 913.642058917016,
+			"giant": 1427.39668391143,
+			"grate": 752.454944485869,
+			"grater": 1100.21618244586,
+			"knife": 711.140328617184,
+			"master": 1704.82205726985,
+			"merchant": 1353.04941152849,
+			"move": 235.631431211974,
+			"power": 91.6476085066795,
+			"prado_cut": 1829.05696800168,
+			"press": 243.356068893134,
+			"reach": 173.20900922219,
+			"rhythm": 1495.91769843274,
+			"sale": 127.737680844466,
+			"speed": 119.904347511133,
+			"stride": 518.056166166905,
+			"swift": 510.331528485746,
+			"tempo": 280.159398665425,
+			"trade": 387.085248456929
+		},
+		"delivery_supply_g": 0,
+		"gross": 751867,
+		"half_hours": [
+			{
+				"balance": 115310,
+				"cents": 97906,
+				"gross": 627420,
+				"invested": 512110,
+				"minute": 30,
+				"skills": 31
+			},
+			{
+				"balance": 77757,
+				"cents": 0,
+				"gross": 751867,
+				"invested": 674110,
+				"minute": 60,
+				"skills": 32
+			},
+			{
+				"balance": 77757,
+				"cents": 0,
+				"gross": 751867,
+				"invested": 674110,
+				"minute": 90,
+				"skills": 32
+			},
+			{
+				"balance": 77757,
+				"cents": 0,
+				"gross": 751867,
+				"invested": 674110,
+				"minute": 120,
+				"skills": 32
+			},
+			{
+				"balance": 77757,
+				"cents": 0,
+				"gross": 751867,
+				"invested": 674110,
+				"minute": 150,
+				"skills": 32
+			},
+			{
+				"balance": 77757,
+				"cents": 0,
+				"gross": 751867,
+				"invested": 674110,
+				"minute": 180,
+				"skills": 32
+			},
+			{
+				"balance": 77757,
+				"cents": 0,
+				"gross": 751867,
+				"invested": 674110,
+				"minute": 210,
+				"skills": 32
+			},
+			{
+				"balance": 77757,
+				"cents": 0,
+				"gross": 751867,
+				"invested": 674110,
+				"minute": 240,
+				"skills": 32
+			},
+			{
+				"balance": 77757,
+				"cents": 0,
+				"gross": 751867,
+				"invested": 674110,
+				"minute": 270,
+				"skills": 32
+			},
+			{
+				"balance": 77757,
+				"cents": 0,
+				"gross": 751867,
+				"invested": 674110,
+				"minute": 300,
+				"skills": 32
+			}
+		],
+		"last_purchase_s": 1829.05696800168,
+		"longest_purchase_gap_s": 208.904358837106,
+		"milestones_s": {
+			"blueprint": 1876.97926122877,
+			"hay": 581.352245539928,
+			"meadow": 136.791050346692,
+			"mill": 308.398776536295,
+			"open_hay": 136.791050346692,
+			"open_mill": 136.791050346692,
+			"open_peak": 581.352245539928,
+			"open_ridge": 308.398776536295,
+			"peak": 1876.97926122877,
+			"ridge": 1017.19058287847,
+			"workshop": 1380.17018117861
+		},
+		"seconds": {
+			"aim": 68.0234574196831,
+			"cut": 274.599999999999,
+			"depleted": 16108.6874691211,
+			"extract": 785.895833333333,
+			"grate": 217.733333333334,
+			"orientation": 28.0,
+			"return": 85.1925713857004,
+			"sell": 65.8000000000013,
+			"shop": 263.550561185572,
+			"swap": 16.0,
+			"walk": 86.5167742212602
+		},
+		"spent": 674110,
+		"stock_g": 0,
+		"trips": 47
+	},
+	"Casual": {
+		"acquired_s": {
+			"artisan": 1527.80169457424,
+			"bag": 84.2498925646146,
+			"bag2": 117.041344360511,
+			"bag3": 232.244703312715,
+			"bag4": 317.344623042549,
+			"bag5": 476.730296821612,
+			"bag6": 634.302263164403,
+			"bag7": 1146.93047275854,
+			"bag8": 1674.43054345415,
+			"cut": 808.420472948118,
+			"deli": 767.409847953972,
+			"depth": 867.815565088953,
+			"discount": 402.106588730021,
+			"expert": 546.042256617035,
+			"fair": 1158.55703917458,
+			"force": 1252.31831469787,
+			"giant": 1849.16019792882,
+			"grate": 1048.66184268163,
+			"grater": 1462.9743673369,
+			"knife": 1008.15458837863,
+			"master": 2169.88862857805,
+			"merchant": 1761.79537069149,
+			"move": 329.177956375882,
+			"power": 128.874677693844,
+			"prado_cut": 2316.62337368439,
+			"press": 340.902594057042,
+			"reach": 244.078036646048,
+			"rhythm": 1929.19782390829,
+			"sale": 179.699462823073,
+			"speed": 167.86612948974,
+			"stride": 710.124222959826,
+			"swift": 698.399585278667,
+			"tempo": 390.381951048861,
+			"trade": 534.317618935875
+		},
+		"delivery_supply_g": 0,
+		"gross": 749635,
+		"half_hours": [
+			{
+				"balance": 13954,
+				"cents": 45482,
+				"gross": 233564,
+				"invested": 219610,
+				"minute": 30,
+				"skills": 28
+			},
+			{
+				"balance": 75525,
+				"cents": 0,
+				"gross": 749635,
+				"invested": 674110,
+				"minute": 60,
+				"skills": 32
+			},
+			{
+				"balance": 75525,
+				"cents": 0,
+				"gross": 749635,
+				"invested": 674110,
+				"minute": 90,
+				"skills": 32
+			},
+			{
+				"balance": 75525,
+				"cents": 0,
+				"gross": 749635,
+				"invested": 674110,
+				"minute": 120,
+				"skills": 32
+			},
+			{
+				"balance": 75525,
+				"cents": 0,
+				"gross": 749635,
+				"invested": 674110,
+				"minute": 150,
+				"skills": 32
+			},
+			{
+				"balance": 75525,
+				"cents": 0,
+				"gross": 749635,
+				"invested": 674110,
+				"minute": 180,
+				"skills": 32
+			},
+			{
+				"balance": 75525,
+				"cents": 0,
+				"gross": 749635,
+				"invested": 674110,
+				"minute": 210,
+				"skills": 32
+			},
+			{
+				"balance": 75525,
+				"cents": 0,
+				"gross": 749635,
+				"invested": 674110,
+				"minute": 240,
+				"skills": 32
+			},
+			{
+				"balance": 75525,
+				"cents": 0,
+				"gross": 749635,
+				"invested": 674110,
+				"minute": 270,
+				"skills": 32
+			},
+			{
+				"balance": 75525,
+				"cents": 0,
+				"gross": 749635,
+				"invested": 674110,
+				"minute": 300,
+				"skills": 32
+			}
+		],
+		"last_purchase_s": 2316.62337368439,
+		"longest_purchase_gap_s": 240.690804669763,
+		"milestones_s": {
+			"blueprint": 2373.8826124006,
+			"hay": 793.248296161944,
+			"meadow": 192.020188721021,
+			"mill": 428.474950637603,
+			"open_hay": 192.020188721021,
+			"open_mill": 192.020188721021,
+			"open_peak": 793.248296161944,
+			"open_ridge": 428.474950637603,
+			"peak": 2373.8826124006,
+			"ridge": 1368.89405563555,
+			"workshop": 1796.2374177688
+		},
+		"seconds": {
+			"aim": 121.878888322283,
+			"cut": 267.666666666667,
+			"depleted": 15610.0878405221,
+			"extract": 984.895833333333,
+			"grate": 217.733333333334,
+			"orientation": 40.0,
+			"return": 112.63515870272,
+			"sell": 115.200000000002,
+			"shop": 399.550561185572,
+			"swap": 16.0,
+			"walk": 114.351717934002
+		},
+		"spent": 674110,
+		"stock_g": 0,
+		"trips": 48
+	},
+	"Equilibrado": {
+		"acquired_s": {
+			"artisan": 1122.92419145738,
+			"bag": 60.5575361688932,
+			"bag2": 91.0226085066795,
+			"bag3": 172.205630843811,
+			"bag4": 294.405635503405,
+			"bag5": 376.106847613749,
+			"bag6": 700.443621509386,
+			"bag7": 850.590635689907,
+			"bag8": 1331.96835412397,
+			"cut": 521.743741007762,
+			"deli": 488.328039827607,
+			"depth": 734.131670962031,
+			"discount": 248.377780306647,
+			"expert": 383.831485294908,
+			"fair": 772.77962016405,
+			"force": 892.278685142552,
+			"giant": 1406.31562650691,
+			"grate": 741.758237378072,
+			"grater": 1068.33941907444,
+			"knife": 672.488905390074,
+			"master": 1683.74099986532,
+			"merchant": 1208.06716980722,
+			"move": 203.416841838704,
+			"power": 68.3908695022265,
+			"prado_cut": 1807.97591059716,
+			"press": 211.141479519863,
+			"reach": 146.723586515586,
+			"rhythm": 1474.83664102821,
+			"sale": 127.112680844466,
+			"speed": 119.279347511133,
+			"stride": 454.912338647453,
+			"swift": 421.121911971181,
+			"tempo": 240.653142625488,
+			"trade": 319.750631942363
+		},
+		"delivery_supply_g": 0,
+		"gross": 776669,
+		"half_hours": [
+			{
+				"balance": 115878,
+				"cents": 48953,
+				"gross": 627988,
+				"invested": 512110,
+				"minute": 30,
+				"skills": 31
+			},
+			{
+				"balance": 102559,
+				"cents": 0,
+				"gross": 776669,
+				"invested": 674110,
+				"minute": 60,
+				"skills": 32
+			},
+			{
+				"balance": 102559,
+				"cents": 0,
+				"gross": 776669,
+				"invested": 674110,
+				"minute": 90,
+				"skills": 32
+			},
+			{
+				"balance": 102559,
+				"cents": 0,
+				"gross": 776669,
+				"invested": 674110,
+				"minute": 120,
+				"skills": 32
+			},
+			{
+				"balance": 102559,
+				"cents": 0,
+				"gross": 776669,
+				"invested": 674110,
+				"minute": 150,
+				"skills": 32
+			},
+			{
+				"balance": 102559,
+				"cents": 0,
+				"gross": 776669,
+				"invested": 674110,
+				"minute": 180,
+				"skills": 32
+			},
+			{
+				"balance": 102559,
+				"cents": 0,
+				"gross": 776669,
+				"invested": 674110,
+				"minute": 210,
+				"skills": 32
+			},
+			{
+				"balance": 102559,
+				"cents": 0,
+				"gross": 776669,
+				"invested": 674110,
+				"minute": 240,
+				"skills": 32
+			},
+			{
+				"balance": 102559,
+				"cents": 0,
+				"gross": 776669,
+				"invested": 674110,
+				"minute": 270,
+				"skills": 32
+			},
+			{
+				"balance": 102559,
+				"cents": 0,
+				"gross": 776669,
+				"invested": 674110,
+				"minute": 300,
+				"skills": 32
+			}
+		],
+		"last_purchase_s": 1807.97591059716,
+		"longest_purchase_gap_s": 208.904358837106,
+		"milestones_s": {
+			"blueprint": 1887.33848526284,
+			"hay": 579.577388728858,
+			"meadow": 136.166050346692,
+			"mill": 308.795375693115,
+			"open_hay": 136.166050346692,
+			"open_mill": 136.166050346692,
+			"open_peak": 579.577388728858,
+			"open_ridge": 308.795375693115,
+			"peak": 1887.33848526284,
+			"ridge": 1020.22202547394,
+			"workshop": 1359.08912377408
+		},
+		"seconds": {
+			"aim": 76.3086860445344,
+			"cut": 275.666666666666,
+			"depleted": 16105.9949117537,
+			"extract": 744.083333333334,
+			"grate": 224.833333333335,
+			"orientation": 28.0,
+			"return": 94.1225358822919,
+			"sell": 74.2000000000013,
+			"shop": 263.343794268279,
+			"swap": 18.0,
+			"walk": 95.4467387178516
+		},
+		"spent": 674110,
+		"stock_g": 0,
+		"trips": 53
+	},
+	"Herramientas": {
+		"acquired_s": {
+			"artisan": 1101.11965431107,
+			"bag": 60.5575361688932,
+			"bag2": 91.0226085066795,
+			"bag3": 170.866833950056,
+			"bag4": 270.602710099389,
+			"bag5": 536.224051876919,
+			"bag6": 663.221047187065,
+			"bag7": 989.310222072445,
+			"bag8": 1290.1504273807,
+			"cut": 636.799664401086,
+			"deli": 608.96161494844,
+			"depth": 670.847613603105,
+			"discount": 245.124783423117,
+			"expert": 567.968260027589,
+			"fair": 948.155505953133,
+			"force": 1047.38160485842,
+			"giant": 1364.18519976364,
+			"grate": 701.53566305575,
+			"grater": 940.528939537093,
+			"knife": 505.026442474442,
+			"master": 1641.61057312205,
+			"merchant": 1167.18674306395,
+			"move": 201.780914717859,
+			"power": 68.3908695022265,
+			"prado_cut": 1803.63159862582,
+			"press": 209.505552399018,
+			"reach": 146.723586515586,
+			"rhythm": 1432.70621428494,
+			"sale": 127.112680844466,
+			"speed": 119.279347511133,
+			"stride": 583.417535389908,
+			"swift": 575.692897708748,
+			"tempo": 237.400145741957,
+			"trade": 512.751080155601
+		},
+		"delivery_supply_g": 0,
+		"gross": 841915,
+		"half_hours": [
+			{
+				"balance": 197899,
+				"cents": 96938,
+				"gross": 710009,
+				"invested": 512110,
+				"minute": 30,
+				"skills": 31
+			},
+			{
+				"balance": 167805,
+				"cents": 0,
+				"gross": 841915,
+				"invested": 674110,
+				"minute": 60,
+				"skills": 32
+			},
+			{
+				"balance": 167805,
+				"cents": 0,
+				"gross": 841915,
+				"invested": 674110,
+				"minute": 90,
+				"skills": 32
+			},
+			{
+				"balance": 167805,
+				"cents": 0,
+				"gross": 841915,
+				"invested": 674110,
+				"minute": 120,
+				"skills": 32
+			},
+			{
+				"balance": 167805,
+				"cents": 0,
+				"gross": 841915,
+				"invested": 674110,
+				"minute": 150,
+				"skills": 32
+			},
+			{
+				"balance": 167805,
+				"cents": 0,
+				"gross": 841915,
+				"invested": 674110,
+				"minute": 180,
+				"skills": 32
+			},
+			{
+				"balance": 167805,
+				"cents": 0,
+				"gross": 841915,
+				"invested": 674110,
+				"minute": 210,
+				"skills": 32
+			},
+			{
+				"balance": 167805,
+				"cents": 0,
+				"gross": 841915,
+				"invested": 674110,
+				"minute": 240,
+				"skills": 32
+			},
+			{
+				"balance": 167805,
+				"cents": 0,
+				"gross": 841915,
+				"invested": 674110,
+				"minute": 270,
+				"skills": 32
+			},
+			{
+				"balance": 167805,
+				"cents": 0,
+				"gross": 841915,
+				"invested": 674110,
+				"minute": 300,
+				"skills": 32
+			}
+		],
+		"last_purchase_s": 1803.63159862582,
+		"longest_purchase_gap_s": 238.993276481342,
+		"milestones_s": {
+			"blueprint": 1909.81321742583,
+			"hay": 593.301291961154,
+			"meadow": 136.166050346692,
+			"mill": 1909.81321742583,
+			"open_hay": 136.166050346692,
+			"open_mill": 136.166050346692,
+			"open_peak": 1108.81706249604,
+			"open_ridge": 593.301291961154,
+			"peak": 1890.57750662484,
+			"ridge": 1108.81706249604,
+			"workshop": 1451.62572607343
+		},
+		"seconds": {
+			"aim": 78.7530171681107,
+			"cut": 289.433333333332,
+			"depleted": 16084.4705835617,
+			"extract": 704.0,
+			"grate": 261.400000000001,
+			"orientation": 28.0,
+			"return": 94.3296560248937,
+			"sell": 78.4000000000013,
+			"shop": 263.559551051541,
+			"swap": 22.0,
+			"walk": 95.6538588604535
+		},
+		"spent": 674110,
+		"stock_g": 0,
+		"trips": 56
+	},
+	"Optimizador": {
+		"acquired_s": {
+			"artisan": 741.306448851898,
+			"bag": 30.2115607193189,
+			"bag2": 66.7175917018988,
+			"bag3": 105.672644840896,
+			"bag4": 174.13561247807,
+			"bag5": 252.170514529381,
+			"bag6": 415.561508185038,
+			"bag7": 678.40986869011,
+			"bag8": 972.592570900837,
+			"cut": 399.569157336215,
+			"deli": 396.942590920175,
+			"depth": 223.542681245089,
+			"discount": 160.538376995345,
+			"expert": 142.632503831459,
+			"fair": 496.520345164289,
+			"force": 477.351994315466,
+			"giant": 810.964140560535,
+			"grate": 437.033859033861,
+			"grater": 648.774851174621,
+			"knife": 379.533573404685,
+			"master": 1213.01300124114,
+			"merchant": 876.140825979864,
+			"move": 124.301268348733,
+			"power": 27.3782273859855,
+			"prado_grip": 1350.60380566376,
+			"press": 54.3244702632611,
+			"reach": 91.9940213330587,
+			"rhythm": 1030.45419681852,
+			"sale": 78.1640464738699,
+			"speed": 69.5509250352322,
+			"stride": 293.968105348793,
+			"swift": 274.083750012107,
+			"tempo": 157.813739314185,
+			"trade": 191.512847960796
+		},
+		"delivery_supply_g": 0,
+		"gross": 805166,
+		"half_hours": [
+			{
+				"balance": 123056,
+				"cents": 0,
+				"gross": 805166,
+				"invested": 682110,
+				"minute": 30,
+				"skills": 32
+			},
+			{
+				"balance": 123056,
+				"cents": 0,
+				"gross": 805166,
+				"invested": 682110,
+				"minute": 60,
+				"skills": 32
+			},
+			{
+				"balance": 123056,
+				"cents": 0,
+				"gross": 805166,
+				"invested": 682110,
+				"minute": 90,
+				"skills": 32
+			},
+			{
+				"balance": 123056,
+				"cents": 0,
+				"gross": 805166,
+				"invested": 682110,
+				"minute": 120,
+				"skills": 32
+			},
+			{
+				"balance": 123056,
+				"cents": 0,
+				"gross": 805166,
+				"invested": 682110,
+				"minute": 150,
+				"skills": 32
+			},
+			{
+				"balance": 123056,
+				"cents": 0,
+				"gross": 805166,
+				"invested": 682110,
+				"minute": 180,
+				"skills": 32
+			},
+			{
+				"balance": 123056,
+				"cents": 0,
+				"gross": 805166,
+				"invested": 682110,
+				"minute": 210,
+				"skills": 32
+			},
+			{
+				"balance": 123056,
+				"cents": 0,
+				"gross": 805166,
+				"invested": 682110,
+				"minute": 240,
+				"skills": 32
+			},
+			{
+				"balance": 123056,
+				"cents": 0,
+				"gross": 805166,
+				"invested": 682110,
+				"minute": 270,
+				"skills": 32
+			},
+			{
+				"balance": 123056,
+				"cents": 0,
+				"gross": 805166,
+				"invested": 682110,
+				"minute": 300,
+				"skills": 32
+			}
+		],
+		"last_purchase_s": 1350.60380566376,
+		"longest_purchase_gap_s": 182.558804422617,
+		"milestones_s": {
+			"blueprint": 1409.38482604291,
+			"hay": 338.377744262177,
+			"meadow": 73.8658190878844,
+			"mill": 1409.38482604291,
+			"open_hay": 73.8658190878844,
+			"open_mill": 73.8658190878844,
+			"open_peak": 684.019760906502,
+			"open_ridge": 338.377744262177,
+			"peak": 1392.09381001056,
+			"ridge": 684.019760906502,
+			"workshop": 1045.69114166368
+		},
+		"seconds": {
+			"aim": 34.19180690124,
+			"cut": 282.116666666666,
+			"depleted": 16586.1577694366,
+			"extract": 563.634,
+			"grate": 248.383333333334,
+			"orientation": 5.0,
+			"return": 62.5754842119802,
+			"sell": 39.0000000000004,
+			"shop": 93.5505611855722,
+			"swap": 22.0,
+			"walk": 63.3903782646323
+		},
+		"spent": 682110,
+		"stock_g": 0,
+		"trips": 60
+	},
+	"Personaje": {
+		"acquired_s": {
+			"artisan": 1000.05479420838,
+			"bag": 60.5575361688932,
+			"bag2": 91.0226085066795,
+			"bag3": 172.205630843811,
+			"bag4": 294.405635503405,
+			"bag5": 376.106847613749,
+			"bag6": 580.94857695203,
+			"bag7": 891.28387893315,
+			"bag8": 1372.16652626441,
+			"cut": 521.743741007762,
+			"deli": 488.328039827607,
+			"depth": 634.280716123745,
+			"discount": 248.377780306647,
+			"expert": 383.831485294908,
+			"fair": 813.472863407294,
+			"force": 932.971928385796,
+			"giant": 1446.51379864735,
+			"grate": 674.948720531345,
+			"grater": 1163.12236359782,
+			"knife": 782.451480621315,
+			"master": 1723.93917200576,
+			"merchant": 1248.26534194766,
+			"move": 203.416841838704,
+			"power": 68.3908695022265,
+			"prado_cut": 1887.04353084287,
+			"press": 211.141479519863,
+			"reach": 146.723586515586,
+			"rhythm": 1515.03481316866,
+			"sale": 127.112680844466,
+			"speed": 119.279347511133,
+			"stride": 454.912338647453,
+			"swift": 421.121911971181,
+			"tempo": 240.653142625488,
+			"trade": 319.750631942363
+		},
+		"delivery_supply_g": 0,
+		"gross": 722009,
+		"half_hours": [
+			{
+				"balance": 61702,
+				"cents": 48953,
+				"gross": 573812,
+				"invested": 512110,
+				"minute": 30,
+				"skills": 31
+			},
+			{
+				"balance": 47899,
+				"cents": 0,
+				"gross": 722009,
+				"invested": 674110,
+				"minute": 60,
+				"skills": 32
+			},
+			{
+				"balance": 47899,
+				"cents": 0,
+				"gross": 722009,
+				"invested": 674110,
+				"minute": 90,
+				"skills": 32
+			},
+			{
+				"balance": 47899,
+				"cents": 0,
+				"gross": 722009,
+				"invested": 674110,
+				"minute": 120,
+				"skills": 32
+			},
+			{
+				"balance": 47899,
+				"cents": 0,
+				"gross": 722009,
+				"invested": 674110,
+				"minute": 150,
+				"skills": 32
+			},
+			{
+				"balance": 47899,
+				"cents": 0,
+				"gross": 722009,
+				"invested": 674110,
+				"minute": 180,
+				"skills": 32
+			},
+			{
+				"balance": 47899,
+				"cents": 0,
+				"gross": 722009,
+				"invested": 674110,
+				"minute": 210,
+				"skills": 32
+			},
+			{
+				"balance": 47899,
+				"cents": 0,
+				"gross": 722009,
+				"invested": 674110,
+				"minute": 240,
+				"skills": 32
+			},
+			{
+				"balance": 47899,
+				"cents": 0,
+				"gross": 722009,
+				"invested": 674110,
+				"minute": 270,
+				"skills": 32
+			},
+			{
+				"balance": 47899,
+				"cents": 0,
+				"gross": 722009,
+				"invested": 674110,
+				"minute": 300,
+				"skills": 32
+			}
+		],
+		"last_purchase_s": 1887.04353084287,
+		"longest_purchase_gap_s": 208.904358837106,
+		"milestones_s": {
+			"blueprint": 1891.06720929802,
+			"hay": 587.203955144898,
+			"meadow": 136.166050346692,
+			"mill": 308.795375693115,
+			"open_hay": 136.166050346692,
+			"open_mill": 136.166050346692,
+			"open_peak": 587.203955144898,
+			"open_ridge": 308.795375693115,
+			"peak": 1891.06720929802,
+			"ridge": 1038.01368542995,
+			"workshop": 1341.34002353158
+		},
+		"seconds": {
+			"aim": 77.086520482746,
+			"cut": 251.199999999999,
+			"depleted": 16102.2661877185,
+			"extract": 798.229166666667,
+			"grate": 198.800000000001,
+			"orientation": 28.0,
+			"return": 94.7750640141066,
+			"sell": 74.2000000000015,
+			"shop": 263.343794268279,
+			"swap": 16.0,
+			"walk": 96.0992668496664
+		},
+		"spent": 674110,
+		"stock_g": 0,
+		"trips": 53
+	},
+	"Solo manos": {
+		"acquired_s": {},
+		"delivery_supply_g": 0,
+		"gross": 139445,
+		"half_hours": [
+			{
+				"balance": 19135,
+				"cents": 724,
+				"gross": 19135,
+				"invested": 0,
+				"minute": 30,
+				"skills": 0
+			},
+			{
+				"balance": 39407,
+				"cents": 724,
+				"gross": 39407,
+				"invested": 0,
+				"minute": 60,
+				"skills": 0
+			},
+			{
+				"balance": 59938,
+				"cents": 591,
+				"gross": 59938,
+				"invested": 0,
+				"minute": 90,
+				"skills": 0
+			},
+			{
+				"balance": 80426,
+				"cents": 591,
+				"gross": 80426,
+				"invested": 0,
+				"minute": 120,
+				"skills": 0
+			},
+			{
+				"balance": 101111,
+				"cents": 788,
+				"gross": 101111,
+				"invested": 0,
+				"minute": 150,
+				"skills": 0
+			},
+			{
+				"balance": 121599,
+				"cents": 591,
+				"gross": 121599,
+				"invested": 0,
+				"minute": 180,
+				"skills": 0
+			},
+			{
+				"balance": 139445,
+				"cents": 0,
+				"gross": 139445,
+				"invested": 0,
+				"minute": 210,
+				"skills": 0
+			},
+			{
+				"balance": 139445,
+				"cents": 0,
+				"gross": 139445,
+				"invested": 0,
+				"minute": 240,
+				"skills": 0
+			},
+			{
+				"balance": 139445,
+				"cents": 0,
+				"gross": 139445,
+				"invested": 0,
+				"minute": 270,
+				"skills": 0
+			},
+			{
+				"balance": 139445,
+				"cents": 0,
+				"gross": 139445,
+				"invested": 0,
+				"minute": 300,
+				"skills": 0
+			}
+		],
+		"last_purchase_s": 0.0,
+		"longest_purchase_gap_s": 0.0,
+		"milestones_s": {
+			"blueprint": 12345.6912772062,
+			"hay": 1115.5201718092,
+			"meadow": 119.415434026718,
+			"mill": 414.924147760868,
+			"open_hay": 119.415434026718,
+			"open_mill": 119.415434026718,
+			"open_peak": 1115.5201718092,
+			"open_ridge": 414.924147760868,
+			"peak": 12345.6912772062,
+			"ridge": 3887.50131372218,
+			"workshop": 6437.2897138318
+		},
+		"seconds": {
+			"aim": 1492.0,
+			"cut": 0.0,
+			"depleted": 5649.78330749244,
+			"extract": 5699.25000000008,
+			"grate": 0.0,
+			"orientation": 28.0,
+			"return": 2042.62124483604,
+			"sell": 1044.39999999984,
+			"swap": 0.0,
+			"walk": 2043.9454476716
+		},
+		"spent": 0,
+		"stock_g": 0,
+		"trips": 746
+	}
+}

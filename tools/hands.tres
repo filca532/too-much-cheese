@@ -6,7 +6,9 @@
 [resource]
 script = ExtResource("1")
 power_g = 1
-radius = 0.05
-reach = 3.2
-interval = 0.4
+strength_scale_g = 10
+practice_thresholds_g = [10, 22, 34, 46, 56, 68, 78, 88, 98, 500, 2200, 5500]
+radius = 0.047
+reach = 1.5
+interval = 0.5
 particles = ExtResource("2")

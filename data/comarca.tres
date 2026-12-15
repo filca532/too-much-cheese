@@ -1,0 +1,177 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://data/catalog.gd" id="catalog"]
+[ext_resource type="Script" path="res://data/upgrade.gd" id="skill"]
+[ext_resource type="Texture2D" path="res://data/icons/power.svg" id="power"]
+[ext_resource type="Texture2D" path="res://data/icons/reach.svg" id="reach"]
+[ext_resource type="Texture2D" path="res://data/icons/knife.svg" id="knife"]
+[ext_resource type="Texture2D" path="res://data/icons/bag.svg" id="bag"]
+[ext_resource type="Texture2D" path="res://data/icons/move.svg" id="move"]
+[ext_resource type="Texture2D" path="res://data/icons/discount.svg" id="discount"]
+[ext_resource type="Texture2D" path="res://data/icons/grater.svg" id="grater"]
+[ext_resource type="Texture2D" path="res://data/icons/clock.svg" id="clock"]
+[ext_resource type="Texture2D" path="res://data/icons/sale.svg" id="sale"]
+[ext_resource type="Texture2D" path="res://data/icons/cheese.svg" id="cheese"]
+[ext_resource type="Texture2D" path="res://data/icons/star.svg" id="star"]
+
+[sub_resource type="Resource" id="comarca_grip"]
+script = ExtResource("skill")
+id = "comarca_grip"
+title = "Manos de cantera"
+description = "Arranca porciones mayores con las manos y el cuchillo."
+icon = ExtResource("power")
+category = "Fuerza"
+position = Vector2(-330, 3168)
+base_cents = 869000
+dependencies = ["feria_master"]
+modifiers = {"power_pct":80}
+
+[sub_resource type="Resource" id="comarca_reach"]
+script = ExtResource("skill")
+id = "comarca_reach"
+title = "Fondo de rueda"
+description = "Llega más lejos al extraer queso con ambas herramientas."
+icon = ExtResource("reach")
+category = "Fuerza"
+position = Vector2(-330, 3328)
+base_cents = 1214000
+dependencies = ["comarca_grip"]
+modifiers = {"reach_m":0.2}
+
+[sub_resource type="Resource" id="comarca_blade"]
+script = ExtResource("skill")
+id = "comarca_blade"
+title = "Sección profunda"
+description = "Extrae más masa y profundiza el corte del cuchillo."
+icon = ExtResource("knife")
+category = "Fuerza"
+position = Vector2(-330, 3488)
+base_cents = 1684000
+dependencies = ["comarca_reach"]
+modifiers = {"depth_pct":10,"power_pct":25}
+
+[sub_resource type="Resource" id="comarca_bag"]
+script = ExtResource("skill")
+id = "comarca_bag"
+title = "Cesta de reparto"
+description = "Aumenta la capacidad compartida de la mochila."
+icon = ExtResource("bag")
+category = "Transporte"
+position = Vector2(-110, 3168)
+base_cents = 897000
+dependencies = ["feria_master"]
+modifiers = {"capacity_g":4000}
+
+[sub_resource type="Resource" id="comarca_walk"]
+script = ExtResource("skill")
+id = "comarca_walk"
+title = "Marcha constante"
+description = "Avanza mientras mantienes R para cortar o rallar. La velocidad se calcula sobre la marcha normal."
+icon = ExtResource("move")
+category = "Transporte"
+position = Vector2(-110, 3328)
+base_cents = 1173000
+dependencies = ["comarca_bag"]
+modifiers = {"work_move_pct":20}
+
+[sub_resource type="Resource" id="comarca_counter"]
+script = ExtResource("skill")
+id = "comarca_counter"
+title = "Ruta de reparto"
+description = "Vende y abre los puestos desde más lejos."
+icon = ExtResource("discount")
+category = "Transporte"
+position = Vector2(-110, 3488)
+base_cents = 1573000
+dependencies = ["comarca_walk"]
+modifiers = {"counter_m":0.25}
+
+[sub_resource type="Resource" id="comarca_cut"]
+script = ExtResource("skill")
+id = "comarca_cut"
+title = "Filo preciso"
+description = "Acorta el tiempo de cada lote de corte."
+icon = ExtResource("knife")
+category = "Agilidad"
+position = Vector2(110, 3168)
+base_cents = 828000
+dependencies = ["feria_master"]
+modifiers = {"cut_pct":25}
+
+[sub_resource type="Resource" id="comarca_grate"]
+script = ExtResource("skill")
+id = "comarca_grate"
+title = "Copos uniformes"
+description = "Termina antes cada lote de queso rallado."
+icon = ExtResource("grater")
+category = "Agilidad"
+position = Vector2(110, 3328)
+base_cents = 1118000
+dependencies = ["comarca_cut"]
+modifiers = {"grate_pct":25}
+
+[sub_resource type="Resource" id="comarca_batch"]
+script = ExtResource("skill")
+id = "comarca_batch"
+title = "Banco de trabajo"
+description = "Procesa más gramos por lote con ambos utensilios."
+icon = ExtResource("clock")
+category = "Agilidad"
+position = Vector2(110, 3488)
+base_cents = 1628000
+dependencies = ["comarca_grate"]
+modifiers = {"batch_g":100}
+
+[sub_resource type="Resource" id="comarca_sale"]
+script = ExtResource("skill")
+id = "comarca_sale"
+title = "Red de tiendas"
+description = "Mejora el precio de los tres tipos de queso."
+icon = ExtResource("sale")
+category = "Economía"
+position = Vector2(330, 3168)
+base_cents = 966000
+dependencies = ["feria_master"]
+modifiers = {"sale_pct":5}
+
+[sub_resource type="Resource" id="comarca_quality"]
+script = ExtResource("skill")
+id = "comarca_quality"
+title = "Reserva artesana"
+description = "Cobra más por el queso cortado y rallado."
+icon = ExtResource("cheese")
+category = "Economía"
+position = Vector2(330, 3328)
+base_cents = 1311000
+dependencies = ["comarca_sale"]
+modifiers = {"processed_pct":7}
+
+[sub_resource type="Resource" id="comarca_order"]
+script = ExtResource("skill")
+id = "comarca_order"
+title = "Envío comarcal"
+description = "Gana una prima en toda la venta si llenas la mochila, incluso con una mezcla."
+icon = ExtResource("bag")
+category = "Economía"
+position = Vector2(330, 3488)
+base_cents = 1711000
+dependencies = ["comarca_quality"]
+modifiers = {"full_pct":6}
+
+[sub_resource type="Resource" id="comarca_master"]
+script = ExtResource("skill")
+id = "comarca_master"
+title = "Maestría comarcal"
+description = "Aumenta las tarifas de todas las porciones elaboradas."
+icon = ExtResource("star")
+category = "Maestría"
+position = Vector2(0, 3648)
+base_cents = 2898000
+dependencies = ["comarca_blade","comarca_counter","comarca_batch","comarca_order"]
+modifiers = {"processed_pct":15}
+special = true
+
+[resource]
+script = ExtResource("catalog")
+title = "Comarca"
+items = Array[ExtResource("skill")]([SubResource("comarca_grip"), SubResource("comarca_reach"), SubResource("comarca_blade"), SubResource("comarca_bag"), SubResource("comarca_walk"), SubResource("comarca_counter"), SubResource("comarca_cut"), SubResource("comarca_grate"), SubResource("comarca_batch"), SubResource("comarca_sale"), SubResource("comarca_quality"), SubResource("comarca_order"), SubResource("comarca_master")])

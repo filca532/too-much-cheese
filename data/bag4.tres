@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Upgrade" format=3]
+
+[ext_resource type="Script" path="res://data/upgrade.gd" id="1"]
+[ext_resource type="Texture2D" path="res://data/icons/bag.svg" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "bag4"
+title = "Bolsa doble"
+description = "Transporta hasta 600 g por viaje."
+icon = ExtResource("2")
+category = "Transporte"
+position = Vector2(-165, 408)
+base_cents = 540
+dependencies = ["bag3"]
+modifiers = {"capacity_g":200}
+special = false

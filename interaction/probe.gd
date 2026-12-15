@@ -4,7 +4,8 @@ extends RayCast3D
 signal focused(target: InteractionTarget)
 signal harvested(tool: HarvestTool, point: Vector3, amount: int)
 @export var tool: HarvestTool
-@export var reach: float = 3.5
+@export var reach: float = 1.8
+var counter_bonus := 0.0
 var bag: Inventory
 var wallet: Wallet
 var target: InteractionTarget
@@ -14,11 +15,14 @@ var _cooldown: float = 0.0
 
 func _physics_process(delta: float) -> void:
 	_cooldown = maxf(0.0, _cooldown - delta)
-	target_position = Vector3.FORWARD * reach
+	target_position = Vector3.FORWARD * maxf(reach + counter_bonus, tool.reach)
 	force_raycast_update()
 	var hit := get_collider() as InteractionTarget
-	if hit and hit.action == &"extract" and global_position.distance_to(get_collision_point()) > tool.reach:
-		hit = null
+	if hit:
+		var extracting := hit.action == &"extract"
+		var limit := tool.reach if extracting else reach + counter_bonus
+		if global_position.distance_to(get_collision_point()) > limit or (extracting and tool.power_g == 0):
+			hit = null
 	if hit != target:
 		_set_target(hit)
 	if wait_release:
@@ -31,6 +35,7 @@ func _physics_process(delta: float) -> void:
 		pressed = (pressed or Input.is_action_pressed(target.action)) and _cooldown <= 0.00001
 	if pressed:
 		var point := get_collision_point()
+		tool.orientation = target.global_basis.inverse() * global_basis
 		var result := target.use(point, tool, bag, wallet)
 		if target.action == &"extract" and result > 0:
 			_cooldown = tool.interval

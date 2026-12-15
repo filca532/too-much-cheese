@@ -1,0 +1,10 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://cheese/rind.gdshader" id="1"]
+
+[resource]
+shader = ExtResource("1")
+shader_parameter/base_color = Color(0.9608,0.7765,0.3020,1)
+shader_parameter/shadow_color = Color(0.8471,0.5451,0.1961,1)
+shader_parameter/interior = Color(1.0000,0.8588,0.4392,1)
+shader_parameter/variation = 0.026

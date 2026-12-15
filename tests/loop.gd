@@ -23,11 +23,12 @@ func walk_to(destination: Vector3) -> void:
 	Input.action_press("sprint")
 	for i in 200:
 		await physics_frame
-		if player.position.distance_to(destination) < 1.0:
+		var stopping_distance := player.velocity.length_squared()/(2*player.braking)
+		if player.position.distance_to(destination) < stopping_distance+.06:
 			break
 	Input.action_release("forward")
 	Input.action_release("sprint")
-	await frames(19)
+	await frames(23)
 	assert(player.position.distance_to(destination) < .35)
 
 func run() -> void:
@@ -37,6 +38,9 @@ func run() -> void:
 	var large: CheeseBlock = farm.get_node("Large")
 	var small: CheeseBlock = farm.get_node("Small")
 	var stall: SaleStall = farm.get_node("Stall")
+	while large.updating() or small.updating():
+		OS.delay_msec(2)
+		await process_frame
 	await frames(24)
 	print("mouse ",Input.mouse_mode, " shift ",InputMap.action_get_events("sprint")[0].as_text())
 	await capture("spawn")
@@ -87,6 +91,9 @@ func run() -> void:
 	await frames(12)
 	print("position ",player.position)
 	assert(player.probe.target == large)
+	assert(player.bag.capacity == 100 and player.wallet.cents == 0)
+	assert(player.probe.tool.reach == 1.5 and player.probe.tool.interval == 0.5)
+	assert(stall.position.length() >= 4 and stall.position.length() <= 6)
 	Input.action_press("jump")
 	await frames(10)
 	assert(player.position.y > .3)
@@ -95,23 +102,28 @@ func run() -> void:
 	Input.action_press("extract")
 	await frames(12)
 	assert(player.bag.grams == 1)
+	assert(farm.get_node("HUD")._progress.text.contains("624 g"))
 	await capture("grab")
 	await frames(20)
 	assert(player.bag.grams == 2 and large.volume.total-large.volume.remaining == 2)
 	print("PASS hands 1 g per hit")
-	# Accelerate the remaining integration checks without changing the hands resource.
-	player.probe.tool = HarvestTool.new()
-	for i in 22:
-		player.position.x = -.99 + (i%7)*.33
-		player.camera.rotation.x = -.15 * (i/7.0)
-		await frames(26)
+	for i in 125:
+		if player.bag.free_space() == 0:
+			break
+		player.position.x = -.18 + (i%10)*.04
+		player.camera.rotation.x = -.02 * (i/10 % 6)
+		await frames(31)
+		while large.updating():
+			OS.delay_msec(1)
+			await process_frame
 	Input.action_release("extract")
-	assert(player.bag.grams == 5000 and large.volume.total-large.volume.remaining == 5000)
+	assert(player.bag.grams == 100 and large.volume.total-large.volume.remaining == 100)
+	assert(player.progress.hand_grams == 100 and player.probe.tool.power_g == 10)
 	assert(farm.get_node("HUD")._full.visible)
 	print("PASS fill")
+	await capture("carved")
 	player.camera.rotation.x = 0
-	await walk_to(Vector3(3.4,0,1.8))
-	await walk_to(stall.to_global(Vector3(0,0,2.7)))
+	await walk_to(stall.to_global(Vector3(0,0,2.15)))
 	player.rotation = stall.rotation
 	await frames(6)
 	assert(player.probe.target == stall)
@@ -122,16 +134,41 @@ func run() -> void:
 		await frames(3)
 		Input.action_release("interact")
 		await frames(3)
-	assert(player.wallet.cents == 500 and player.bag.grams == 0)
-	print("PASS sale")
-	await walk_to(Vector3(3.4,0,1.8))
-	await walk_to(Vector3(-3.45,0,2.1))
+	assert(player.wallet.cents == 100 and player.bag.grams == 0)
+	var store: SaleStall = farm.get_node("Shop")
+	await walk_to(store.to_global(Vector3(0,0,2.15)))
+	player.rotation = store.rotation
+	await frames(5)
+	assert(player.probe.target == store)
+	Input.action_press("interact")
+	await frames(2)
+	Input.action_release("interact")
+	assert(player.modal)
+	await capture("first_shop")
+	for child in farm.get_children():
+		if child.get_script() == preload("res://ui/skills.gd"):
+			child.select(player.progress.find("power"))
+			child.transact(player.progress.find("power"))
+			assert(player.probe.tool.power_g == 11 and player.wallet.cents == 50)
+			child.select(player.progress.find("bag"))
+			child.transact(player.progress.find("bag"))
+			child.close()
+	assert(player.bag.capacity == 150 and player.wallet.cents == 0)
+	print("PASS sale and first upgrade")
+	# Equip the late manual kit to clear the small block in one load.
+	assert(small.locked)
+	farm.world.unlock("mill")
+	for u in player.progress.TREE.items:
+		player.progress.levels[u.id] = 1
+	assert(player.progress.equip("knife"))
+	await walk_to(Vector3(1.7,0,1.4))
+	await walk_to(Vector3(-3.54,0,1.9))
 	player.rotation = Vector3.ZERO
-	player.camera.rotation.x = -.77
+	player.camera.rotation.x = -.36
 	await frames(6)
 	assert(player.probe.target == small)
 	var total := small.volume.total
-	for n in 40:
+	for n in 250:
 		if not is_instance_valid(small):
 			break
 		var point := Vector3.ZERO
@@ -141,14 +178,19 @@ func run() -> void:
 					if small.volume.solid(Vector3i(x,y,z)):
 						point = (Vector3(x,y,z)+Vector3.ONE*.5)*small.voxel_size
 		player.camera.look_at(small.to_global(point))
+		if small.pieces:
+			small.gather(player.camera.global_position,player.probe.tool,player.bag)
 		Input.action_press("extract")
-		await frames(25)
+		await frames(28)
+		while is_instance_valid(small) and small.updating():
+			OS.delay_msec(1)
+			await process_frame
 		Input.action_release("extract")
 	await frames(3)
 	assert(not is_instance_valid(small) and player.bag.grams == total)
 	assert(farm.get_node("HUD")._progress.text.is_empty())
 	print("PASS complete ",total)
 	# The dummy mixer follows wall time even when physics runs accelerated.
-	OS.delay_msec(350)
+	OS.delay_msec(850)
 	await frames(10)
 	quit()

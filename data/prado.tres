@@ -1,0 +1,177 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://data/catalog.gd" id="catalog"]
+[ext_resource type="Script" path="res://data/upgrade.gd" id="skill"]
+[ext_resource type="Texture2D" path="res://data/icons/power.svg" id="power"]
+[ext_resource type="Texture2D" path="res://data/icons/reach.svg" id="reach"]
+[ext_resource type="Texture2D" path="res://data/icons/knife.svg" id="knife"]
+[ext_resource type="Texture2D" path="res://data/icons/bag.svg" id="bag"]
+[ext_resource type="Texture2D" path="res://data/icons/move.svg" id="move"]
+[ext_resource type="Texture2D" path="res://data/icons/discount.svg" id="discount"]
+[ext_resource type="Texture2D" path="res://data/icons/grater.svg" id="grater"]
+[ext_resource type="Texture2D" path="res://data/icons/clock.svg" id="clock"]
+[ext_resource type="Texture2D" path="res://data/icons/sale.svg" id="sale"]
+[ext_resource type="Texture2D" path="res://data/icons/cheese.svg" id="cheese"]
+[ext_resource type="Texture2D" path="res://data/icons/star.svg" id="star"]
+
+[sub_resource type="Resource" id="prado_grip"]
+script = ExtResource("skill")
+id = "prado_grip"
+title = "Presa de pinza"
+description = "Arranca porciones mayores con las manos y el cuchillo."
+icon = ExtResource("power")
+category = "Fuerza"
+position = Vector2(-330, 1248)
+base_cents = 170000
+dependencies = ["master"]
+modifiers = {"power_pct":50}
+
+[sub_resource type="Resource" id="prado_reach"]
+script = ExtResource("skill")
+id = "prado_reach"
+title = "Brazo extendido"
+description = "Llega más lejos al extraer queso con ambas herramientas."
+icon = ExtResource("reach")
+category = "Fuerza"
+position = Vector2(-330, 1408)
+base_cents = 238000
+dependencies = ["prado_grip"]
+modifiers = {"reach_m":0.2}
+
+[sub_resource type="Resource" id="prado_blade"]
+script = ExtResource("skill")
+id = "prado_blade"
+title = "Cuña de corte"
+description = "Extrae más masa y profundiza el corte del cuchillo."
+icon = ExtResource("knife")
+category = "Fuerza"
+position = Vector2(-330, 1568)
+base_cents = 329000
+dependencies = ["prado_reach"]
+modifiers = {"depth_pct":10,"power_pct":25}
+
+[sub_resource type="Resource" id="prado_bag"]
+script = ExtResource("skill")
+id = "prado_bag"
+title = "Cesta de mimbre"
+description = "Aumenta la capacidad compartida de la mochila."
+icon = ExtResource("bag")
+category = "Transporte"
+position = Vector2(-110, 1248)
+base_cents = 176000
+dependencies = ["master"]
+modifiers = {"capacity_g":1000}
+
+[sub_resource type="Resource" id="prado_walk"]
+script = ExtResource("skill")
+id = "prado_walk"
+title = "Paso corto"
+description = "Avanza mientras mantienes R para cortar o rallar. La velocidad se calcula sobre la marcha normal."
+icon = ExtResource("move")
+category = "Transporte"
+position = Vector2(-110, 1408)
+base_cents = 230000
+dependencies = ["prado_bag"]
+modifiers = {"work_move_pct":20}
+
+[sub_resource type="Resource" id="prado_counter"]
+script = ExtResource("skill")
+id = "prado_counter"
+title = "Mostrador cercano"
+description = "Vende y abre los puestos desde más lejos."
+icon = ExtResource("discount")
+category = "Transporte"
+position = Vector2(-110, 1568)
+base_cents = 308000
+dependencies = ["prado_walk"]
+modifiers = {"counter_m":0.25}
+
+[sub_resource type="Resource" id="prado_cut"]
+script = ExtResource("skill")
+id = "prado_cut"
+title = "Corte de mesa"
+description = "Acorta el tiempo de cada lote de corte."
+icon = ExtResource("knife")
+category = "Agilidad"
+position = Vector2(110, 1248)
+base_cents = 162000
+dependencies = ["master"]
+modifiers = {"cut_pct":25}
+
+[sub_resource type="Resource" id="prado_grate"]
+script = ExtResource("skill")
+id = "prado_grate"
+title = "Rallado fino"
+description = "Termina antes cada lote de queso rallado."
+icon = ExtResource("grater")
+category = "Agilidad"
+position = Vector2(110, 1408)
+base_cents = 219000
+dependencies = ["prado_cut"]
+modifiers = {"grate_pct":25}
+
+[sub_resource type="Resource" id="prado_batch"]
+script = ExtResource("skill")
+id = "prado_batch"
+title = "Tabla doble"
+description = "Procesa más gramos por lote con ambos utensilios."
+icon = ExtResource("clock")
+category = "Agilidad"
+position = Vector2(110, 1568)
+base_cents = 319000
+dependencies = ["prado_grate"]
+modifiers = {"batch_g":100}
+
+[sub_resource type="Resource" id="prado_sale"]
+script = ExtResource("skill")
+id = "prado_sale"
+title = "Venta directa"
+description = "Mejora el precio de los tres tipos de queso."
+icon = ExtResource("sale")
+category = "Economía"
+position = Vector2(330, 1248)
+base_cents = 189000
+dependencies = ["master"]
+modifiers = {"sale_pct":5}
+
+[sub_resource type="Resource" id="prado_quality"]
+script = ExtResource("skill")
+id = "prado_quality"
+title = "Cata local"
+description = "Cobra más por el queso cortado y rallado."
+icon = ExtResource("cheese")
+category = "Economía"
+position = Vector2(330, 1408)
+base_cents = 257000
+dependencies = ["prado_sale"]
+modifiers = {"processed_pct":7}
+
+[sub_resource type="Resource" id="prado_order"]
+script = ExtResource("skill")
+id = "prado_order"
+title = "Cesta completa"
+description = "Gana una prima en toda la venta si llenas la mochila, incluso con una mezcla."
+icon = ExtResource("bag")
+category = "Economía"
+position = Vector2(330, 1568)
+base_cents = 335000
+dependencies = ["prado_quality"]
+modifiers = {"full_pct":6}
+
+[sub_resource type="Resource" id="prado_master"]
+script = ExtResource("skill")
+id = "prado_master"
+title = "Oficial de la granja"
+description = "Reduce la pausa entre extracciones con manos y cuchillo."
+icon = ExtResource("star")
+category = "Maestría"
+position = Vector2(0, 1728)
+base_cents = 567000
+dependencies = ["prado_blade","prado_counter","prado_batch","prado_order"]
+modifiers = {"rate_pct":15}
+special = true
+
+[resource]
+script = ExtResource("catalog")
+title = "Prado"
+items = Array[ExtResource("skill")]([SubResource("prado_grip"), SubResource("prado_reach"), SubResource("prado_blade"), SubResource("prado_bag"), SubResource("prado_walk"), SubResource("prado_counter"), SubResource("prado_cut"), SubResource("prado_grate"), SubResource("prado_batch"), SubResource("prado_sale"), SubResource("prado_quality"), SubResource("prado_order"), SubResource("prado_master")])

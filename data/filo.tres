@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Upgrade" format=3]
+
+[ext_resource type="Script" path="res://data/upgrade.gd" id="1"]
+[ext_resource type="Texture2D" path="res://data/icons/knife.svg" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "cut"
+title = "Filo ágil"
+description = "Corta los lotes más rápido al usar el cuchillo."
+icon = ExtResource("2")
+category = "Agilidad"
+position = Vector2(65, 408)
+base_cents = 1380
+dependencies = ["swift"]
+modifiers = {"cut_pct":35}
+special = false

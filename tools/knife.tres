@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="HarvestTool" format=3]
+
+[ext_resource type="Script" path="res://tools/tool.gd" id="1"]
+[ext_resource type="Resource" path="res://data/raw.tres" id="2"]
+[ext_resource type="Resource" path="res://data/cut.tres" id="3"]
+[ext_resource type="PackedScene" path="res://tools/crumbs.tscn" id="4"]
+
+[resource]
+script = ExtResource("1")
+power_g = 24
+radius = 0.1
+reach = 1.9
+interval = 0.45
+pattern = 2
+animation = &"knife"
+batch_g = 200
+seconds = 1.15
+source = ExtResource("2")
+output = ExtResource("3")
+particles = ExtResource("4")

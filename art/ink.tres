@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://art/ink.gdshader" id="1"]
+
+[resource]
+shader = ExtResource("1")
+render_priority = 100
+shader_parameter/ink = Color(0.188,0.169,0.149,1)
+shader_parameter/thickness = 2.0

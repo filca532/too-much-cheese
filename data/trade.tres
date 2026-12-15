@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Upgrade" format=3]
+
+[ext_resource type="Script" path="res://data/upgrade.gd" id="1"]
+[ext_resource type="Texture2D" path="res://data/icons/sale.svg" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "trade"
+title = "Clientela fiel"
+description = "Consigue mejores precios en cada venta."
+icon = ExtResource("2")
+category = "Economía"
+position = Vector2(440, 136)
+base_cents = 480
+dependencies = ["sale"]
+modifiers = {"sale_pct":6}
+special = false

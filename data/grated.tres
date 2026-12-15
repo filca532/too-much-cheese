@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="CheeseProduct" format=3]
+
+[ext_resource type="Script" path="res://data/product.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+processing = &"rallado"
+cents_per_kg = 5500

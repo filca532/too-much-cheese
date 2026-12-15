@@ -1,0 +1,177 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://data/catalog.gd" id="catalog"]
+[ext_resource type="Script" path="res://data/upgrade.gd" id="skill"]
+[ext_resource type="Texture2D" path="res://data/icons/power.svg" id="power"]
+[ext_resource type="Texture2D" path="res://data/icons/reach.svg" id="reach"]
+[ext_resource type="Texture2D" path="res://data/icons/knife.svg" id="knife"]
+[ext_resource type="Texture2D" path="res://data/icons/bag.svg" id="bag"]
+[ext_resource type="Texture2D" path="res://data/icons/move.svg" id="move"]
+[ext_resource type="Texture2D" path="res://data/icons/discount.svg" id="discount"]
+[ext_resource type="Texture2D" path="res://data/icons/grater.svg" id="grater"]
+[ext_resource type="Texture2D" path="res://data/icons/clock.svg" id="clock"]
+[ext_resource type="Texture2D" path="res://data/icons/sale.svg" id="sale"]
+[ext_resource type="Texture2D" path="res://data/icons/cheese.svg" id="cheese"]
+[ext_resource type="Texture2D" path="res://data/icons/star.svg" id="star"]
+
+[sub_resource type="Resource" id="feria_grip"]
+script = ExtResource("skill")
+id = "feria_grip"
+title = "Presión de palma"
+description = "Arranca porciones mayores con las manos y el cuchillo."
+icon = ExtResource("power")
+category = "Fuerza"
+position = Vector2(-330, 2528)
+base_cents = 561000
+dependencies = ["aldea_master"]
+modifiers = {"power_pct":70}
+
+[sub_resource type="Resource" id="feria_reach"]
+script = ExtResource("skill")
+id = "feria_reach"
+title = "Brazo de palanca"
+description = "Llega más lejos al extraer queso con ambas herramientas."
+icon = ExtResource("reach")
+category = "Fuerza"
+position = Vector2(-330, 2688)
+base_cents = 783000
+dependencies = ["feria_grip"]
+modifiers = {"reach_m":0.2}
+
+[sub_resource type="Resource" id="feria_blade"]
+script = ExtResource("skill")
+id = "feria_blade"
+title = "Corte en bloque"
+description = "Extrae más masa y profundiza el corte del cuchillo."
+icon = ExtResource("knife")
+category = "Fuerza"
+position = Vector2(-330, 2848)
+base_cents = 1086000
+dependencies = ["feria_reach"]
+modifiers = {"depth_pct":10,"power_pct":25}
+
+[sub_resource type="Resource" id="feria_bag"]
+script = ExtResource("skill")
+id = "feria_bag"
+title = "Cajón de feria"
+description = "Aumenta la capacidad compartida de la mochila."
+icon = ExtResource("bag")
+category = "Transporte"
+position = Vector2(-110, 2528)
+base_cents = 579000
+dependencies = ["aldea_master"]
+modifiers = {"capacity_g":3000}
+
+[sub_resource type="Resource" id="feria_walk"]
+script = ExtResource("skill")
+id = "feria_walk"
+title = "Paso ligero"
+description = "Avanza mientras mantienes R para cortar o rallar. La velocidad se calcula sobre la marcha normal."
+icon = ExtResource("move")
+category = "Transporte"
+position = Vector2(-110, 2688)
+base_cents = 757000
+dependencies = ["feria_bag"]
+modifiers = {"work_move_pct":20}
+
+[sub_resource type="Resource" id="feria_counter"]
+script = ExtResource("skill")
+id = "feria_counter"
+title = "Venta al paso"
+description = "Vende y abre los puestos desde más lejos."
+icon = ExtResource("discount")
+category = "Transporte"
+position = Vector2(-110, 2848)
+base_cents = 1015000
+dependencies = ["feria_walk"]
+modifiers = {"counter_m":0.25}
+
+[sub_resource type="Resource" id="feria_cut"]
+script = ExtResource("skill")
+id = "feria_cut"
+title = "Corte cruzado"
+description = "Acorta el tiempo de cada lote de corte."
+icon = ExtResource("knife")
+category = "Agilidad"
+position = Vector2(110, 2528)
+base_cents = 534000
+dependencies = ["aldea_master"]
+modifiers = {"cut_pct":25}
+
+[sub_resource type="Resource" id="feria_grate"]
+script = ExtResource("skill")
+id = "feria_grate"
+title = "Virutas largas"
+description = "Termina antes cada lote de queso rallado."
+icon = ExtResource("grater")
+category = "Agilidad"
+position = Vector2(110, 2688)
+base_cents = 721000
+dependencies = ["feria_cut"]
+modifiers = {"grate_pct":25}
+
+[sub_resource type="Resource" id="feria_batch"]
+script = ExtResource("skill")
+id = "feria_batch"
+title = "Mesa de feria"
+description = "Procesa más gramos por lote con ambos utensilios."
+icon = ExtResource("clock")
+category = "Agilidad"
+position = Vector2(110, 2848)
+base_cents = 1050000
+dependencies = ["feria_grate"]
+modifiers = {"batch_g":100}
+
+[sub_resource type="Resource" id="feria_sale"]
+script = ExtResource("skill")
+id = "feria_sale"
+title = "Precio de feria"
+description = "Mejora el precio de los tres tipos de queso."
+icon = ExtResource("sale")
+category = "Economía"
+position = Vector2(330, 2528)
+base_cents = 623000
+dependencies = ["aldea_master"]
+modifiers = {"sale_pct":5}
+
+[sub_resource type="Resource" id="feria_quality"]
+script = ExtResource("skill")
+id = "feria_quality"
+title = "Selección del jurado"
+description = "Cobra más por el queso cortado y rallado."
+icon = ExtResource("cheese")
+category = "Economía"
+position = Vector2(330, 2688)
+base_cents = 846000
+dependencies = ["feria_sale"]
+modifiers = {"processed_pct":7}
+
+[sub_resource type="Resource" id="feria_order"]
+script = ExtResource("skill")
+id = "feria_order"
+title = "Caja de exposición"
+description = "Gana una prima en toda la venta si llenas la mochila, incluso con una mezcla."
+icon = ExtResource("bag")
+category = "Economía"
+position = Vector2(330, 2848)
+base_cents = 1104000
+dependencies = ["feria_quality"]
+modifiers = {"full_pct":6}
+
+[sub_resource type="Resource" id="feria_master"]
+script = ExtResource("skill")
+id = "feria_master"
+title = "Estrella de la feria"
+description = "Aumenta la fuerza de extracción de ambos utensilios."
+icon = ExtResource("star")
+category = "Maestría"
+position = Vector2(0, 3008)
+base_cents = 1869000
+dependencies = ["feria_blade","feria_counter","feria_batch","feria_order"]
+modifiers = {"power_pct":65}
+special = true
+
+[resource]
+script = ExtResource("catalog")
+title = "Feria"
+items = Array[ExtResource("skill")]([SubResource("feria_grip"), SubResource("feria_reach"), SubResource("feria_blade"), SubResource("feria_bag"), SubResource("feria_walk"), SubResource("feria_counter"), SubResource("feria_cut"), SubResource("feria_grate"), SubResource("feria_batch"), SubResource("feria_sale"), SubResource("feria_quality"), SubResource("feria_order"), SubResource("feria_master")])

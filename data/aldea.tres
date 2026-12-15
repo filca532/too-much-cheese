@@ -1,0 +1,177 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://data/catalog.gd" id="catalog"]
+[ext_resource type="Script" path="res://data/upgrade.gd" id="skill"]
+[ext_resource type="Texture2D" path="res://data/icons/power.svg" id="power"]
+[ext_resource type="Texture2D" path="res://data/icons/reach.svg" id="reach"]
+[ext_resource type="Texture2D" path="res://data/icons/knife.svg" id="knife"]
+[ext_resource type="Texture2D" path="res://data/icons/bag.svg" id="bag"]
+[ext_resource type="Texture2D" path="res://data/icons/move.svg" id="move"]
+[ext_resource type="Texture2D" path="res://data/icons/discount.svg" id="discount"]
+[ext_resource type="Texture2D" path="res://data/icons/grater.svg" id="grater"]
+[ext_resource type="Texture2D" path="res://data/icons/clock.svg" id="clock"]
+[ext_resource type="Texture2D" path="res://data/icons/sale.svg" id="sale"]
+[ext_resource type="Texture2D" path="res://data/icons/cheese.svg" id="cheese"]
+[ext_resource type="Texture2D" path="res://data/icons/star.svg" id="star"]
+
+[sub_resource type="Resource" id="aldea_grip"]
+script = ExtResource("skill")
+id = "aldea_grip"
+title = "Agarre envolvente"
+description = "Arranca porciones mayores con las manos y el cuchillo."
+icon = ExtResource("power")
+category = "Fuerza"
+position = Vector2(-330, 1888)
+base_cents = 347000
+dependencies = ["prado_master"]
+modifiers = {"power_pct":60}
+
+[sub_resource type="Resource" id="aldea_reach"]
+script = ExtResource("skill")
+id = "aldea_reach"
+title = "Borde lejano"
+description = "Llega más lejos al extraer queso con ambas herramientas."
+icon = ExtResource("reach")
+category = "Fuerza"
+position = Vector2(-330, 2048)
+base_cents = 484000
+dependencies = ["aldea_grip"]
+modifiers = {"reach_m":0.2}
+
+[sub_resource type="Resource" id="aldea_blade"]
+script = ExtResource("skill")
+id = "aldea_blade"
+title = "Hoja ancha"
+description = "Extrae más masa y profundiza el corte del cuchillo."
+icon = ExtResource("knife")
+category = "Fuerza"
+position = Vector2(-330, 2208)
+base_cents = 671000
+dependencies = ["aldea_reach"]
+modifiers = {"depth_pct":10,"power_pct":25}
+
+[sub_resource type="Resource" id="aldea_bag"]
+script = ExtResource("skill")
+id = "aldea_bag"
+title = "Alforjas"
+description = "Aumenta la capacidad compartida de la mochila."
+icon = ExtResource("bag")
+category = "Transporte"
+position = Vector2(-110, 1888)
+base_cents = 358000
+dependencies = ["prado_master"]
+modifiers = {"capacity_g":2000}
+
+[sub_resource type="Resource" id="aldea_walk"]
+script = ExtResource("skill")
+id = "aldea_walk"
+title = "Paso seguro"
+description = "Avanza mientras mantienes R para cortar o rallar. La velocidad se calcula sobre la marcha normal."
+icon = ExtResource("move")
+category = "Transporte"
+position = Vector2(-110, 2048)
+base_cents = 468000
+dependencies = ["aldea_bag"]
+modifiers = {"work_move_pct":20}
+
+[sub_resource type="Resource" id="aldea_counter"]
+script = ExtResource("skill")
+id = "aldea_counter"
+title = "Puesto de camino"
+description = "Vende y abre los puestos desde más lejos."
+icon = ExtResource("discount")
+category = "Transporte"
+position = Vector2(-110, 2208)
+base_cents = 627000
+dependencies = ["aldea_walk"]
+modifiers = {"counter_m":0.25}
+
+[sub_resource type="Resource" id="aldea_cut"]
+script = ExtResource("skill")
+id = "aldea_cut"
+title = "Láminas iguales"
+description = "Acorta el tiempo de cada lote de corte."
+icon = ExtResource("knife")
+category = "Agilidad"
+position = Vector2(110, 1888)
+base_cents = 330000
+dependencies = ["prado_master"]
+modifiers = {"cut_pct":25}
+
+[sub_resource type="Resource" id="aldea_grate"]
+script = ExtResource("skill")
+id = "aldea_grate"
+title = "Rallado continuo"
+description = "Termina antes cada lote de queso rallado."
+icon = ExtResource("grater")
+category = "Agilidad"
+position = Vector2(110, 2048)
+base_cents = 446000
+dependencies = ["aldea_cut"]
+modifiers = {"grate_pct":25}
+
+[sub_resource type="Resource" id="aldea_batch"]
+script = ExtResource("skill")
+id = "aldea_batch"
+title = "Bandeja de servicio"
+description = "Procesa más gramos por lote con ambos utensilios."
+icon = ExtResource("clock")
+category = "Agilidad"
+position = Vector2(110, 2208)
+base_cents = 649000
+dependencies = ["aldea_grate"]
+modifiers = {"batch_g":100}
+
+[sub_resource type="Resource" id="aldea_sale"]
+script = ExtResource("skill")
+id = "aldea_sale"
+title = "Clientela fija"
+description = "Mejora el precio de los tres tipos de queso."
+icon = ExtResource("sale")
+category = "Economía"
+position = Vector2(330, 1888)
+base_cents = 385000
+dependencies = ["prado_master"]
+modifiers = {"sale_pct":5}
+
+[sub_resource type="Resource" id="aldea_quality"]
+script = ExtResource("skill")
+id = "aldea_quality"
+title = "Surtido de casa"
+description = "Cobra más por el queso cortado y rallado."
+icon = ExtResource("cheese")
+category = "Economía"
+position = Vector2(330, 2048)
+base_cents = 523000
+dependencies = ["aldea_sale"]
+modifiers = {"processed_pct":7}
+
+[sub_resource type="Resource" id="aldea_order"]
+script = ExtResource("skill")
+id = "aldea_order"
+title = "Pedido vecinal"
+description = "Gana una prima en toda la venta si llenas la mochila, incluso con una mezcla."
+icon = ExtResource("bag")
+category = "Economía"
+position = Vector2(330, 2208)
+base_cents = 682000
+dependencies = ["aldea_quality"]
+modifiers = {"full_pct":6}
+
+[sub_resource type="Resource" id="aldea_master"]
+script = ExtResource("skill")
+id = "aldea_master"
+title = "Proveedor de la aldea"
+description = "Añade espacio para procesar porciones mayores en cada tanda."
+icon = ExtResource("star")
+category = "Maestría"
+position = Vector2(0, 2368)
+base_cents = 1155000
+dependencies = ["aldea_blade","aldea_counter","aldea_batch","aldea_order"]
+modifiers = {"batch_g":150}
+special = true
+
+[resource]
+script = ExtResource("catalog")
+title = "Aldea"
+items = Array[ExtResource("skill")]([SubResource("aldea_grip"), SubResource("aldea_reach"), SubResource("aldea_blade"), SubResource("aldea_bag"), SubResource("aldea_walk"), SubResource("aldea_counter"), SubResource("aldea_cut"), SubResource("aldea_grate"), SubResource("aldea_batch"), SubResource("aldea_sale"), SubResource("aldea_quality"), SubResource("aldea_order"), SubResource("aldea_master")])

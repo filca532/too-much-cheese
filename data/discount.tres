@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Upgrade" format=3]
+
+[ext_resource type="Script" path="res://data/upgrade.gd" id="1"]
+[ext_resource type="Texture2D" path="res://data/icons/discount.svg" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "discount"
+title = "Cupón del gremio"
+description = "Ahorra en las herramientas que aún no hayas comprado."
+icon = ExtResource("2")
+category = "Economía"
+position = Vector2(295, 136)
+base_cents = 250
+dependencies = ["sale"]
+modifiers = {"discount_pct":5}
+special = false

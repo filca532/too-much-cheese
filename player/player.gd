@@ -15,6 +15,10 @@ extends CharacterBody3D
 @onready var bag: Inventory = $Inventory
 @onready var wallet: Wallet = $Wallet
 @onready var probe: InteractionProbe = $Camera/Probe
+var progress: Progression
+var modal := false
+var processing := 0.0
+var work_move := 0.0
 var _phase := 0.0
 var controls_active := true
 var last_motion_ms: int = -1
@@ -24,9 +28,40 @@ func _ready() -> void:
 	probe.add_exception(self)
 	probe.bag = bag
 	probe.wallet = wallet
+	progress = Progression.new(bag.capacity, speed, sprint_speed)
+	probe.harvested.connect(func(_tool: HarvestTool, _point: Vector3, amount: int):
+		if progress.equipped == "hands":
+			progress.practice(amount))
 	probe.harvested.connect($Camera/Hands.play)
+	progress.updated.connect(refresh)
+	refresh()
+
+func refresh() -> void:
+	var s := progress.stats()
+	speed = s.speed
+	sprint_speed = s.sprint
+	bag.capacity = s.capacity
+	probe.tool = s.tool
+	probe.counter_bonus = s.counter
+	work_move = s.work_move
+	processing = 0.0
+	$Camera/Hands.equip(probe.tool.animation)
+	bag.changed.emit(bag.grams, bag.capacity)
+
+func menu(open: bool) -> void:
+	modal = open
+	controls_active = not open
+	probe.input_enabled = not open
+	probe.wait_release = true
+	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE if open else Input.MOUSE_MODE_CAPTURED
 
 func _input(event: InputEvent) -> void:
+	if modal:
+		return
+	if controls_active:
+		for id in ["hands","knife","grater"]:
+			if event.is_action_pressed("slot_"+id):
+				progress.equip(id)
 	if event.is_action_pressed(&"release_mouse"):
 		controls_active = false
 		probe.input_enabled = false
@@ -49,9 +84,24 @@ func _input(event: InputEvent) -> void:
 		camera.rotation.x = clampf(camera.rotation.x - movement.y * sensitivity, -1.53, 1.53)
 
 func _physics_process(delta: float) -> void:
-	var active := controls_active
+	var t := probe.tool
+	var working := controls_active and Input.is_action_pressed("process_cheese") and t.batch_g > 0 and bag.amount(t.source) > 0
+	probe.input_enabled = controls_active and not working
+	if working:
+		if processing == 0:
+			$Camera/Hands.work(t)
+		processing += delta
+		if processing + .00001 >= t.seconds:
+			bag.process_batch(t)
+			processing = 0.0
+	elif processing > 0:
+		$Camera/Hands.equip(t.animation)
+		processing = 0
+	var active := controls_active and (not working or work_move > 0)
 	var input := Input.get_vector(&"left", &"right", &"forward", &"back") if active else Vector2.ZERO
 	var pace := sprint_speed if Input.is_action_pressed(&"sprint") else speed
+	if working:
+		pace = speed * work_move
 	var target := basis * Vector3(input.x, 0, input.y) * pace
 	var rate := braking if input.is_zero_approx() else acceleration
 	var horizontal := Vector3(velocity.x, 0, velocity.z).move_toward(target, rate * delta)
@@ -59,7 +109,7 @@ func _physics_process(delta: float) -> void:
 	velocity.z = horizontal.z
 	if not is_on_floor():
 		velocity += get_gravity() * delta
-	elif active and Input.is_action_just_pressed(&"jump"):
+	elif active and not working and Input.is_action_just_pressed(&"jump"):
 		velocity.y = jump_speed
 	move_and_slide()
 	var offset := 0.0
