@@ -1,5 +1,6 @@
 extends Resource
 
+@export var constellations: Array[Resource] = []
 @export var items: Array[Upgrade] = []
 @export var chapters: Array[Resource] = []
 @export var title := "Aprendizaje"

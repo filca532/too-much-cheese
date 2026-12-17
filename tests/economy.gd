@@ -21,7 +21,10 @@ func _initialize() -> void:
 	assert(FarmHUD.mass(1250000) == "1,25 t")
 	var p := Progression.new(bag.capacity,4.8,7.8)
 	var upgrade := p.find("bag")
-	assert(p.buy(upgrade,wallet) and wallet.cents == 51)
+	assert(not p.buy(upgrade,wallet) and wallet.cents == 101)
+	bag.deposit(raw,100)
+	assert(market.sell(bag,wallet) == 100)
+	assert(p.buy(upgrade,wallet) and wallet.cents == 81)
 	for i in 8:
 		assert(p.stats().capacity == [150,250,400,600,1000,1500,2500,5000][i])
 		assert(not p.buy(upgrade,wallet))

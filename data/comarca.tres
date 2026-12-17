@@ -18,157 +18,208 @@
 script = ExtResource("skill")
 id = "comarca_grip"
 title = "Manos de cantera"
-description = "Arranca porciones mayores con las manos y el cuchillo."
+description = "Fuerza +80 %."
 icon = ExtResource("power")
-category = "Fuerza"
-position = Vector2(-330, 3168)
+category = "Presa"
+constellation = "manual"
+scope = "hands"
+track = "power"
+depth = 1
 base_cents = 869000
-dependencies = ["feria_master"]
+dependencies = ["feria_grip"]
 modifiers = {"power_pct":80}
+special = false
 
 [sub_resource type="Resource" id="comarca_reach"]
 script = ExtResource("skill")
 id = "comarca_reach"
 title = "Fondo de rueda"
-description = "Llega más lejos al extraer queso con ambas herramientas."
+description = "Alcance +0,2 m."
 icon = ExtResource("reach")
-category = "Fuerza"
-position = Vector2(-330, 3328)
+category = "Alcance"
+constellation = "manual"
+scope = "hands"
+track = "reach"
+depth = 1
 base_cents = 1214000
-dependencies = ["comarca_grip"]
+dependencies = ["feria_reach"]
 modifiers = {"reach_m":0.2}
+special = false
 
 [sub_resource type="Resource" id="comarca_blade"]
 script = ExtResource("skill")
 id = "comarca_blade"
 title = "Sección profunda"
-description = "Extrae más masa y profundiza el corte del cuchillo."
+description = "Profundidad de la lámina +10 %. Fuerza +25 %."
 icon = ExtResource("knife")
-category = "Fuerza"
-position = Vector2(-330, 3488)
+category = "Filo"
+constellation = "knife"
+scope = "knife"
+track = "depth"
+depth = 2
 base_cents = 1684000
-dependencies = ["comarca_reach"]
+dependencies = ["feria_blade"]
 modifiers = {"depth_pct":10,"power_pct":25}
+special = true
 
 [sub_resource type="Resource" id="comarca_bag"]
 script = ExtResource("skill")
 id = "comarca_bag"
 title = "Cesta de reparto"
-description = "Aumenta la capacidad compartida de la mochila."
+description = "Capacidad +4000 g."
 icon = ExtResource("bag")
-category = "Transporte"
-position = Vector2(-110, 3168)
+category = "Bolsas"
+constellation = "transport"
+scope = "global"
+track = "bag8"
+depth = 5
 base_cents = 897000
-dependencies = ["feria_master"]
+dependencies = ["feria_bag"]
 modifiers = {"capacity_g":4000}
+special = true
 
 [sub_resource type="Resource" id="comarca_walk"]
 script = ExtResource("skill")
 id = "comarca_walk"
 title = "Marcha constante"
-description = "Avanza mientras mantienes R para cortar o rallar. La velocidad se calcula sobre la marcha normal."
+description = "Marcha al procesar +10 %."
 icon = ExtResource("move")
-category = "Transporte"
-position = Vector2(-110, 3328)
+category = "En marcha"
+constellation = "agility"
+scope = "global"
+track = "balance"
+depth = 2
 base_cents = 1173000
-dependencies = ["comarca_bag"]
-modifiers = {"work_move_pct":20}
+dependencies = ["feria_walk"]
+modifiers = {"work_move_pct":10}
+special = true
 
 [sub_resource type="Resource" id="comarca_counter"]
 script = ExtResource("skill")
 id = "comarca_counter"
 title = "Ruta de reparto"
-description = "Vende y abre los puestos desde más lejos."
+description = "Alcance en puestos +0,25 m."
 icon = ExtResource("discount")
-category = "Transporte"
-position = Vector2(-110, 3488)
+category = "Puestos"
+constellation = "transport"
+scope = "global"
+track = "counter"
+depth = 1
 base_cents = 1573000
-dependencies = ["comarca_walk"]
+dependencies = ["feria_counter"]
 modifiers = {"counter_m":0.25}
+special = false
 
 [sub_resource type="Resource" id="comarca_cut"]
 script = ExtResource("skill")
 id = "comarca_cut"
 title = "Filo preciso"
-description = "Acorta el tiempo de cada lote de corte."
+description = "Velocidad de corte +25 %."
 icon = ExtResource("knife")
-category = "Agilidad"
-position = Vector2(110, 3168)
+category = "Corte"
+constellation = "knife"
+scope = "knife"
+track = "cut"
+depth = 1
 base_cents = 828000
-dependencies = ["feria_master"]
+dependencies = ["feria_cut"]
 modifiers = {"cut_pct":25}
+special = false
 
 [sub_resource type="Resource" id="comarca_grate"]
 script = ExtResource("skill")
 id = "comarca_grate"
 title = "Copos uniformes"
-description = "Termina antes cada lote de queso rallado."
+description = "Velocidad de rallado +25 %."
 icon = ExtResource("grater")
-category = "Agilidad"
-position = Vector2(110, 3328)
+category = "Cadencia"
+constellation = "grater"
+scope = "grater"
+track = "grate"
+depth = 1
 base_cents = 1118000
-dependencies = ["comarca_cut"]
+dependencies = ["feria_grate"]
 modifiers = {"grate_pct":25}
+special = false
 
 [sub_resource type="Resource" id="comarca_batch"]
 script = ExtResource("skill")
 id = "comarca_batch"
 title = "Banco de trabajo"
-description = "Procesa más gramos por lote con ambos utensilios."
+description = "Cantidad por lote +100 g."
 icon = ExtResource("clock")
-category = "Agilidad"
-position = Vector2(110, 3488)
+category = "Corte"
+constellation = "knife"
+scope = "knife"
+track = "artisan"
+depth = 2
 base_cents = 1628000
-dependencies = ["comarca_grate"]
+dependencies = ["feria_batch"]
 modifiers = {"batch_g":100}
+special = true
 
 [sub_resource type="Resource" id="comarca_sale"]
 script = ExtResource("skill")
 id = "comarca_sale"
 title = "Red de tiendas"
-description = "Mejora el precio de los tres tipos de queso."
+description = "Precio de venta +2 %."
 icon = ExtResource("sale")
-category = "Economía"
-position = Vector2(330, 3168)
+category = "Ventas"
+constellation = "commerce"
+scope = "commerce"
+track = "trade"
+depth = 2
 base_cents = 966000
-dependencies = ["feria_master"]
-modifiers = {"sale_pct":5}
+dependencies = ["feria_sale"]
+modifiers = {"sale_pct":2}
+special = true
 
 [sub_resource type="Resource" id="comarca_quality"]
 script = ExtResource("skill")
 id = "comarca_quality"
 title = "Reserva artesana"
-description = "Cobra más por el queso cortado y rallado."
+description = "Prima por cortado y rallado +2 %."
 icon = ExtResource("cheese")
-category = "Economía"
-position = Vector2(330, 3328)
+category = "Elaborados"
+constellation = "commerce"
+scope = "commerce"
+track = "deli"
+depth = 1
 base_cents = 1311000
-dependencies = ["comarca_sale"]
-modifiers = {"processed_pct":7}
+dependencies = ["feria_quality"]
+modifiers = {"processed_pct":2}
+special = false
 
 [sub_resource type="Resource" id="comarca_order"]
 script = ExtResource("skill")
 id = "comarca_order"
 title = "Envío comarcal"
-description = "Gana una prima en toda la venta si llenas la mochila, incluso con una mezcla."
+description = "Prima con la mochila llena +2 %."
 icon = ExtResource("bag")
-category = "Economía"
-position = Vector2(330, 3488)
+category = "Entrega"
+constellation = "commerce"
+scope = "commerce"
+track = "full"
+depth = 1
 base_cents = 1711000
-dependencies = ["comarca_quality"]
-modifiers = {"full_pct":6}
+dependencies = ["feria_order"]
+modifiers = {"full_pct":2}
+special = false
 
 [sub_resource type="Resource" id="comarca_master"]
 script = ExtResource("skill")
 id = "comarca_master"
 title = "Maestría comarcal"
-description = "Aumenta las tarifas de todas las porciones elaboradas."
+description = "Prima por cortado y rallado +4 %."
 icon = ExtResource("star")
-category = "Maestría"
-position = Vector2(0, 3648)
+category = "Elaborados"
+constellation = "commerce"
+scope = "commerce"
+track = "merchant"
+depth = 2
 base_cents = 2898000
-dependencies = ["comarca_blade","comarca_counter","comarca_batch","comarca_order"]
-modifiers = {"processed_pct":15}
+dependencies = ["merchant"]
+modifiers = {"processed_pct":4}
 special = true
 
 [resource]

@@ -25,6 +25,36 @@ func scene() -> void:
 	await physics_frame
 	await physics_frame
 
+func check_legacy() -> void:
+	var store = farm.store
+	var old: Dictionary = store.snapshot(player,farm.world)
+	old.erase("legacy")
+	old.version = 1
+	old.levels = {"depth":1,"master":1,"prado_grip":1}
+	old.left = old.left.duplicate()
+	old.opened = old.opened.duplicate()
+	for id in D.BLOCKS:
+		old.left[id] = D.mass(id,true)
+	var b: Dictionary = D.BLOCKS.mill
+	var v := CheeseVolume.new(b.size,D.STEP,1,D.profile(b))
+	var hit := (Vector3(v.fragments().front())+Vector3.ONE*.5)*D.STEP
+	old.extracted = v.carve(hit,player.probe.tool,10)
+	old.left.mill -= old.extracted
+	old.opened.mill = true
+	old.fields.mill = v.pack()
+	var bytes := var_to_bytes(old)
+	var path := SAVE+".legacy"
+	var file := FileAccess.open(path,FileAccess.WRITE)
+	file.store_buffer(store.digest(bytes))
+	file.store_buffer(bytes)
+	file.close()
+	var data: Dictionary = store.read(path)
+	assert(data.legacy and store.validate(data,player,farm.world))
+	assert(data.levels == old.levels and data.cash == old.cash)
+	assert(data.volumes.mill.pack() == old.fields.mill and data.volumes.mill.remaining == old.left.mill)
+	DirAccess.remove_absolute(ProjectSettings.globalize_path(path))
+	print("PASS v1 field migration")
+
 func run() -> void:
 	if not "--resume" in OS.get_cmdline_user_args():
 		for suffix in ["",".bak",".tmp"]:
@@ -32,6 +62,7 @@ func run() -> void:
 				DirAccess.remove_absolute(ProjectSettings.globalize_path(SAVE+suffix))
 		await scene()
 		assert(player.bag.capacity == 100 and not player.wallet.cents)
+		check_legacy()
 		farm.journal.open()
 		assert(player.modal and farm.journal.visible)
 		farm.journal.close()
@@ -43,12 +74,11 @@ func run() -> void:
 			var point := first.to_global((Vector3(v.fragments().front())+Vector3.ONE*.5)*v.step)
 			var n := first.use(point,player.probe.tool,player.bag,null)
 			assert(n > 0)
-			player.progress.practice(n)
 			total += n
 			if not player.bag.free_space():
 				assert(market.sell(player.bag,player.wallet) > 0)
 				assert(market.sell(player.bag,player.wallet) == 0)
-				if not player.progress.level("power"):
+				if not player.progress.level("power") and player.wallet.cents >= player.progress.price(player.progress.find("power")):
 					assert(player.progress.buy(player.progress.find("power"),player.wallet))
 					await process_frame
 					await process_frame
@@ -64,14 +94,17 @@ func run() -> void:
 			var n := first.gather(D.BLOCKS.meadow.pos,player.probe.tool,player.bag)
 			assert(n > 0)
 			total += n
-		assert(total+1 == 625 and player.probe.tool.power_g == 13)
+		assert(total+1 == 625 and player.probe.tool.power_g == 2)
 		assert(not farm.world.remove("meadow",1))
 		farm.world.grant("grip")
-		assert(player.probe.tool.power_g == 13 and farm.world.gifts.size() == 1)
+		assert(player.probe.tool.power_g == 2 and farm.world.gifts.size() == 1)
 		assert(not farm.blocks.mill.locked and not farm.blocks.hay.locked and farm.blocks.ridge.locked)
 		player.bag.take_all()
 		player.wallet.credit(8000)
 		assert(player.progress.buy(player.progress.find("knife"),player.wallet))
+		player.wallet.credit(300000)
+		for skill in ["edge","depth","steel","cut","artisan","master"]:
+			assert(player.progress.buy(player.progress.find(skill),player.wallet))
 		for id in ["mill","hay"]:
 			var b: CheeseBlock = farm.blocks[id]
 			assert(b.use(D.BLOCKS[id].pos+Vector3.UP*.15,player.probe.tool,player.bag,null) > 0)
@@ -91,8 +124,10 @@ func run() -> void:
 
 	await scene()
 	var data: Dictionary = farm.store.read(SAVE)
+	assert(not player.hold_unlocked)
 	assert(not farm.blocks.has("meadow") and farm.world.gifts.size() == 1)
 	assert(player.progress.equipped == "knife" and player.progress.level("power"))
+	assert(player.progress.unlocked(player.progress.stars.knife) and player.progress.level(player.progress.stars.knife.mastery))
 	assert(is_equal_approx(player.rotation.y,.54) and is_equal_approx(player.camera.rotation.x,-.3))
 	var size: int = farm.store.size
 	for i in 3:
@@ -119,6 +154,7 @@ func run() -> void:
 	var w = farm.world
 	for id in ["mill","hay","ridge"]:
 		assert(w.remove(id,w.left[id]))
+		assert(player.probe.continuous_enabled == (id != "mill"))
 	assert(not w.rewards.has("workshop"))
 	assert(w.remove("peak",25000) and w.rewards.has("workshop") and not w.rewards.has("blueprint"))
 	assert(w.remove("peak",w.left.peak))
@@ -127,10 +163,12 @@ func run() -> void:
 	await process_frame
 	assert(farm.save_game())
 	await scene()
+	assert(player.hold_unlocked and player.probe.continuous_enabled)
 	assert(farm.blocks.size() == 1 and farm.blocks.has("delivery") and farm.world.gifts.size() == 5 and farm.world.fields.is_empty())
 	assert(player.bag.capacity == 150 and market.bonus_percent == 5)
 	farm.restart.call_deferred(true)
 	await scene_changed
+	assert(not current_scene.get_node("Player").probe.continuous_enabled)
 	assert(current_scene.world.gifts.is_empty() and current_scene.get_node("Player").wallet.cents == 0)
 	print("PASS workshop, blueprint, completed save and new game")
 	quit()

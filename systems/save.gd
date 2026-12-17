@@ -2,7 +2,7 @@ extends RefCounted
 
 const D = preload("res://data/world.gd")
 const Territory = preload("res://systems/territory.gd")
-const VERSION := 1
+const VERSION := 2
 const STAGES := [Progression.RAW,preload("res://data/cut.tres"),preload("res://data/grated.tres")]
 var path := "user://valle.sav"
 var protected := false
@@ -23,8 +23,8 @@ func snapshot(player: Farmer, world: Territory) -> Dictionary:
 		var v: CheeseVolume = world.fields[id]
 		if v.remaining and v.remaining < v.total:
 			fields[id] = v.pack()
-	return {"version":VERSION,"position":player.position,"yaw":player.rotation.y,"pitch":player.camera.rotation.x,
-		"cash":player.wallet.cents,"earned":p.earned,"hands":p.hand_grams,"items":items,
+	return {"version":VERSION,"legacy":world.legacy,"position":player.position,"yaw":player.rotation.y,"pitch":player.camera.rotation.x,
+		"best_sale":player.wallet.best_sale,"cash":player.wallet.cents,"earned":p.earned,"hands":0,"items":items,
 		"levels":p.levels,"slot":p.equipped,"gifts":world.gifts,"opened":world.opened,
 		"rewards":world.rewards,"left":world.left,"fields":fields,"extracted":world.extracted,
 		"seconds":world.seconds,"zone":world.active,"delivered_g":world.delivered_g}
@@ -46,11 +46,17 @@ func read(file_name: String) -> Dictionary:
 	if digest(body) != checksum:
 		return {}
 	var raw = bytes_to_var(body)
+	if raw is Dictionary and raw.get("version") == 1:
+		raw.legacy = true
+		raw.version = VERSION
 	if raw is Dictionary and raw.get("version") == VERSION:
 		return raw
 	return {}
 
 func write(player: Farmer, world: Territory, explicit := false) -> bool:
+	if OS.is_debug_build() and player.bag.grams > player.bag.capacity-player.progress.temporary.get("capacity_g",0):
+		message = "Vacía el exceso de la mochila de prueba antes de guardar"
+		return false
 	if protected and not explicit:
 		return false
 	var start := Time.get_ticks_usec()
@@ -92,12 +98,13 @@ func load_game(player: Farmer, world: Territory) -> bool:
 		p.levels = data.levels
 		p.equipped = data.slot
 		p.earned = data.earned
-		p.hand_grams = data.hands
 		player.wallet.cents = data.cash
+		player.wallet.best_sale = data.best_sale
 		player.position = data.position
 		player.rotation.y = data.yaw
 		player.camera.rotation.x = data.pitch
 		world.active = data.zone
+		world.legacy = data.legacy
 		world.left.merge(data.left,true)
 		world.fields = data.volumes
 		world.extracted = data.extracted
@@ -127,6 +134,8 @@ func resolve(item: Array) -> CheeseProduct:
 
 # Validate in isolation before touching the live scene.
 func validate(d: Dictionary, player: Farmer, world: Territory) -> bool:
+	if not d.has("best_sale"):
+		d.best_sale = 0
 	if not d.has("delivered_g"):
 		d.delivered_g = 0
 	var snapshot_template := snapshot(player,world)
@@ -135,7 +144,7 @@ func validate(d: Dictionary, player: Farmer, world: Territory) -> bool:
 			return false
 	if not d.position.is_finite() or not is_finite(d.yaw) or not is_finite(d.pitch) or not is_finite(d.seconds):
 		return false
-	if not D.ZONES.has(d.zone) or not D.ZONES[d.zone].scene or not d.opened.has(d.zone) or min(d.cash,d.earned,d.hands,d.seconds) < 0:
+	if not D.ZONES.has(d.zone) or not D.ZONES[d.zone].scene or not d.opened.has(d.zone) or min(d.best_sale,d.cash,d.earned,d.hands,d.seconds) < 0:
 		return false
 	var p := Progression.new(player.progress.base_capacity,player.progress.walk,player.progress.sprint)
 	for id in d.opened:
@@ -153,17 +162,18 @@ func validate(d: Dictionary, player: Farmer, world: Territory) -> bool:
 		if not D.BLOCKS.has(id) or not d.left[id] is int:
 			return false
 		var b: Dictionary = D.BLOCKS[id]
+		var total := D.mass(id,d.legacy)
 		var n: int = d.left[id]
-		if n < 0 or n > b.grams or (n < b.grams and not d.opened.has(id)):
+		if n < 0 or n > total or (n < total and not d.opened.has(id)):
 			return false
-		extracted += b.grams-n
+		extracted += total-n
 		if n == 0 and not d.gifts.has(b.passive):
 			return false
-		if n > 0 and n < b.grams:
+		if n > 0 and n < total:
 			if not d.fields.get(id) is PackedByteArray:
 				return false
-			var v := CheeseVolume.new(b.size,D.STEP,D.KINDS[b.kind].density,D.profile(b))
-			if v.total != b.grams or not v.restore(d.fields[id],n):
+			var v := CheeseVolume.new(b.size,D.STEP,1 if d.legacy else D.KINDS[b.kind].density,D.profile(b))
+			if v.total != total or not v.restore(d.fields[id],n):
 				return false
 			d.volumes[id] = v
 	if d.delivered_g < 0 or d.delivered_g > D.DELIVERY_COUNT*D.DELIVERY_MASS:
@@ -187,6 +197,7 @@ func validate(d: Dictionary, player: Farmer, world: Territory) -> bool:
 		if not D.GIFTS.has(id) or not D.BLOCKS.has(d.gifts[id]) or D.BLOCKS[d.gifts[id]].passive != id:
 			return false
 	var test := Territory.new(p)
+	test.legacy = d.legacy
 	test.gifts = d.gifts
 	test.left.merge(d.left,true)
 	test.extracted = extracted

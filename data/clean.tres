@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Upgrade" format=3]
+
+[ext_resource type="Script" path="res://data/upgrade.gd" id="1"]
+[ext_resource type="Texture2D" path="res://data/icons/knife.svg" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "clean"
+title = "Corte limpio"
+description = "Alcance +0,45 m. Frecuencia de extracción +15 %."
+icon = ExtResource("2")
+category = "Pulso"
+constellation = "knife"
+scope = "knife"
+track = "clean"
+depth = 2
+position = Vector2(132, -246)
+base_cents = 8700
+dependencies = ["slice"]
+modifiers = {"reach_m":0.45,"rate_pct":15}
+special = true

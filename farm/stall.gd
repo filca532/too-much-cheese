@@ -8,9 +8,7 @@ var is_shop: bool:
 	get: return kind != Kind.SALE
 
 @onready var market: Market = $Market
-@onready var audio: AudioStreamPlayer3D = $Audio
 @onready var _sign := Label3D.new()
-var _bell := Tones.note(880, 880, .28)
 
 func _ready() -> void:
 	prompt = "E   ·   Vender todo"
@@ -53,7 +51,7 @@ func _ready() -> void:
 		Geometry.piece(self,peg,Vector3(side*1.17,2.08,.95),Geometry.P.CHEESE).rotation.x = PI/2
 	add_child(_sign)
 	_sign.position = Vector3(0,2.08,.96)
-	_sign.text = ["VENTA DE QUESO","HABILIDADES","HERRAMIENTAS","ROBÓTICA"][kind]
+	_sign.text = ["VENTA DE QUESO","HABILIDADES","HERRAMIENTAS","Taller del poblado"][kind]
 	_sign.font_size = 66
 	_sign.outline_size = 4
 	_sign.pixel_size = .0038
@@ -67,7 +65,6 @@ func _ready() -> void:
 	window.shape = shape
 	add_child(window)
 	window.position = Vector3(0,1.47,.74)
-	audio.stream = _bell
 
 func focus(active: bool) -> void:
 	_sign.modulate = Color.WHITE if active else Color("#ffebaa")
@@ -78,15 +75,4 @@ func use(_point: Vector3, _tool: HarvestTool, bag: Inventory, wallet: Wallet) ->
 	if is_shop:
 		shopping.emit()
 		return 0
-	if bag.grams == 0:
-		return 0
-	var proceeds := market.sell(bag, wallet)
-	audio.pitch_scale = 1.0
-	audio.play()
-	var tween := create_tween()
-	tween.tween_property(_sign, "scale", Vector3.ONE*1.11, .11)
-	tween.tween_callback(func() -> void:
-		audio.pitch_scale = 1.5
-		audio.play())
-	tween.tween_property(_sign, "scale", Vector3.ONE, .22)
-	return proceeds
+	return market.sell(bag, wallet)

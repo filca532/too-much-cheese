@@ -6,12 +6,16 @@
 [resource]
 script = ExtResource("1")
 id = "depth"
-title = "Corte profundo"
-description = "Alarga la hoja en la dirección del corte. También potencia las manos."
+title = "Filo II"
+description = "Fuerza +45 %. Profundidad de la lámina +35 %."
 icon = ExtResource("2")
-category = "Fuerza"
-position = Vector2(-330, 408)
+category = "Filo"
+constellation = "knife"
+scope = "knife"
+track = "depth"
+depth = 2
+position = Vector2(-240, -190)
 base_cents = 1550
-dependencies = ["expert"]
-modifiers = {"depth_pct":35,"power_pct":45}
-special = false
+dependencies = ["edge"]
+modifiers = {"power_pct":45,"depth_pct":35}
+special = true

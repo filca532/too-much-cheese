@@ -1,0 +1,18 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://data/constellation.gd" id="1"]
+[ext_resource type="Texture2D" path="res://data/icons/sale.svg" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "commerce"
+title = "Comercio"
+description = "Negocia precios, reserva un descuento y consigue primas por entregar la mochila llena."
+icon = ExtResource("2")
+tint = Color(1.0000, 0.8118, 0.3765, 1)
+atlas_position = Vector2(-380, 141)
+center_id = "origin_commerce"
+scope = "commerce"
+tool_id = ""
+mastery = "merchant"
+nodes = ["sale","trade","prado_sale","aldea_sale","feria_sale","comarca_sale","cumbre_sale","discount","deli","prado_quality","aldea_quality","feria_quality","comarca_quality","cumbre_quality","fair","merchant","comarca_master","full","prado_order","aldea_order","feria_order","comarca_order","cumbre_order","reserve"]

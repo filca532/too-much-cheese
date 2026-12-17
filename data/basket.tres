@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Upgrade" format=3]
+
+[ext_resource type="Script" path="res://data/upgrade.gd" id="1"]
+[ext_resource type="Texture2D" path="res://data/icons/bag.svg" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "basket"
+title = "Tolva grande"
+description = "Cantidad por lote +150 g."
+icon = ExtResource("2")
+category = "Carga"
+constellation = "grater"
+scope = "grater"
+track = "basket"
+depth = 2
+position = Vector2(252, -174)
+base_cents = 23000
+dependencies = ["hopper"]
+modifiers = {"batch_g":150}
+special = true

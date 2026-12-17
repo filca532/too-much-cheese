@@ -1,0 +1,18 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://data/constellation.gd" id="1"]
+[ext_resource type="Texture2D" path="res://data/icons/power.svg" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "manual"
+title = "Extracción manual"
+description = "Arranca porciones a mano. Ajusta la fuerza, el ritmo y el alcance."
+icon = ExtResource("2")
+tint = Color(1.0000, 0.6000, 0.4510, 1)
+atlas_position = Vector2(-380, -141)
+center_id = "origin_manual"
+scope = "hands"
+tool_id = ""
+mastery = "expert"
+nodes = ["power","prado_grip","aldea_grip","feria_grip","comarca_grip","cumbre_grip","feria_master","press","reach","prado_reach","aldea_reach","feria_reach","comarca_reach","cumbre_reach","expert","speed","tempo","swift","prado_master","area","force","giant"]

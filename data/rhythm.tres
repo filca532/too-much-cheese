@@ -1,17 +1,21 @@
-[gd_resource type="Resource" script_class="Upgrade" format=3]
+[gd_resource type="Resource" script_class="Upgrade" format=3 uid="uid://blr1w4kf5jfma"]
 
-[ext_resource type="Script" path="res://data/upgrade.gd" id="1"]
-[ext_resource type="Texture2D" path="res://data/icons/star.svg" id="2"]
+[ext_resource type="Script" uid="uid://tgmijunl7gri" path="res://data/upgrade.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cft2e6fioiayh" path="res://data/icons/star.svg" id="2"]
 
 [resource]
 script = ExtResource("1")
 id = "rhythm"
-title = "Ritmo perfecto"
-description = "Combina extracciones rápidas con lotes grandes."
+title = "Lote magistral"
+description = "Cantidad por lote +150 g. Velocidad de rallado +25 %."
 icon = ExtResource("2")
-category = "Agilidad"
-position = Vector2(145, 680)
+category = "Carga"
+constellation = "grater"
+scope = "grater"
+track = "rhythm"
+depth = 2
+position = Vector2(0, -249)
 base_cents = 55000
-dependencies = ["artisan"]
-modifiers = {"rate_pct":35,"batch_g":100}
+dependencies = ["grate","hopper"]
+modifiers = {"batch_g":150,"grate_pct":25}
 special = true

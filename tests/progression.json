@@ -1,3192 +1,3736 @@
 {
 	"Bloques": {
-		"balance": 115310,
+		"balance": 7964,
 		"capacity_g": 5050,
 		"distance_m": 13.8907346725464,
-		"extracted_g": 102347,
-		"gross": 627420,
-		"initial_g": 7174583,
-		"longest_purchase_gap_s": 208.904358837106,
-		"manual_finish_s": 56234.4376614252,
-		"manual_g_s": 129.922091672708,
+		"extracted_g": 92158,
+		"gross": 270834,
+		"initial_g": 7184594,
+		"longest_purchase_gap_s": 321.377681916698,
+		"manual_finish_s": 104722.068949518,
+		"manual_g_s": 68.9107406447369,
 		"milestones_s": {
-			"hay": 581.352245539928,
-			"meadow": 136.791050346692,
-			"mill": 308.398776536295,
-			"open_hay": 136.791050346692,
-			"open_mill": 136.791050346692,
-			"open_peak": 581.352245539928,
-			"open_ridge": 308.398776536295,
-			"ridge": 1017.19058287847,
-			"workshop": 1380.17018117861
+			"hay": 912.469135859585,
+			"meadow": 109.235289351145,
+			"mill": 436.41879344411,
+			"open_hay": 109.235289351145,
+			"open_mill": 109.235289351145,
+			"open_peak": 912.469135859585,
+			"open_ridge": 436.41879344411,
+			"ridge": 1276.73129639539,
+			"workshop": 1564.37931574816
 		},
 		"minutes": [
 			{
-				"balance": 100,
-				"cents": 100,
-				"gross": 100,
-				"invested": 0,
+				"balance": 80,
+				"cents": 200,
+				"gross": 200,
+				"invested": 120,
 				"minute": 1
 			},
 			{
-				"balance": 200,
-				"cents": 400,
-				"gross": 500,
-				"invested": 300,
+				"balance": 265,
+				"cents": 425,
+				"gross": 625,
+				"invested": 360,
 				"minute": 2
 			},
 			{
-				"balance": 71,
-				"cents": 411,
-				"gross": 911,
-				"invested": 840,
+				"balance": 108,
+				"cents": 263,
+				"gross": 888,
+				"invested": 780,
 				"minute": 3
 			},
 			{
-				"balance": 246,
-				"cents": 890,
-				"gross": 1801,
-				"invested": 1555,
+				"balance": 3,
+				"cents": 865,
+				"gross": 1753,
+				"invested": 1750,
 				"minute": 4
 			},
 			{
-				"balance": 219,
+				"balance": 1,
 				"cents": 668,
-				"gross": 2469,
-				"invested": 2250,
+				"gross": 2421,
+				"invested": 2420,
 				"minute": 5
 			},
 			{
-				"balance": 365,
-				"cents": 1396,
-				"gross": 3865,
-				"invested": 3500,
+				"balance": 329,
+				"cents": 668,
+				"gross": 3089,
+				"invested": 2760,
 				"minute": 6
 			},
 			{
-				"balance": 389,
-				"cents": 1224,
-				"gross": 5089,
-				"invested": 4700,
+				"balance": 415,
+				"cents": 1336,
+				"gross": 4425,
+				"invested": 4010,
 				"minute": 7
 			},
 			{
-				"balance": 177,
-				"cents": 2588,
-				"gross": 7677,
-				"invested": 7500,
+				"balance": 324,
+				"cents": 1109,
+				"gross": 5534,
+				"invested": 5210,
 				"minute": 8
 			},
 			{
-				"balance": 217,
-				"cents": 1910,
-				"gross": 9587,
-				"invested": 9370,
+				"balance": 112,
+				"cents": 2588,
+				"gross": 8122,
+				"invested": 8010,
 				"minute": 9
 			},
 			{
-				"balance": 590,
-				"cents": 3053,
-				"gross": 12640,
-				"invested": 12050,
+				"balance": 1102,
+				"cents": 1910,
+				"gross": 10032,
+				"invested": 8930,
 				"minute": 10
 			},
 			{
-				"balance": 2676,
-				"cents": 2086,
-				"gross": 14726,
-				"invested": 12050,
+				"balance": 762,
+				"cents": 1910,
+				"gross": 11942,
+				"invested": 11180,
 				"minute": 11
 			},
 			{
-				"balance": 388,
-				"cents": 4172,
-				"gross": 18898,
-				"invested": 18510,
+				"balance": 1292,
+				"cents": 1910,
+				"gross": 13852,
+				"invested": 12560,
 				"minute": 12
 			},
 			{
-				"balance": 5650,
-				"cents": 8912,
-				"gross": 27810,
-				"invested": 22160,
+				"balance": 3202,
+				"cents": 1910,
+				"gross": 15762,
+				"invested": 12560,
 				"minute": 13
 			},
 			{
-				"balance": 1962,
-				"cents": 8912,
-				"gross": 36722,
-				"invested": 34760,
+				"balance": 7022,
+				"cents": 3820,
+				"gross": 19582,
+				"invested": 12560,
 				"minute": 14
 			},
 			{
-				"balance": 5693,
-				"cents": 7331,
-				"gross": 44053,
-				"invested": 38360,
+				"balance": 1004,
+				"cents": 4092,
+				"gross": 23674,
+				"invested": 22670,
 				"minute": 15
 			},
 			{
-				"balance": 12059,
-				"cents": 15366,
-				"gross": 59419,
-				"invested": 47360,
+				"balance": 12511,
+				"cents": 11507,
+				"gross": 35181,
+				"invested": 22670,
 				"minute": 16
 			},
 			{
-				"balance": 27425,
-				"cents": 15366,
-				"gross": 74785,
-				"invested": 47360,
+				"balance": 8450,
+				"cents": 12139,
+				"gross": 47320,
+				"invested": 38870,
 				"minute": 17
 			},
 			{
-				"balance": 42739,
-				"cents": 15314,
-				"gross": 90099,
-				"invested": 47360,
+				"balance": 7133,
+				"cents": 7683,
+				"gross": 55003,
+				"invested": 47870,
 				"minute": 18
 			},
 			{
-				"balance": 8340,
-				"cents": 8351,
-				"gross": 98450,
-				"invested": 90110,
+				"balance": 7999,
+				"cents": 15366,
+				"gross": 70369,
+				"invested": 62370,
 				"minute": 19
 			},
 			{
-				"balance": 39772,
-				"cents": 45932,
-				"gross": 144382,
-				"invested": 104610,
+				"balance": 2365,
+				"cents": 15366,
+				"gross": 85735,
+				"invested": 83370,
 				"minute": 20
 			},
 			{
-				"balance": 62738,
-				"cents": 22966,
-				"gross": 167348,
-				"invested": 104610,
+				"balance": 18905,
+				"cents": 16540,
+				"gross": 102275,
+				"invested": 83370,
 				"minute": 21
 			},
 			{
-				"balance": 10704,
-				"cents": 22966,
-				"gross": 190314,
-				"invested": 179610,
+				"balance": 35713,
+				"cents": 16808,
+				"gross": 119083,
+				"invested": 83370,
 				"minute": 22
 			},
 			{
-				"balance": 16186,
-				"cents": 45482,
-				"gross": 235796,
-				"invested": 219610,
+				"balance": 53691,
+				"cents": 17978,
+				"gross": 137061,
+				"invested": 83370,
 				"minute": 23
 			},
 			{
-				"balance": 17639,
-				"cents": 48953,
-				"gross": 284749,
-				"invested": 267110,
+				"balance": 62680,
+				"cents": 8989,
+				"gross": 146050,
+				"invested": 83370,
 				"minute": 24
 			},
 			{
-				"balance": 11592,
-				"cents": 48953,
-				"gross": 333702,
-				"invested": 322110,
+				"balance": 5658,
+				"cents": 17978,
+				"gross": 164028,
+				"invested": 158370,
 				"minute": 25
 			},
 			{
-				"balance": 60545,
-				"cents": 48953,
-				"gross": 382655,
-				"invested": 322110,
+				"balance": 23459,
+				"cents": 17801,
+				"gross": 181829,
+				"invested": 158370,
 				"minute": 26
 			},
 			{
-				"balance": 109498,
-				"cents": 48953,
-				"gross": 431608,
-				"invested": 322110,
+				"balance": 41260,
+				"cents": 17801,
+				"gross": 199630,
+				"invested": 158370,
 				"minute": 27
 			},
 			{
-				"balance": 158451,
-				"cents": 48953,
-				"gross": 480561,
-				"invested": 322110,
+				"balance": 59061,
+				"cents": 17801,
+				"gross": 217431,
+				"invested": 158370,
 				"minute": 28
 			},
 			{
-				"balance": 17404,
-				"cents": 48953,
-				"gross": 529514,
-				"invested": 512110,
+				"balance": 94663,
+				"cents": 35602,
+				"gross": 253033,
+				"invested": 158370,
 				"minute": 29
 			},
 			{
-				"balance": 115310,
-				"cents": 97906,
-				"gross": 627420,
-				"invested": 512110,
+				"balance": 7964,
+				"cents": 17801,
+				"gross": 270834,
+				"invested": 262870,
 				"minute": 30
 			}
 		],
-		"on_field_g": 110135,
+		"on_field_g": 120146,
 		"processed_g": {
-			"cut": 83211,
-			"grated": 55650
+			"cut": 75687,
+			"grated": 0
 		},
 		"purchases": [
 			{
-				"at_s": 60.5575361688932,
+				"at_s": 59.1059418400129,
 				"capacity_g": 150,
-				"cost": 50,
+				"cost": 120,
 				"euros_min_after": {
 					"raw": 5.83528709022579
 				},
 				"id": "bag",
 				"level": 1,
-				"payback_s": 31.360875921301
+				"payback_s": 75.2661022111224
 			},
 			{
-				"at_s": 83.8142751733462,
+				"at_s": 97.7860865155856,
 				"capacity_g": 250,
-				"cost": 125,
+				"cost": 240,
 				"euros_min_after": {
 					"raw": 6.9209243012453
 				},
 				"id": "bag2",
 				"level": 1,
-				"payback_s": 69.0838516207163
+				"payback_s": 132.640995111775
 			},
 			{
-				"at_s": 91.6476085066795,
-				"capacity_g": 250,
-				"cost": 50,
-				"euros_min_after": {
-					"raw": 7.34451454451164
-				},
-				"id": "power",
-				"level": 1,
-				"payback_s": 70.8231610073638
-			},
-			{
-				"at_s": 119.904347511133,
-				"capacity_g": 250,
-				"cost": 75,
-				"euros_min_after": {
-					"raw": 8.83085087744469
-				},
-				"id": "speed",
-				"level": 1,
-				"payback_s": 44.6643648169715
-			},
-			{
-				"at_s": 127.737680844466,
-				"capacity_g": 250,
-				"cost": 80,
-				"euros_min_after": {
-					"raw": 9.36070193009137
-				},
-				"id": "sale",
-				"level": 1,
-				"payback_s": 90.5914969126383
-			},
-			{
-				"at_s": 165.375675888856,
+				"at_s": 143.028248226643,
 				"capacity_g": 400,
 				"cost": 310,
 				"euros_min_after": {
-					"raw": 11.2391447352284
+					"raw": 7.72759072359301
 				},
 				"id": "bag3",
 				"level": 1,
-				"payback_s": 93.6365825702315
+				"payback_s": 198.66787776889
 			},
 			{
-				"at_s": 173.20900922219,
+				"at_s": 150.861581559976,
+				"capacity_g": 400,
+				"cost": 110,
+				"euros_min_after": {
+					"raw": 8.19900875955266
+				},
+				"id": "power",
+				"level": 1,
+				"payback_s": 140.003128784935
+			},
+			{
+				"at_s": 189.430337599913,
+				"capacity_g": 400,
+				"cost": 130,
+				"euros_min_after": {
+					"raw": 9.37456194850437
+				},
+				"id": "speed",
+				"level": 1,
+				"payback_s": 66.3517403832281
+			},
+			{
+				"at_s": 197.263670933247,
 				"capacity_g": 400,
 				"cost": 150,
 				"euros_min_after": {
-					"raw": 11.421053864057
+					"raw": 9.50840143542272
 				},
 				"id": "reach",
 				"level": 1,
-				"payback_s": 494.752520555489
+				"payback_s": 672.44728795851
 			},
 			{
-				"at_s": 227.798097878641,
+				"at_s": 205.09700426658,
+				"capacity_g": 400,
+				"cost": 150,
+				"euros_min_after": {
+					"raw": 10.0743777113407
+				},
+				"id": "sale",
+				"level": 1,
+				"payback_s": 159.017265969354
+			},
+			{
+				"at_s": 239.433215261472,
 				"capacity_g": 600,
 				"cost": 540,
 				"euros_min_after": {
-					"raw": 12.6390632027442
+					"raw": 11.171229351435
 				},
 				"id": "bag4",
 				"level": 1,
-				"payback_s": 266.007812673441
+				"payback_s": 295.39090625982
 			},
 			{
-				"at_s": 235.631431211974,
+				"at_s": 283.144426256365,
 				"capacity_g": 600,
 				"cost": 175,
 				"euros_min_after": {
-					"raw": 12.861808388274
+					"raw": 11.3448864443131
 				},
 				"id": "move",
 				"level": 1,
-				"payback_s": 471.390659915973
+				"payback_s": 604.639858123499
 			},
 			{
-				"at_s": 243.356068893134,
-				"capacity_g": 600,
-				"cost": 200,
-				"euros_min_after": {
-					"raw": 13.783288421085
-				},
-				"id": "press",
-				"level": 1,
-				"payback_s": 130.225285114358
-			},
-			{
-				"at_s": 280.159398665425,
+				"at_s": 290.869063937524,
 				"capacity_g": 600,
 				"cost": 245,
 				"euros_min_after": {
-					"raw": 16.5737229007609
+					"raw": 13.0361139434852
 				},
 				"id": "tempo",
 				"level": 1,
-				"payback_s": 73.2161433182417
+				"payback_s": 86.9191164831218
 			},
 			{
-				"at_s": 287.884036346585,
+				"at_s": 298.593701618683,
 				"capacity_g": 600,
 				"cost": 250,
 				"euros_min_after": {
-					"raw": 16.5737229007609
+					"raw": 13.0361139434852
 				},
 				"id": "discount",
 				"level": 1,
 				"payback_s": null
 			},
 			{
-				"at_s": 343.669821780656,
-				"capacity_g": 1050,
+				"at_s": 337.063698057642,
+				"capacity_g": 600,
+				"cost": 340,
+				"euros_min_after": {
+					"raw": 14.7107624297761
+				},
+				"id": "press",
+				"level": 1,
+				"payback_s": 121.816609079461
+			},
+			{
+				"at_s": 399.279053254399,
+				"capacity_g": 1000,
 				"cost": 1250,
 				"euros_min_after": {
-					"raw": 20.5767376030986
+					"raw": 16.5418396206595
 				},
 				"id": "bag5",
 				"level": 1,
-				"payback_s": 400.461089599625
+				"payback_s": 409.594966140193
 			},
 			{
-				"at_s": 387.085248456929,
+				"at_s": 447.374049693358,
 				"capacity_g": 1050,
 				"cost": 480,
 				"euros_min_after": {
-					"raw": 21.7535118124262
+					"raw": 17.5924427486695
 				},
 				"id": "trade",
 				"level": 1,
-				"payback_s": 244.736838823631
+				"payback_s": 306.329881874902
 			},
 			{
-				"at_s": 394.809886138088,
+				"at_s": 455.098687374517,
 				"capacity_g": 1050,
 				"cost": 720,
 				"euros_min_after": {
-					"raw": 26.2600805318719
+					"raw": 19.8617670558511
 				},
 				"id": "expert",
 				"level": 1,
-				"payback_s": 95.8600715741728
+				"payback_s": 190.365034487521
 			},
 			{
-				"at_s": 461.666101809474,
+				"at_s": 534.204903045902,
 				"capacity_g": 1550,
 				"cost": 2800,
 				"euros_min_after": {
-					"raw": 27.9916442288593
+					"raw": 22.6635443206623
 				},
 				"id": "bag6",
 				"level": 1,
-				"payback_s": 970.221310901206
+				"payback_s": 1846.08789773487
 			},
 			{
-				"at_s": 510.331528485746,
+				"at_s": 592.495329722175,
 				"capacity_g": 1550,
 				"cost": 920,
 				"euros_min_after": {
-					"raw": 31.9970614121155
+					"raw": 26.0065694075532
 				},
 				"id": "swift",
 				"level": 1,
-				"payback_s": 137.813359943508
+				"payback_s": 165.119909558731
 			},
 			{
-				"at_s": 518.056166166905,
+				"at_s": 600.219967403334,
 				"capacity_g": 1550,
 				"cost": 950,
 				"euros_min_after": {
-					"raw": 32.2461423894084
+					"raw": 26.170875633267
 				},
 				"id": "stride",
 				"level": 1,
-				"payback_s": 2288.41241187853
+				"payback_s": 3469.13208871879
 			},
 			{
-				"at_s": 561.22186734706,
+				"at_s": 651.635668583489,
 				"capacity_g": 1550,
 				"cost": 1300,
 				"euros_min_after": {
-					"raw": 32.2461423894084
+					"raw": 26.170875633267
 				},
 				"id": "deli",
 				"level": 1,
 				"payback_s": null
 			},
 			{
-				"at_s": 591.262568527214,
+				"at_s": 703.051369763643,
 				"capacity_g": 1550,
 				"cost": 1380,
 				"euros_min_after": {
-					"raw": 33.6811801397224
+					"raw": 26.170875633267
 				},
 				"id": "cut",
 				"level": 1,
 				"payback_s": null
 			},
 			{
-				"at_s": 711.140328617184,
+				"at_s": 842.797220171274,
 				"capacity_g": 1550,
 				"cost": 6460,
 				"euros_min_after": {
-					"cut": 102.588175670768,
-					"raw": 65.4323611753156
+					"cut": 106.281819697355,
+					"raw": 70.8828865577357
 				},
 				"id": "knife",
 				"level": 1,
-				"payback_s": 56.2451306665647
+				"payback_s": 48.3829025519815
 			},
 			{
-				"at_s": 744.828378069829,
+				"at_s": 873.52463306314,
 				"capacity_g": 1550,
 				"cost": 1550,
 				"euros_min_after": {
-					"cut": 114.281726247506,
-					"raw": 76.0320316958576
+					"cut": 112.791938331586,
+					"raw": 77.2540184050091
 				},
 				"id": "depth",
 				"level": 1,
-				"payback_s": 79.5310195904086
+				"payback_s": 142.854539563989
 			},
 			{
-				"at_s": 752.454944485869,
+				"at_s": 881.15119947918,
 				"capacity_g": 1550,
 				"cost": 2100,
 				"euros_min_after": {
-					"cut": 114.281726247506,
-					"raw": 76.0320316958576
+					"cut": 112.791938331586,
+					"raw": 77.2540184050091
 				},
 				"id": "grate",
 				"level": 1,
 				"payback_s": null
 			},
 			{
-				"at_s": 830.265960011726,
+				"at_s": 975.035758253416,
 				"capacity_g": 2550,
 				"cost": 12600,
 				"euros_min_after": {
-					"cut": 129.13706650039,
-					"raw": 90.3100058623345
+					"cut": 125.453906082858,
+					"raw": 86.5146411720473
 				},
 				"id": "bag7",
 				"level": 1,
-				"payback_s": 508.907899200248
+				"payback_s": 591.659900778802
 			},
 			{
-				"at_s": 871.954009464371,
+				"at_s": 982.662324669456,
 				"capacity_g": 2550,
 				"cost": 3600,
 				"euros_min_after": {
-					"cut": 135.337618595348,
-					"raw": 94.9426380488023
+					"cut": 131.477610207966,
+					"raw": 90.9525825437407
 				},
 				"id": "fair",
 				"level": 1,
-				"payback_s": 348.356076510737
+				"payback_s": 358.583349238009
 			},
 			{
-				"at_s": 913.642058917016,
+				"at_s": 1060.41185715871,
 				"capacity_g": 2550,
 				"cost": 9000,
 				"euros_min_after": {
-					"cut": 155.065150236802,
-					"raw": 117.227851939567
+					"cut": 138.039387578416,
+					"raw": 97.8030259656093
 				},
 				"id": "force",
 				"level": 1,
-				"payback_s": 273.729126286275
+				"payback_s": 822.947761732638
 			},
 			{
-				"at_s": 1100.21618244586,
-				"capacity_g": 2550,
-				"cost": 42750,
-				"euros_min_after": {
-					"cut": 163.879668774117,
-					"grated": 293.443919252633,
-					"raw": 121.844567228714
-				},
-				"id": "grater",
-				"level": 1,
-				"payback_s": 197.971276067801
-			},
-			{
-				"at_s": 1154.80095482881,
+				"at_s": 1101.43323994469,
 				"capacity_g": 2550,
 				"cost": 14500,
 				"euros_min_after": {
-					"cut": 184.83701968761,
-					"grated": 355.527291737068,
-					"raw": 121.844567228714
+					"cut": 154.028900740764,
+					"raw": 97.8030259656093
 				},
 				"id": "artisan",
 				"level": 1,
-				"payback_s": 140.134139816281
+				"payback_s": 544.106622363396
 			},
 			{
-				"at_s": 1278.70213914555,
-				"capacity_g": 5050,
-				"cost": 75000,
+				"at_s": 1198.84425547054,
+				"capacity_g": 2550,
+				"cost": 21000,
 				"euros_min_after": {
-					"cut": 217.59914587103,
-					"grated": 409.006463653689,
-					"raw": 150.900339143347
-				},
-				"id": "bag8",
-				"level": 1,
-				"payback_s": 841.449079842882
-			},
-			{
-				"at_s": 1353.04941152849,
-				"capacity_g": 5050,
-				"cost": 40000,
-				"euros_min_after": {
-					"cut": 234.202938245976,
-					"grated": 440.220162157315,
-					"raw": 150.900339143347
+					"cut": 165.797085660044,
+					"raw": 97.8030259656093
 				},
 				"id": "merchant",
 				"level": 1,
-				"payback_s": 768.893183139171
+				"payback_s": 1070.68337950377
 			},
 			{
-				"at_s": 1427.39668391143,
+				"at_s": 1478.52950679781,
 				"capacity_g": 5050,
-				"cost": 47500,
+				"cost": 75000,
 				"euros_min_after": {
-					"cut": 268.506679199451,
-					"grated": 482.339538560656,
-					"raw": 186.005296679723
+					"cut": 204.740435981957,
+					"raw": 124.445659399811
 				},
-				"id": "giant",
+				"id": "bag8",
 				"level": 1,
-				"payback_s": 676.648194576306
+				"payback_s": 1597.31670852149
 			},
 			{
-				"at_s": 1495.91769843274,
+				"at_s": 1799.90718871451,
 				"capacity_g": 5050,
-				"cost": 55000,
+				"cost": 104500,
 				"euros_min_after": {
-					"cut": 314.726658363184,
-					"grated": 583.706719886022,
-					"raw": 205.492430974435
+					"cut": 204.740435981957,
+					"grated": 400.798513281007,
+					"raw": 124.445659399811
 				},
-				"id": "rhythm",
+				"id": "grater",
 				"level": 1,
-				"payback_s": 325.549152778324
-			},
-			{
-				"at_s": 1704.82205726985,
-				"capacity_g": 5050,
-				"cost": 190000,
-				"euros_min_after": {
-					"cut": 392.388558309289,
-					"grated": 755.652612315337,
-					"raw": 239.883233279769
-				},
-				"id": "master",
-				"level": 1,
-				"payback_s": 662.999263252913
+				"payback_s": 319.803197418706
 			}
 		],
-		"required_g_s_after_30min_for_5h": 436.557777777778,
+		"required_g_s_after_30min_for_5h": 437.804691358025,
 		"seconds": {
-			"aim": 65.759306476287,
-			"cut": 258.302868064472,
-			"extract": 766.9375,
-			"grate": 190.516666666667,
+			"aim": 71.3693693693684,
+			"cut": 248.733333333333,
+			"extract": 995.541666666667,
+			"grate": 0.0,
 			"orientation": 28.0,
-			"return": 80.4926987521321,
-			"sell": 61.600000000001,
-			"shop": 255.923994769532,
-			"swap": 13.0,
-			"walk": 79.4669652709078
+			"return": 78.1399717795769,
+			"sell": 65.8000000000014,
+			"shop": 233.044295521412,
+			"swap": 0.0,
+			"walk": 79.3713633296422
 		},
-		"spent": 512110,
+		"spent": 262870,
 		"tools_s": {
-			"grater": 1100.21618244586,
+			"grater": 1799.90718871451,
 			"hands": 0,
-			"knife": 711.140328617184
+			"knife": 842.797220171274
 		},
-		"trips": 44,
+		"trips": 47,
 		"unaffordable_s": [
 			[
 				0.0,
-				52.7242028355598
+				51.2726085066795
 			],
 			[
-				91.6476085066795,
-				112.071014177799
+				59.1059418400129,
+				74.5293475111326
 			],
 			[
-				127.737680844466,
-				139.515253182252
+				150.861581559976,
+				181.59700426658
 			],
 			[
-				173.20900922219,
-				196.586886883749
+				205.09700426658,
+				231.599881928139
 			],
 			[
-				243.356068893134,
-				272.434760984266
+				239.433215261472,
+				275.311092923031
 			],
 			[
-				287.884036346585,
-				311.629395104384
+				298.593701618683,
+				329.339060376482
 			],
 			[
-				343.669821780656,
-				379.360610775769
+				337.063698057642,
+				364.309056815441
 			],
 			[
-				394.809886138088,
-				424.375675133201
+				399.279053254399,
+				439.649412012198
 			],
 			[
-				461.666101809474,
-				502.606890804587
+				455.098687374517,
+				490.78947636963
 			],
 			[
-				518.056166166905,
-				553.59530093102
+				534.204903045902,
+				584.770692041015
 			],
 			[
-				561.22186734706,
-				583.636002111174
+				600.219967403334,
+				644.009102167448
 			],
 			[
-				591.262568527214,
-				628.429006518774
+				651.635668583489,
+				695.424803347603
 			],
 			[
-				711.140328617184,
-				737.201811653789
+				703.051369763643,
+				746.840504527757
 			],
 			[
-				752.454944485869,
-				775.849760855808
+				842.797220171274,
+				865.8980666471
 			],
 			[
-				830.265960011726,
-				864.327443048331
+				881.15119947918,
+				902.918712621672
 			],
 			[
-				871.954009464371,
-				906.015492500976
+				982.662324669456,
+				1052.78529074267
 			],
 			[
-				913.642058917016,
-				973.098358323561
+				1060.41185715871,
+				1093.80667352865
 			],
 			[
-				1100.21618244586,
-				1147.17438841277
+				1101.43323994469,
+				1191.2176890545
 			],
 			[
-				1154.80095482881,
-				1232.31736676261
+				1198.84425547054,
+				1379.26582248106
 			],
 			[
-				1278.70213914555,
-				1345.42284511245
+				1478.52950679781,
+				1635.02912469851
 			],
 			[
-				1353.04941152849,
-				1419.77011749539
-			],
-			[
-				1427.39668391143,
-				1488.2911320167
-			],
-			[
-				1495.91769843274,
-				1697.19549085381
-			],
-			[
-				1704.82205726985,
+				1799.90718871451,
 				1800.0
 			]
 		]
 	},
 	"Casual": {
-		"balance": 13954,
-		"capacity_g": 5050,
+		"balance": 41581,
+		"capacity_g": 2550,
 		"distance_m": 13.8907346725464,
-		"extracted_g": 61947,
-		"gross": 233564,
-		"initial_g": 7174583,
-		"longest_purchase_gap_s": 210.656052639037,
-		"manual_finish_s": 108473.006038597,
-		"manual_g_s": 66.6769997784303,
+		"extracted_g": 54208,
+		"gross": 124951,
+		"initial_g": 7184594,
+		"longest_purchase_gap_s": 149.355621849607,
+		"manual_finish_s": 106975.320931173,
+		"manual_g_s": 67.7952388152554,
 		"milestones_s": {
-			"hay": 793.248296161944,
-			"meadow": 192.020188721021,
-			"mill": 428.474950637603,
-			"open_hay": 192.020188721021,
-			"open_mill": 192.020188721021,
-			"open_peak": 793.248296161944,
-			"open_ridge": 428.474950637603,
-			"ridge": 1368.89405563555,
-			"workshop": 1796.2374177688
+			"hay": 1218.81609422973,
+			"meadow": 153.324140516917,
+			"mill": 596.514267429725,
+			"open_hay": 153.324140516917,
+			"open_mill": 153.324140516917,
+			"open_peak": 1218.81609422973,
+			"open_ridge": 596.514267429725,
+			"ridge": 1679.60842615979
 		},
 		"minutes": [
 			{
-				"balance": 0,
-				"cents": 0,
-				"gross": 0,
+				"balance": 100,
+				"cents": 100,
+				"gross": 100,
 				"invested": 0,
 				"minute": 1
 			},
 			{
-				"balance": 75,
+				"balance": 230,
 				"cents": 250,
-				"gross": 250,
-				"invested": 175,
+				"gross": 350,
+				"invested": 120,
 				"minute": 2
 			},
 			{
-				"balance": 120,
-				"cents": 250,
-				"gross": 500,
-				"invested": 380,
+				"balance": 265,
+				"cents": 275,
+				"gross": 625,
+				"invested": 360,
 				"minute": 3
 			},
 			{
-				"balance": 221,
-				"cents": 411,
-				"gross": 911,
-				"invested": 690,
+				"balance": 108,
+				"cents": 263,
+				"gross": 888,
+				"invested": 780,
 				"minute": 4
 			},
 			{
-				"balance": 516,
-				"cents": 445,
-				"gross": 1356,
-				"invested": 840,
+				"balance": 98,
+				"cents": 420,
+				"gross": 1308,
+				"invested": 1210,
 				"minute": 5
 			},
 			{
-				"balance": 46,
+				"balance": 3,
 				"cents": 445,
-				"gross": 1801,
-				"invested": 1755,
+				"gross": 1753,
+				"invested": 1750,
 				"minute": 6
 			},
 			{
-				"balance": 219,
+				"balance": 1,
 				"cents": 668,
-				"gross": 2469,
-				"invested": 2250,
+				"gross": 2421,
+				"invested": 2420,
 				"minute": 7
 			},
 			{
-				"balance": 365,
-				"cents": 1396,
-				"gross": 3865,
-				"invested": 3500,
+				"balance": 329,
+				"cents": 668,
+				"gross": 3089,
+				"invested": 2760,
 				"minute": 8
 			},
 			{
-				"balance": 1109,
-				"cents": 1224,
-				"gross": 5089,
-				"invested": 3980,
+				"balance": 1665,
+				"cents": 1336,
+				"gross": 4425,
+				"invested": 2760,
 				"minute": 9
 			},
 			{
-				"balance": 1683,
-				"cents": 1294,
-				"gross": 6383,
-				"invested": 4700,
+				"balance": 415,
+				"cents": 0,
+				"gross": 4425,
+				"invested": 4010,
 				"minute": 10
 			},
 			{
-				"balance": 177,
-				"cents": 1294,
-				"gross": 7677,
-				"invested": 7500,
+				"balance": 324,
+				"cents": 1109,
+				"gross": 5534,
+				"invested": 5210,
 				"minute": 11
 			},
 			{
-				"balance": 217,
-				"cents": 1910,
-				"gross": 9587,
-				"invested": 9370,
+				"balance": 2912,
+				"cents": 2588,
+				"gross": 8122,
+				"invested": 5210,
 				"minute": 12
 			},
 			{
-				"balance": 827,
-				"cents": 1910,
-				"gross": 11497,
-				"invested": 10670,
+				"balance": 112,
+				"cents": 0,
+				"gross": 8122,
+				"invested": 8010,
 				"minute": 13
 			},
 			{
-				"balance": 590,
-				"cents": 1143,
-				"gross": 12640,
-				"invested": 12050,
+				"balance": 152,
+				"cents": 1910,
+				"gross": 10032,
+				"invested": 9880,
 				"minute": 14
 			},
 			{
-				"balance": 1126,
-				"cents": 2086,
-				"gross": 14726,
-				"invested": 13600,
+				"balance": 762,
+				"cents": 1910,
+				"gross": 11942,
+				"invested": 11180,
 				"minute": 15
 			},
 			{
-				"balance": 5298,
-				"cents": 4172,
-				"gross": 18898,
-				"invested": 13600,
+				"balance": 1292,
+				"cents": 1910,
+				"gross": 13852,
+				"invested": 12560,
 				"minute": 16
 			},
 			{
-				"balance": 924,
-				"cents": 2086,
-				"gross": 20984,
-				"invested": 20060,
+				"balance": 1652,
+				"cents": 1910,
+				"gross": 15762,
+				"invested": 14110,
 				"minute": 17
 			},
 			{
-				"balance": 7736,
-				"cents": 8912,
-				"gross": 29896,
-				"invested": 22160,
+				"balance": 3562,
+				"cents": 1910,
+				"gross": 17672,
+				"invested": 14110,
 				"minute": 18
 			},
 			{
-				"balance": 16648,
-				"cents": 8912,
-				"gross": 38808,
-				"invested": 22160,
+				"balance": 5472,
+				"cents": 1910,
+				"gross": 19582,
+				"invested": 14110,
 				"minute": 19
 			},
 			{
-				"balance": 8131,
-				"cents": 7683,
-				"gross": 46491,
-				"invested": 38360,
+				"balance": 5014,
+				"cents": 6002,
+				"gross": 25584,
+				"invested": 20570,
 				"minute": 20
 			},
 			{
-				"balance": 6814,
-				"cents": 7683,
-				"gross": 54174,
-				"invested": 47360,
+				"balance": 10329,
+				"cents": 7415,
+				"gross": 32999,
+				"invested": 22670,
 				"minute": 21
 			},
 			{
-				"balance": 14497,
-				"cents": 7683,
-				"gross": 61857,
-				"invested": 47360,
+				"balance": 2185,
+				"cents": 4456,
+				"gross": 37455,
+				"invested": 35270,
 				"minute": 22
 			},
 			{
-				"balance": 32156,
-				"cents": 17659,
-				"gross": 79516,
-				"invested": 47360,
+				"balance": 5916,
+				"cents": 7331,
+				"gross": 44786,
+				"invested": 38870,
 				"minute": 23
 			},
 			{
-				"balance": 40507,
-				"cents": 8351,
-				"gross": 87867,
-				"invested": 47360,
+				"balance": 4599,
+				"cents": 7683,
+				"gross": 52469,
+				"invested": 47870,
 				"minute": 24
 			},
 			{
-				"balance": 6108,
-				"cents": 8351,
-				"gross": 96218,
-				"invested": 90110,
+				"balance": 5465,
+				"cents": 15366,
+				"gross": 67835,
+				"invested": 62370,
 				"minute": 25
 			},
 			{
-				"balance": 14574,
-				"cents": 22966,
-				"gross": 119184,
-				"invested": 104610,
+				"balance": 13148,
+				"cents": 7683,
+				"gross": 75518,
+				"invested": 62370,
 				"minute": 26
 			},
 			{
-				"balance": 60506,
-				"cents": 45932,
-				"gross": 165116,
-				"invested": 104610,
+				"balance": 7514,
+				"cents": 15366,
+				"gross": 90884,
+				"invested": 83370,
 				"minute": 27
 			},
 			{
-				"balance": 8472,
-				"cents": 22966,
-				"gross": 188082,
-				"invested": 179610,
+				"balance": 15784,
+				"cents": 8270,
+				"gross": 99154,
+				"invested": 83370,
 				"minute": 28
 			},
 			{
-				"balance": 8472,
-				"cents": 0,
-				"gross": 188082,
-				"invested": 179610,
+				"balance": 32592,
+				"cents": 16808,
+				"gross": 115962,
+				"invested": 83370,
 				"minute": 29
 			},
 			{
-				"balance": 13954,
-				"cents": 45482,
-				"gross": 233564,
-				"invested": 219610,
+				"balance": 41581,
+				"cents": 8989,
+				"gross": 124951,
+				"invested": 83370,
 				"minute": 30
 			}
 		],
-		"on_field_g": 110135,
+		"on_field_g": 120146,
 		"processed_g": {
-			"cut": 41261,
-			"grated": 15250
+			"cut": 36187,
+			"grated": 0
 		},
 		"purchases": [
 			{
-				"at_s": 84.2498925646146,
+				"at_s": 84.2830110271772,
 				"capacity_g": 150,
-				"cost": 50,
+				"cost": 120,
 				"euros_min_after": {
 					"raw": 4.29427861860628
 				},
 				"id": "bag",
 				"level": 1,
-				"payback_s": 38.3612424812267
+				"payback_s": 92.066981954944
 			},
 			{
-				"at_s": 117.041344360511,
+				"at_s": 138.032581285636,
 				"capacity_g": 250,
-				"cost": 125,
+				"cost": 240,
 				"euros_min_after": {
 					"raw": 5.22500282265488
 				},
 				"id": "bag2",
 				"level": 1,
-				"payback_s": 80.5824106365285
+				"payback_s": 154.718228422135
 			},
 			{
-				"at_s": 128.874677693844,
-				"capacity_g": 250,
-				"cost": 50,
-				"euros_min_after": {
-					"raw": 5.52321031395363
-				},
-				"id": "power",
-				"level": 1,
-				"payback_s": 100.601094457233
-			},
-			{
-				"at_s": 167.86612948974,
-				"capacity_g": 250,
-				"cost": 75,
-				"euros_min_after": {
-					"raw": 6.55147185673409
-				},
-				"id": "speed",
-				"level": 1,
-				"payback_s": 64.8457559295413
-			},
-			{
-				"at_s": 179.699462823073,
-				"capacity_g": 250,
-				"cost": 80,
-				"euros_min_after": {
-					"raw": 6.94456016813813
-				},
-				"id": "sale",
-				"level": 1,
-				"payback_s": 122.109965133667
-			},
-			{
-				"at_s": 232.244703312715,
+				"at_s": 200.006988441944,
 				"capacity_g": 400,
 				"cost": 310,
 				"euros_min_after": {
-					"raw": 8.50893266167459
+					"raw": 5.9492956601847
 				},
 				"id": "bag3",
 				"level": 1,
-				"payback_s": 113.583698224492
+				"payback_s": 228.293051480263
 			},
 			{
-				"at_s": 244.078036646048,
+				"at_s": 211.840321775277,
+				"capacity_g": 400,
+				"cost": 110,
+				"euros_min_after": {
+					"raw": 6.29481380355934
+				},
+				"id": "power",
+				"level": 1,
+				"payback_s": 191.017465408287
+			},
+			{
+				"at_s": 263.706610469023,
+				"capacity_g": 400,
+				"cost": 130,
+				"euros_min_after": {
+					"raw": 7.14816788031367
+				},
+				"id": "speed",
+				"level": 1,
+				"payback_s": 91.4040280872236
+			},
+			{
+				"at_s": 275.539943802357,
 				"capacity_g": 400,
 				"cost": 150,
 				"euros_min_after": {
-					"raw": 8.69236078790952
+					"raw": 7.28500002073948
 				},
 				"id": "reach",
 				"level": 1,
-				"payback_s": 490.655396461546
+				"payback_s": 657.740204311151
 			},
 			{
-				"at_s": 317.344623042549,
+				"at_s": 287.37327713569,
+				"capacity_g": 400,
+				"cost": 150,
+				"euros_min_after": {
+					"raw": 7.71863097435492
+				},
+				"id": "sale",
+				"level": 1,
+				"payback_s": 207.549759189503
+			},
+			{
+				"at_s": 333.798237000607,
 				"capacity_g": 600,
 				"cost": 540,
 				"euros_min_after": {
-					"raw": 9.76371234756162
+					"raw": 8.67220370846624
 				},
 				"id": "bag4",
 				"level": 1,
-				"payback_s": 302.421737366223
+				"payback_s": 339.774815711307
 			},
 			{
-				"at_s": 329.177956375882,
+				"at_s": 391.848196865524,
 				"capacity_g": 600,
 				"cost": 175,
 				"euros_min_after": {
-					"raw": 9.93602749089769
+					"raw": 8.80787764591495
 				},
 				"id": "move",
 				"level": 1,
-				"payback_s": 609.348650195028
+				"payback_s": 773.914297576083
 			},
 			{
-				"at_s": 340.902594057042,
-				"capacity_g": 600,
-				"cost": 200,
-				"euros_min_after": {
-					"raw": 10.615891398955
-				},
-				"id": "press",
-				"level": 1,
-				"payback_s": 176.505913283286
-			},
-			{
-				"at_s": 390.381951048861,
+				"at_s": 403.572834546684,
 				"capacity_g": 600,
 				"cost": 245,
 				"euros_min_after": {
-					"raw": 12.6499634636614
+					"raw": 10.064943501168
 				},
 				"id": "tempo",
 				"level": 1,
-				"payback_s": 100.697687983865
+				"payback_s": 116.938980870187
 			},
 			{
-				"at_s": 402.106588730021,
+				"at_s": 415.297472227843,
 				"capacity_g": 600,
 				"cost": 250,
 				"euros_min_after": {
-					"raw": 12.6499634636614
+					"raw": 10.064943501168
 				},
 				"id": "discount",
 				"level": 1,
 				"payback_s": null
 			},
 			{
-				"at_s": 476.730296821612,
-				"capacity_g": 1050,
+				"at_s": 466.843495886329,
+				"capacity_g": 600,
+				"cost": 340,
+				"euros_min_after": {
+					"raw": 11.2960638081081
+				},
+				"id": "press",
+				"level": 1,
+				"payback_s": 165.702733396563
+			},
+			{
+				"at_s": 549.530905522143,
+				"capacity_g": 1000,
 				"cost": 1250,
 				"euros_min_after": {
-					"raw": 16.0130181884839
+					"raw": 12.9027556192301
 				},
 				"id": "bag5",
 				"level": 1,
-				"payback_s": 443.242808898162
+				"payback_s": 466.797673834076
 			},
 			{
-				"at_s": 534.317618935875,
+				"at_s": 613.011929180629,
 				"capacity_g": 1050,
 				"cost": 480,
 				"euros_min_after": {
-					"raw": 16.9287953724659
+					"raw": 13.7409542021145
 				},
 				"id": "trade",
 				"level": 1,
-				"payback_s": 314.486978969859
+				"payback_s": 392.191898016925
 			},
 			{
-				"at_s": 546.042256617035,
+				"at_s": 624.736566861788,
 				"capacity_g": 1050,
 				"cost": 720,
 				"euros_min_after": {
-					"raw": 20.2886589952215
+					"raw": 15.4507342049253
 				},
 				"id": "expert",
 				"level": 1,
-				"payback_s": 128.576647300254
+				"payback_s": 252.664085022521
 			},
 			{
-				"at_s": 634.302263164403,
+				"at_s": 728.186573409156,
 				"capacity_g": 1550,
 				"cost": 2800,
 				"euros_min_after": {
-					"raw": 21.8816356733401
+					"raw": 17.8205763448397
 				},
 				"id": "bag6",
 				"level": 1,
-				"payback_s": 1054.62937598318
+				"payback_s": 1883.87064990622
 			},
 			{
-				"at_s": 698.399585278667,
+				"at_s": 804.21889552342,
 				"capacity_g": 1550,
 				"cost": 920,
 				"euros_min_after": {
-					"raw": 24.9034694839097
+					"raw": 20.3741720490368
 				},
 				"id": "swift",
 				"level": 1,
-				"payback_s": 182.670535377971
+				"payback_s": 216.165777179502
 			},
 			{
-				"at_s": 710.124222959826,
+				"at_s": 815.94353320458,
 				"capacity_g": 1550,
 				"cost": 950,
 				"euros_min_after": {
-					"raw": 25.0990720283821
+					"raw": 20.5049079221552
 				},
 				"id": "stride",
 				"level": 1,
-				"payback_s": 2914.07252158818
+				"payback_s": 4359.93569633291
 			},
 			{
-				"at_s": 767.409847953972,
+				"at_s": 883.459158198726,
 				"capacity_g": 1550,
 				"cost": 1300,
 				"euros_min_after": {
-					"raw": 25.0990720283821
+					"raw": 20.5049079221552
 				},
 				"id": "deli",
 				"level": 1,
 				"payback_s": null
 			},
 			{
-				"at_s": 808.420472948118,
+				"at_s": 950.974783192871,
 				"capacity_g": 1550,
 				"cost": 1380,
 				"euros_min_after": {
-					"raw": 26.2160464380222
+					"raw": 20.5049079221552
 				},
 				"id": "cut",
 				"level": 1,
 				"payback_s": null
 			},
 			{
-				"at_s": 867.815565088953,
+				"at_s": 1018.49040818702,
 				"capacity_g": 1550,
 				"cost": 1550,
 				"euros_min_after": {
-					"raw": 29.3434125018279
+					"raw": 25.0990720283821
 				},
 				"id": "depth",
 				"level": 1,
-				"payback_s": 295.984200708636
+				"payback_s": 202.430731357523
 			},
 			{
-				"at_s": 1008.15458837863,
+				"at_s": 1167.84603003662,
 				"capacity_g": 1550,
 				"cost": 6460,
 				"euros_min_after": {
-					"cut": 92.5739722843441,
-					"raw": 57.0273741622004
+					"cut": 91.7104238099608,
+					"raw": 57.7682480242019
 				},
 				"id": "knife",
 				"level": 1,
-				"payback_s": 61.2994731239395
+				"payback_s": 58.1882801704665
 			},
 			{
-				"at_s": 1048.66184268163,
+				"at_s": 1206.24381719293,
 				"capacity_g": 1550,
 				"cost": 2100,
 				"euros_min_after": {
-					"cut": 92.5739722843441,
-					"raw": 57.0273741622004
+					"cut": 91.7104238099608,
+					"raw": 57.7682480242019
 				},
 				"id": "grate",
 				"level": 1,
 				"payback_s": null
 			},
 			{
-				"at_s": 1146.93047275854,
+				"at_s": 1297.77631345649,
 				"capacity_g": 2550,
 				"cost": 12600,
 				"euros_min_after": {
-					"cut": 107.106972139062,
-					"raw": 69.0789423320983
+					"cut": 103.967739094271,
+					"raw": 66.319406563956
 				},
 				"id": "bag7",
 				"level": 1,
-				"payback_s": 520.195422526333
+				"payback_s": 595.277053397725
 			},
 			{
-				"at_s": 1158.55703917458,
+				"at_s": 1351.71023442615,
 				"capacity_g": 2550,
 				"cost": 3600,
 				"euros_min_after": {
-					"cut": 112.249743137964,
-					"raw": 72.6224846959716
+					"cut": 108.959778947112,
+					"raw": 69.7213930271609
 				},
 				"id": "fair",
 				"level": 1,
-				"payback_s": 420.007035207521
+				"payback_s": 432.688853389338
 			},
 			{
-				"at_s": 1252.31831469787,
+				"at_s": 1405.64415539582,
 				"capacity_g": 2550,
 				"cost": 9000,
 				"euros_min_after": {
-					"cut": 129.147679146318,
-					"raw": 88.597395810874
+					"cut": 114.555695791028,
+					"raw": 74.6944990322704
 				},
 				"id": "force",
 				"level": 1,
-				"payback_s": 319.565655671212
+				"payback_s": 964.989321789448
 			},
 			{
-				"at_s": 1462.9743673369,
-				"capacity_g": 2550,
-				"cost": 42750,
-				"euros_min_after": {
-					"cut": 136.093158644468,
-					"grated": 259.011333433507,
-					"raw": 92.075536084996
-				},
-				"id": "grater",
-				"level": 1,
-				"payback_s": 208.675405765033
-			},
-			{
-				"at_s": 1527.80169457424,
+				"at_s": 1497.75209758577,
 				"capacity_g": 2550,
 				"cost": 14500,
 				"euros_min_after": {
-					"cut": 150.239451113243,
-					"grated": 306.208156229219,
-					"raw": 92.075536084996
+					"cut": 125.354797953302,
+					"raw": 74.6944990322704
 				},
 				"id": "artisan",
 				"level": 1,
-				"payback_s": 184.334442122456
+				"payback_s": 805.622529472193
 			},
 			{
-				"at_s": 1674.43054345415,
-				"capacity_g": 5050,
-				"cost": 75000,
+				"at_s": 1619.70072766269,
+				"capacity_g": 2550,
+				"cost": 21000,
 				"euros_min_after": {
-					"cut": 181.675400610029,
-					"grated": 360.309303436344,
-					"raw": 116.786239963447
-				},
-				"id": "bag8",
-				"level": 1,
-				"payback_s": 831.775337918778
-			},
-			{
-				"at_s": 1761.79537069149,
-				"capacity_g": 5050,
-				"cost": 40000,
-				"euros_min_after": {
-					"cut": 195.538049837301,
-					"grated": 387.806634077643,
-					"raw": 116.786239963447
+					"cut": 134.932211255214,
+					"raw": 74.6944990322704
 				},
 				"id": "merchant",
 				"level": 1,
-				"payback_s": 872.811994483344
+				"payback_s": 1315.59530771058
 			}
 		],
-		"required_g_s_after_30min_for_5h": 439.051604938272,
+		"required_g_s_after_30min_for_5h": 440.147283950617,
 		"seconds": {
-			"aim": 102.067567567566,
-			"cut": 163.229248897868,
-			"extract": 817.392499999999,
-			"grate": 67.4500000000003,
+			"aim": 104.4009009009,
+			"cut": 133.466666666666,
+			"extract": 957.512499999999,
+			"grate": 0.0,
 			"orientation": 40.0,
-			"return": 82.1730212629257,
-			"sell": 88.8000000000012,
-			"shop": 353.044295521412,
-			"swap": 5.0,
-			"walk": 80.8433667502276
+			"return": 73.756321389107,
+			"sell": 88.8000000000014,
+			"shop": 329.039282990083,
+			"swap": 0.0,
+			"walk": 73.0243280532427
 		},
-		"spent": 219610,
+		"spent": 83370,
 		"tools_s": {
-			"grater": 1462.9743673369,
 			"hands": 0,
-			"knife": 1008.15458837863
+			"knife": 1167.84603003662
 		},
 		"trips": 37,
 		"unaffordable_s": [
 			[
 				0.0,
-				72.4165592312813
+				72.4496776938439
 			],
 			[
-				128.874677693844,
-				156.032796156406
+				84.2830110271772,
+				105.24112948974
 			],
 			[
-				179.699462823073,
-				196.136747952302
+				211.840321775277,
+				251.87327713569
 			],
 			[
-				244.078036646048,
-				274.794663177632
+				287.37327713569,
+				321.964903667274
 			],
 			[
-				340.902594057042,
-				378.657313367702
+				333.798237000607,
+				380.014863532191
 			],
 			[
-				402.106588730021,
-				433.247974707348
+				415.297472227843,
+				455.11885820517
 			],
 			[
-				476.730296821612,
-				522.592981254716
+				466.843495886329,
+				502.324881863656
 			],
 			[
-				546.042256617035,
-				584.309941050139
+				549.530905522143,
+				601.28729149947
 			],
 			[
-				634.302263164403,
-				686.674947597507
+				624.736566861788,
+				670.599251294893
 			],
 			[
-				710.124222959826,
-				755.783281537932
+				728.186573409156,
+				792.494257842261
 			],
 			[
-				767.409847953972,
-				796.793906532078
+				815.94353320458,
+				871.832591782685
 			],
 			[
-				808.420472948118,
-				856.188998672913
+				883.459158198726,
+				939.348216776831
 			],
 			[
-				867.815565088953,
-				910.469090813748
+				950.974783192871,
+				1006.86384177098
 			],
 			[
-				1008.15458837863,
-				1037.03527626559
+				1018.49040818702,
+				1064.14946676512
 			],
 			[
-				1048.66184268163,
-				1077.54253056858
+				1167.84603003662,
+				1194.61725077689
 			],
 			[
-				1158.55703917458,
-				1240.69174828183
+				1206.24381719293,
+				1227.56170459987
 			],
 			[
-				1252.31831469787,
-				1323.70635713845
+				1297.77631345649,
+				1340.08366801011
 			],
 			[
-				1462.9743673369,
-				1516.1751281582
+				1351.71023442615,
+				1394.01758897978
 			],
 			[
-				1527.80169457424,
-				1617.80321621682
+				1405.64415539582,
+				1486.12553116973
 			],
 			[
-				1674.43054345415,
-				1750.16880427545
+				1497.75209758577,
+				1608.07416124665
 			],
 			[
-				1761.79537069149,
+				1619.70072766269,
 				1800.0
 			]
 		]
 	},
 	"Equilibrado": {
-		"balance": 115878,
+		"balance": 7227,
 		"capacity_g": 5050,
 		"distance_m": 13.8907346725464,
-		"extracted_g": 99847,
-		"gross": 627988,
-		"initial_g": 7174583,
-		"longest_purchase_gap_s": 208.904358837106,
-		"manual_finish_s": 56253.6799624674,
-		"manual_g_s": 129.922091672708,
+		"extracted_g": 87258,
+		"gross": 317597,
+		"initial_g": 7184594,
+		"longest_purchase_gap_s": 372.074248927218,
+		"manual_finish_s": 100118.409155968,
+		"manual_g_s": 72.1872542581633,
 		"milestones_s": {
-			"hay": 579.577388728858,
-			"meadow": 136.166050346692,
-			"mill": 308.795375693115,
-			"open_hay": 136.166050346692,
-			"open_mill": 136.166050346692,
-			"open_peak": 579.577388728858,
-			"open_ridge": 308.795375693115,
-			"ridge": 1020.22202547394,
-			"workshop": 1359.08912377408
+			"hay": 895.703762409893,
+			"meadow": 114.568622684479,
+			"mill": 441.327055706555,
+			"open_hay": 114.568622684479,
+			"open_mill": 114.568622684479,
+			"open_peak": 895.703762409893,
+			"open_ridge": 441.327055706555,
+			"ridge": 1248.07268986299,
+			"workshop": 1522.33151543329
 		},
 		"minutes": [
 			{
-				"balance": 100,
-				"cents": 100,
-				"gross": 100,
-				"invested": 0,
+				"balance": 80,
+				"cents": 200,
+				"gross": 200,
+				"invested": 120,
 				"minute": 1
 			},
 			{
-				"balance": 200,
-				"cents": 400,
-				"gross": 500,
-				"invested": 300,
+				"balance": 265,
+				"cents": 425,
+				"gross": 625,
+				"invested": 360,
 				"minute": 2
 			},
 			{
-				"balance": 71,
-				"cents": 411,
-				"gross": 911,
-				"invested": 840,
+				"balance": 251,
+				"cents": 526,
+				"gross": 1151,
+				"invested": 900,
 				"minute": 3
 			},
 			{
-				"balance": 586,
-				"cents": 890,
-				"gross": 1801,
-				"invested": 1215,
+				"balance": 44,
+				"cents": 278,
+				"gross": 1429,
+				"invested": 1385,
 				"minute": 4
 			},
 			{
-				"balance": 441,
+				"balance": 439,
 				"cents": 890,
-				"gross": 2691,
-				"invested": 2250,
+				"gross": 2319,
+				"invested": 1880,
 				"minute": 5
 			},
 			{
-				"balance": 1177,
-				"cents": 1216,
-				"gross": 3907,
-				"invested": 2730,
+				"balance": 192,
+				"cents": 1113,
+				"gross": 3432,
+				"invested": 3240,
 				"minute": 6
 			},
 			{
-				"balance": 1302,
-				"cents": 2095,
-				"gross": 6002,
-				"invested": 4700,
+				"balance": 354,
+				"cents": 1412,
+				"gross": 4844,
+				"invested": 4490,
 				"minute": 7
 			},
 			{
-				"balance": 726,
-				"cents": 1294,
-				"gross": 7296,
-				"invested": 6570,
+				"balance": 452,
+				"cents": 818,
+				"gross": 5662,
+				"invested": 5210,
 				"minute": 8
 			},
 			{
-				"balance": 634,
+				"balance": 1170,
 				"cents": 2588,
-				"gross": 9884,
-				"invested": 9250,
+				"gross": 8250,
+				"invested": 7080,
 				"minute": 9
 			},
 			{
-				"balance": 3464,
-				"cents": 2830,
-				"gross": 12714,
-				"invested": 9250,
+				"balance": 1164,
+				"cents": 1294,
+				"gross": 9544,
+				"invested": 8380,
 				"minute": 10
 			},
 			{
-				"balance": 6290,
-				"cents": 2826,
-				"gross": 15540,
-				"invested": 9250,
+				"balance": 2372,
+				"cents": 2588,
+				"gross": 12132,
+				"invested": 9760,
 				"minute": 11
 			},
 			{
-				"balance": 1462,
-				"cents": 4432,
-				"gross": 19972,
-				"invested": 18510,
+				"balance": 4960,
+				"cents": 2588,
+				"gross": 14720,
+				"invested": 9760,
 				"minute": 12
 			},
 			{
-				"balance": 3124,
-				"cents": 8912,
-				"gross": 28884,
-				"invested": 25760,
+				"balance": 1088,
+				"cents": 2588,
+				"gross": 17308,
+				"invested": 16220,
 				"minute": 13
 			},
 			{
-				"balance": 12464,
-				"cents": 9340,
-				"gross": 38224,
-				"invested": 25760,
+				"balance": 1502,
+				"cents": 6864,
+				"gross": 24172,
+				"invested": 22670,
 				"minute": 14
 			},
 			{
-				"balance": 3217,
-				"cents": 12353,
-				"gross": 50577,
-				"invested": 47360,
+				"balance": 6291,
+				"cents": 8389,
+				"gross": 32561,
+				"invested": 26270,
 				"minute": 15
 			},
 			{
-				"balance": 18583,
-				"cents": 15366,
-				"gross": 65943,
-				"invested": 47360,
+				"balance": 4259,
+				"cents": 10568,
+				"gross": 43129,
+				"invested": 38870,
 				"minute": 16
 			},
 			{
-				"balance": 33949,
-				"cents": 15366,
-				"gross": 81309,
-				"invested": 47360,
+				"balance": 2942,
+				"cents": 7683,
+				"gross": 50812,
+				"invested": 47870,
 				"minute": 17
 			},
 			{
-				"balance": 3199,
-				"cents": 12000,
-				"gross": 93309,
-				"invested": 90110,
+				"balance": 3808,
+				"cents": 15366,
+				"gross": 66178,
+				"invested": 62370,
 				"minute": 18
 			},
 			{
-				"balance": 11665,
-				"cents": 22966,
-				"gross": 116275,
-				"invested": 104610,
+				"balance": 19174,
+				"cents": 15366,
+				"gross": 81544,
+				"invested": 62370,
 				"minute": 19
 			},
 			{
-				"balance": 34631,
-				"cents": 22966,
-				"gross": 139241,
-				"invested": 104610,
+				"balance": 5857,
+				"cents": 7683,
+				"gross": 89227,
+				"invested": 83370,
 				"minute": 20
 			},
 			{
-				"balance": 42316,
-				"cents": 47685,
-				"gross": 186926,
-				"invested": 144610,
+				"balance": 30216,
+				"cents": 24359,
+				"gross": 113586,
+				"invested": 83370,
 				"minute": 21
 			},
 			{
-				"balance": 67035,
-				"cents": 24719,
-				"gross": 211645,
-				"invested": 144610,
+				"balance": 39205,
+				"cents": 8989,
+				"gross": 122575,
+				"invested": 83370,
 				"minute": 22
 			},
 			{
-				"balance": 16754,
-				"cents": 24719,
-				"gross": 236364,
-				"invested": 219610,
+				"balance": 57183,
+				"cents": 17978,
+				"gross": 140553,
+				"invested": 83370,
 				"minute": 23
 			},
 			{
-				"balance": 18207,
-				"cents": 48953,
-				"gross": 285317,
-				"invested": 267110,
+				"balance": 75161,
+				"cents": 17978,
+				"gross": 158531,
+				"invested": 83370,
 				"minute": 24
 			},
 			{
-				"balance": 12160,
-				"cents": 48953,
-				"gross": 334270,
-				"invested": 322110,
+				"balance": 93139,
+				"cents": 17978,
+				"gross": 176509,
+				"invested": 83370,
 				"minute": 25
 			},
 			{
-				"balance": 61113,
-				"cents": 48953,
-				"gross": 383223,
-				"invested": 322110,
+				"balance": 6617,
+				"cents": 17978,
+				"gross": 194487,
+				"invested": 187870,
 				"minute": 26
 			},
 			{
-				"balance": 110066,
-				"cents": 48953,
-				"gross": 432176,
-				"invested": 322110,
+				"balance": 31336,
+				"cents": 24719,
+				"gross": 219206,
+				"invested": 187870,
 				"minute": 27
 			},
 			{
-				"balance": 207972,
-				"cents": 97906,
-				"gross": 530082,
-				"invested": 322110,
+				"balance": 5774,
+				"cents": 49438,
+				"gross": 268644,
+				"invested": 262870,
 				"minute": 28
 			},
 			{
-				"balance": 66925,
-				"cents": 48953,
-				"gross": 579035,
-				"invested": 512110,
+				"balance": 5774,
+				"cents": 0,
+				"gross": 268644,
+				"invested": 262870,
 				"minute": 29
 			},
 			{
-				"balance": 115878,
+				"balance": 7227,
 				"cents": 48953,
-				"gross": 627988,
-				"invested": 512110,
+				"gross": 317597,
+				"invested": 310370,
 				"minute": 30
 			}
 		],
-		"on_field_g": 110135,
+		"on_field_g": 120146,
 		"processed_g": {
-			"cut": 86061,
-			"grated": 60750
+			"cut": 71887,
+			"grated": 12700
 		},
 		"purchases": [
 			{
-				"at_s": 60.5575361688932,
+				"at_s": 59.1059418400129,
 				"capacity_g": 150,
-				"cost": 50,
+				"cost": 120,
 				"euros_min_after": {
 					"raw": 5.83528709022579
 				},
 				"id": "bag",
 				"level": 1,
-				"payback_s": 31.360875921301
+				"payback_s": 75.2661022111224
 			},
 			{
-				"at_s": 68.3908695022265,
+				"at_s": 82.3626808444659,
 				"capacity_g": 150,
-				"cost": 50,
+				"cost": 110,
 				"euros_min_after": {
 					"raw": 6.08173623565695
 				},
 				"id": "power",
 				"level": 1,
-				"payback_s": 121.728967440788
+				"payback_s": 267.803728369734
 			},
 			{
-				"at_s": 91.0226085066795,
-				"capacity_g": 250,
-				"cost": 125,
+				"at_s": 104.994419848919,
+				"capacity_g": 150,
+				"cost": 130,
 				"euros_min_after": {
-					"raw": 7.34451454451164
-				},
-				"id": "bag2",
-				"level": 1,
-				"payback_s": 59.3928478768563
-			},
-			{
-				"at_s": 119.279347511133,
-				"capacity_g": 250,
-				"cost": 75,
-				"euros_min_after": {
-					"raw": 8.83085087744469
+					"raw": 6.74659010244427
 				},
 				"id": "speed",
 				"level": 1,
-				"payback_s": 44.6643648169715
+				"payback_s": 117.319013841206
 			},
 			{
-				"at_s": 127.112680844466,
+				"at_s": 125.126158853372,
 				"capacity_g": 250,
-				"cost": 80,
+				"cost": 240,
 				"euros_min_after": {
-					"raw": 9.36070193009137
+					"raw": 8.32058788556878
 				},
-				"id": "sale",
+				"id": "bag2",
 				"level": 1,
-				"payback_s": 90.5914969126383
+				"payback_s": 91.4867870488028
 			},
 			{
-				"at_s": 146.723586515586,
+				"at_s": 152.549081559976,
 				"capacity_g": 250,
 				"cost": 150,
 				"euros_min_after": {
-					"raw": 9.88394510402257
+					"raw": 8.21395382321055
 				},
 				"id": "reach",
 				"level": 1,
-				"payback_s": 396.231972353648
+				"payback_s": 567.269290570417
 			},
 			{
-				"at_s": 172.205630843811,
+				"at_s": 179.593625888202,
+				"capacity_g": 250,
+				"cost": 150,
+				"euros_min_after": {
+					"raw": 8.68243027700582
+				},
+				"id": "sale",
+				"level": 1,
+				"payback_s": 192.112109948923
+			},
+			{
+				"at_s": 206.638170216427,
 				"capacity_g": 400,
 				"cost": 310,
 				"euros_min_after": {
-					"raw": 11.421053864057
+					"raw": 10.0743777113407
 				},
 				"id": "bag3",
 				"level": 1,
-				"payback_s": 94.4191813745869
+				"payback_s": 133.625735722464
 			},
 			{
-				"at_s": 203.416841838704,
+				"at_s": 214.471503549761,
 				"capacity_g": 400,
 				"cost": 175,
 				"euros_min_after": {
-					"raw": 11.6958080180036
+					"raw": 10.2875536575864
 				},
 				"id": "move",
 				"level": 1,
-				"payback_s": 382.159827219315
+				"payback_s": 492.550880384021
 			},
 			{
-				"at_s": 211.141479519863,
-				"capacity_g": 400,
-				"cost": 200,
-				"euros_min_after": {
-					"raw": 12.2550001571198
-				},
-				"id": "press",
-				"level": 1,
-				"payback_s": 214.595291324461
-			},
-			{
-				"at_s": 240.653142625488,
+				"at_s": 248.149833322052,
 				"capacity_g": 400,
 				"cost": 245,
 				"euros_min_after": {
-					"raw": 13.7839470780322
+					"raw": 11.6744998549247
 				},
 				"id": "tempo",
 				"level": 1,
-				"payback_s": 96.144606453881
+				"payback_s": 105.98824978367
 			},
 			{
-				"at_s": 248.377780306647,
+				"at_s": 278.744829761011,
 				"capacity_g": 400,
 				"cost": 250,
 				"euros_min_after": {
-					"raw": 13.7839470780322
+					"raw": 11.6744998549247
 				},
 				"id": "discount",
 				"level": 1,
 				"payback_s": null
 			},
 			{
-				"at_s": 294.405635503405,
+				"at_s": 309.339826199969,
 				"capacity_g": 600,
 				"cost": 540,
 				"euros_min_after": {
-					"raw": 16.5737229007609
+					"raw": 13.0361139434852
 				},
 				"id": "bag4",
 				"level": 1,
-				"payback_s": 151.56697938684
+				"payback_s": 237.952884537584
 			},
 			{
-				"at_s": 319.750631942363,
-				"capacity_g": 650,
+				"at_s": 317.064463881129,
+				"capacity_g": 600,
+				"cost": 340,
+				"euros_min_after": {
+					"raw": 14.7107624297761
+				},
+				"id": "press",
+				"level": 1,
+				"payback_s": 121.816609079461
+			},
+			{
+				"at_s": 352.034460320087,
+				"capacity_g": 600,
 				"cost": 480,
 				"euros_min_after": {
-					"raw": 17.6764160203565
+					"raw": 15.5476022087154
 				},
 				"id": "trade",
 				"level": 1,
-				"payback_s": 303.604200091306
+				"payback_s": 344.151900098514
 			},
 			{
-				"at_s": 376.106847613749,
-				"capacity_g": 1050,
+				"at_s": 414.249815516845,
+				"capacity_g": 1000,
 				"cost": 1250,
 				"euros_min_after": {
-					"raw": 21.7535118124262
+					"raw": 17.4781701652252
 				},
 				"id": "bag5",
 				"level": 1,
-				"payback_s": 377.154237401495
+				"payback_s": 388.486713182534
 			},
 			{
-				"at_s": 383.831485294908,
+				"at_s": 452.282311955803,
 				"capacity_g": 1050,
 				"cost": 720,
 				"euros_min_after": {
-					"raw": 26.2600805318719
+					"raw": 19.8617670558511
 				},
 				"id": "expert",
 				"level": 1,
-				"payback_s": 95.8600715741728
+				"payback_s": 190.365034487521
 			},
 			{
-				"at_s": 421.121911971181,
+				"at_s": 495.697738632075,
 				"capacity_g": 1050,
 				"cost": 920,
 				"euros_min_after": {
-					"raw": 29.7861691485942
+					"raw": 24.7926054209
 				},
 				"id": "swift",
 				"level": 1,
-				"payback_s": 156.547398548686
+				"payback_s": 181.633102205494
 			},
 			{
-				"at_s": 454.912338647453,
+				"at_s": 534.738165308348,
 				"capacity_g": 1050,
 				"cost": 950,
 				"euros_min_after": {
-					"raw": 30.1057017655501
+					"raw": 25.0135838482725
 				},
 				"id": "stride",
 				"level": 1,
-				"payback_s": 1783.8554493443
+				"payback_s": 2579.43730877948
 			},
 			{
-				"at_s": 488.328039827607,
+				"at_s": 573.403866488502,
 				"capacity_g": 1050,
 				"cost": 1300,
 				"euros_min_after": {
-					"raw": 30.1057017655501
+					"raw": 25.0135838482725
 				},
 				"id": "deli",
 				"level": 1,
 				"payback_s": null
 			},
 			{
-				"at_s": 521.743741007762,
+				"at_s": 612.069567668656,
 				"capacity_g": 1050,
 				"cost": 1380,
 				"euros_min_after": {
-					"raw": 30.1057017655501
+					"raw": 25.0135838482725
 				},
 				"id": "cut",
 				"level": 1,
 				"payback_s": null
 			},
 			{
-				"at_s": 672.488905390074,
+				"at_s": 775.643687604516,
 				"capacity_g": 1050,
 				"cost": 6460,
 				"euros_min_after": {
-					"cut": 89.1079624284958,
-					"raw": 56.0412222663709
+					"cut": 93.9616081226081,
+					"raw": 62.1077941802902
 				},
 				"id": "knife",
 				"level": 1,
-				"payback_s": 66.6152121384671
+				"payback_s": 56.2162591429434
 			},
 			{
-				"at_s": 700.443621509386,
+				"at_s": 800.971100496382,
 				"capacity_g": 1550,
 				"cost": 2800,
 				"euros_min_after": {
-					"cut": 102.588175670768,
-					"raw": 65.4323611753156
+					"cut": 106.281819697355,
+					"raw": 70.8828865577357
 				},
 				"id": "bag6",
 				"level": 1,
-				"payback_s": 124.627108622568
+				"payback_s": 136.36129459364
 			},
 			{
-				"at_s": 734.131670962031,
+				"at_s": 831.698513388248,
 				"capacity_g": 1550,
 				"cost": 1550,
 				"euros_min_after": {
-					"cut": 114.281726247506,
-					"raw": 76.0320316958576
+					"cut": 112.791938331586,
+					"raw": 77.2540184050091
 				},
 				"id": "depth",
 				"level": 1,
-				"payback_s": 79.5310195904086
+				"payback_s": 142.854539563989
 			},
 			{
-				"at_s": 741.758237378072,
+				"at_s": 839.325079804288,
 				"capacity_g": 1550,
 				"cost": 2100,
 				"euros_min_after": {
-					"cut": 114.281726247506,
-					"raw": 76.0320316958576
+					"cut": 112.791938331586,
+					"raw": 77.2540184050091
 				},
 				"id": "grate",
 				"level": 1,
 				"payback_s": null
 			},
 			{
-				"at_s": 772.77962016405,
+				"at_s": 868.719159362821,
 				"capacity_g": 1550,
 				"cost": 3600,
 				"euros_min_after": {
-					"cut": 119.770121538567,
-					"raw": 79.8955961060978
+					"cut": 118.442560853085,
+					"raw": 81.3796256706169
 				},
 				"id": "fair",
 				"level": 1,
-				"payback_s": 393.557658559716
+				"payback_s": 382.258767380357
 			},
 			{
-				"at_s": 850.590635689907,
+				"at_s": 955.670384803723,
 				"capacity_g": 2550,
 				"cost": 12600,
 				"euros_min_after": {
-					"cut": 135.337618595348,
-					"raw": 94.9426380488023
+					"cut": 131.477610207966,
+					"raw": 90.9525825437407
 				},
 				"id": "bag7",
 				"level": 1,
-				"payback_s": 485.627199570072
+				"payback_s": 564.599571810544
 			},
 			{
-				"at_s": 892.278685142552,
+				"at_s": 998.358434256369,
 				"capacity_g": 2550,
 				"cost": 9000,
 				"euros_min_after": {
-					"cut": 155.065150236802,
-					"raw": 117.227851939567
+					"cut": 138.039387578416,
+					"raw": 97.8030259656093
 				},
 				"id": "force",
 				"level": 1,
-				"payback_s": 273.729126286275
+				"payback_s": 822.947761732638
 			},
 			{
-				"at_s": 1068.33941907444,
-				"capacity_g": 2550,
-				"cost": 42750,
-				"euros_min_after": {
-					"cut": 163.879668774117,
-					"grated": 293.443919252633,
-					"raw": 121.844567228714
-				},
-				"id": "grater",
-				"level": 1,
-				"payback_s": 197.971276067801
-			},
-			{
-				"at_s": 1122.92419145738,
+				"at_s": 1072.77463341229,
 				"capacity_g": 2550,
 				"cost": 14500,
 				"euros_min_after": {
-					"cut": 184.83701968761,
-					"grated": 355.527291737068,
-					"raw": 121.844567228714
+					"cut": 154.028900740764,
+					"raw": 97.8030259656093
 				},
 				"id": "artisan",
 				"level": 1,
-				"payback_s": 140.134139816281
+				"payback_s": 544.106622363396
 			},
 			{
-				"at_s": 1208.06716980722,
+				"at_s": 1170.18564893814,
 				"capacity_g": 2550,
-				"cost": 40000,
+				"cost": 21000,
 				"euros_min_after": {
-					"cut": 198.958205002027,
-					"grated": 382.664770724052,
-					"raw": 121.844567228714
+					"cut": 165.797085660044,
+					"raw": 97.8030259656093
 				},
 				"id": "merchant",
 				"level": 1,
-				"payback_s": 884.385760796387
+				"payback_s": 1070.68337950377
 			},
 			{
-				"at_s": 1331.96835412397,
+				"at_s": 1542.25989786536,
+				"capacity_g": 2550,
+				"cost": 104500,
+				"euros_min_after": {
+					"cut": 176.568189513908,
+					"grated": 351.490742011373,
+					"raw": 103.430511386342
+				},
+				"id": "grater",
+				"level": 1,
+				"payback_s": 358.44434639672
+			},
+			{
+				"at_s": 1676.47358218211,
 				"capacity_g": 5050,
 				"cost": 75000,
 				"euros_min_after": {
-					"cut": 234.202938245976,
-					"grated": 440.220162157315,
-					"raw": 150.900339143347
+					"cut": 204.740435981957,
+					"grated": 400.798513281007,
+					"raw": 124.445659399811
 				},
 				"id": "bag8",
 				"level": 1,
-				"payback_s": 781.855511349936
+				"payback_s": 912.635043955303
 			},
 			{
-				"at_s": 1406.31562650691,
+				"at_s": 1757.38335456505,
 				"capacity_g": 5050,
 				"cost": 47500,
 				"euros_min_after": {
-					"cut": 268.506679199451,
-					"grated": 482.339538560656,
-					"raw": 186.005296679723
+					"cut": 218.684243526059,
+					"grated": 419.855365271271,
+					"raw": 136.582141140934
 				},
 				"id": "giant",
 				"level": 1,
-				"payback_s": 676.648194576306
-			},
-			{
-				"at_s": 1474.83664102821,
-				"capacity_g": 5050,
-				"cost": 55000,
-				"euros_min_after": {
-					"cut": 314.726658363184,
-					"grated": 583.706719886022,
-					"raw": 205.492430974435
-				},
-				"id": "rhythm",
-				"level": 1,
-				"payback_s": 325.549152778324
-			},
-			{
-				"at_s": 1683.74099986532,
-				"capacity_g": 5050,
-				"cost": 190000,
-				"euros_min_after": {
-					"cut": 392.388558309289,
-					"grated": 755.652612315337,
-					"raw": 239.883233279769
-				},
-				"id": "master",
-				"level": 1,
-				"payback_s": 662.999263252913
+				"payback_s": 1495.52507489485
 			}
 		],
-		"required_g_s_after_30min_for_5h": 436.712098765432,
+		"required_g_s_after_30min_for_5h": 438.107160493827,
 		"seconds": {
-			"aim": 72.9124596294403,
-			"cut": 261.733333333333,
-			"extract": 719.166666666667,
-			"grate": 202.350000000001,
+			"aim": 80.987931327553,
+			"cut": 243.659633646469,
+			"extract": 900.354166666667,
+			"grate": 52.0666666666668,
 			"orientation": 28.0,
-			"return": 87.0727269319395,
-			"sell": 69.6506558188815,
-			"shop": 255.717227852239,
-			"swap": 15.0,
-			"walk": 88.3969297674993
+			"return": 88.6466200768543,
+			"sell": 74.2000000000014,
+			"shop": 240.464095020159,
+			"swap": 4.0,
+			"walk": 87.62088659563
 		},
-		"spent": 512110,
+		"spent": 310370,
 		"tools_s": {
-			"grater": 1068.33941907444,
+			"grater": 1542.25989786536,
 			"hands": 0,
-			"knife": 672.488905390074
+			"knife": 775.643687604516
 		},
-		"trips": 49,
+		"trips": 53,
 		"unaffordable_s": [
 			[
 				0.0,
-				52.7242028355598
+				51.2726085066795
 			],
 			[
-				68.3908695022265,
-				83.1892751733462
+				59.1059418400129,
+				74.5293475111326
 			],
 			[
-				91.0226085066795,
-				111.446014177799
+				82.3626808444659,
+				97.1610865155856
 			],
 			[
-				127.112680844466,
-				138.890253182252
+				104.994419848919,
+				117.292825520039
 			],
 			[
-				146.723586515586,
-				164.372297510478
+				125.126158853372,
+				144.715748226643
 			],
 			[
-				172.205630843811,
-				195.58350850537
+				152.549081559976,
+				171.760292554868
 			],
 			[
-				211.141479519863,
-				232.928504944329
+				214.471503549761,
+				240.425195640893
 			],
 			[
-				248.377780306647,
-				267.748139064446
+				248.149833322052,
+				271.020192079851
 			],
 			[
-				294.405635503405,
-				312.025994261204
+				317.064463881129,
+				344.309822638928
 			],
 			[
-				319.750631942363,
-				344.066420937476
+				352.034460320087,
+				379.279819077886
 			],
 			[
-				383.831485294908,
-				413.397274290021
+				414.249815516845,
+				444.557674274644
 			],
 			[
-				421.121911971181,
-				447.187700966294
+				452.282311955803,
+				487.973100950916
 			],
 			[
-				454.912338647453,
-				480.701473411567
+				495.697738632075,
+				527.013527627188
 			],
 			[
-				488.328039827607,
-				514.117174591721
+				534.738165308348,
+				565.777300072462
 			],
 			[
-				521.743741007762,
-				547.532875771876
+				573.403866488502,
+				604.443001252616
 			],
 			[
-				672.488905390074,
-				692.817055093346
+				612.069567668656,
+				643.108702432771
 			],
 			[
-				700.443621509386,
-				726.505104545991
+				775.643687604516,
+				793.344534080342
 			],
 			[
-				741.758237378072,
-				765.15305374801
+				800.971100496382,
+				824.071946972208
 			],
 			[
-				772.77962016405,
-				819.569252903928
+				839.325079804288,
+				861.09259294678
 			],
 			[
-				850.590635689907,
-				884.652118726512
+				868.719159362821,
+				924.315668684411
 			],
 			[
-				892.278685142552,
-				951.734984549097
+				955.670384803723,
+				990.731867840329
 			],
 			[
-				1068.33941907444,
-				1115.29762504134
+				998.358434256369,
+				1065.14806699625
 			],
 			[
-				1122.92419145738,
-				1200.44060339118
+				1072.77463341229,
+				1162.5590825221
 			],
 			[
-				1208.06716980722,
-				1285.58358174102
+				1170.18564893814,
+				1320.06150998176
 			],
 			[
-				1331.96835412397,
-				1398.68906009087
+				1542.25989786536,
+				1626.65130979916
 			],
 			[
-				1406.31562650691,
-				1467.21007461217
+				1676.47358218211,
+				1749.75678814901
 			],
 			[
-				1474.83664102821,
-				1676.11443344928
-			],
-			[
-				1683.74099986532,
+				1757.38335456505,
 				1800.0
 			]
 		]
 	},
 	"Herramientas": {
-		"balance": 197899,
-		"capacity_g": 5000,
+		"balance": 6199,
+		"capacity_g": 5050,
 		"distance_m": 13.8907346725464,
-		"extracted_g": 96524,
-		"gross": 710009,
-		"initial_g": 7174583,
-		"longest_purchase_gap_s": 238.993276481342,
-		"manual_finish_s": 56440.6545348028,
-		"manual_g_s": 129.538327464429,
+		"extracted_g": 75197,
+		"gross": 316569,
+		"initial_g": 7184594,
+		"longest_purchase_gap_s": 554.656431306635,
+		"manual_finish_s": 102807.799329453,
+		"manual_g_s": 70.384634129208,
 		"milestones_s": {
-			"hay": 593.301291961154,
-			"meadow": 136.166050346692,
-			"open_hay": 136.166050346692,
-			"open_mill": 136.166050346692,
-			"open_peak": 1108.81706249604,
-			"open_ridge": 593.301291961154,
-			"ridge": 1108.81706249604,
-			"workshop": 1451.62572607343
+			"hay": 860.258381626768,
+			"meadow": 114.568622684479,
+			"mill": 1271.37021549948,
+			"open_hay": 114.568622684479,
+			"open_mill": 114.568622684479,
+			"open_peak": 1271.37021549948,
+			"open_ridge": 860.258381626768,
+			"workshop": 1697.36314939304
 		},
 		"minutes": [
 			{
-				"balance": 100,
-				"cents": 100,
-				"gross": 100,
-				"invested": 0,
+				"balance": 80,
+				"cents": 200,
+				"gross": 200,
+				"invested": 120,
 				"minute": 1
 			},
 			{
-				"balance": 200,
-				"cents": 400,
-				"gross": 500,
-				"invested": 300,
+				"balance": 265,
+				"cents": 425,
+				"gross": 625,
+				"invested": 360,
 				"minute": 2
 			},
 			{
-				"balance": 85,
-				"cents": 425,
-				"gross": 925,
-				"invested": 840,
+				"balance": 292,
+				"cents": 567,
+				"gross": 1192,
+				"invested": 900,
 				"minute": 3
 			},
 			{
-				"balance": 397,
-				"cents": 932,
-				"gross": 1857,
-				"invested": 1460,
+				"balance": 565,
+				"cents": 758,
+				"gross": 1950,
+				"invested": 1385,
 				"minute": 4
 			},
 			{
-				"balance": 773,
-				"cents": 1166,
-				"gross": 3023,
-				"invested": 2250,
+				"balance": 1002,
+				"cents": 932,
+				"gross": 2882,
+				"invested": 1880,
 				"minute": 5
 			},
 			{
-				"balance": 2173,
-				"cents": 1400,
-				"gross": 4423,
-				"invested": 2250,
+				"balance": 822,
+				"cents": 700,
+				"gross": 3582,
+				"invested": 2760,
 				"minute": 6
 			},
 			{
-				"balance": 4273,
-				"cents": 2100,
-				"gross": 6523,
-				"invested": 2250,
+				"balance": 2222,
+				"cents": 1400,
+				"gross": 4982,
+				"invested": 2760,
 				"minute": 7
 			},
 			{
-				"balance": 6341,
-				"cents": 2068,
-				"gross": 8591,
-				"invested": 2250,
+				"balance": 4322,
+				"cents": 2100,
+				"gross": 7082,
+				"invested": 2760,
 				"minute": 8
 			},
 			{
-				"balance": 297,
-				"cents": 2146,
-				"gross": 10737,
-				"invested": 10440,
+				"balance": 5722,
+				"cents": 1400,
+				"gross": 8482,
+				"invested": 2760,
 				"minute": 9
 			},
 			{
-				"balance": 59,
-				"cents": 2352,
-				"gross": 13089,
-				"invested": 13030,
+				"balance": 182,
+				"cents": 1400,
+				"gross": 9882,
+				"invested": 9700,
 				"minute": 10
 			},
 			{
-				"balance": 5543,
-				"cents": 8164,
-				"gross": 21253,
-				"invested": 15710,
+				"balance": 1234,
+				"cents": 3942,
+				"gross": 13824,
+				"invested": 12590,
 				"minute": 11
 			},
 			{
-				"balance": 3406,
-				"cents": 4313,
-				"gross": 25566,
-				"invested": 22160,
+				"balance": 2708,
+				"cents": 5104,
+				"gross": 18928,
+				"invested": 16220,
 				"minute": 12
 			},
 			{
-				"balance": 16345,
-				"cents": 12939,
-				"gross": 38505,
-				"invested": 22160,
+				"balance": 2738,
+				"cents": 6480,
+				"gross": 25408,
+				"invested": 22670,
 				"minute": 13
 			},
 			{
-				"balance": 29284,
-				"cents": 12939,
-				"gross": 51444,
-				"invested": 22160,
+				"balance": 7076,
+				"cents": 7938,
+				"gross": 33346,
+				"invested": 26270,
 				"minute": 14
 			},
 			{
-				"balance": 37910,
-				"cents": 8626,
-				"gross": 60070,
-				"invested": 22160,
+				"balance": 18522,
+				"cents": 11446,
+				"gross": 44792,
+				"invested": 26270,
 				"minute": 15
 			},
 			{
-				"balance": 186,
-				"cents": 8626,
-				"gross": 68696,
-				"invested": 68510,
+				"balance": 27562,
+				"cents": 9040,
+				"gross": 53832,
+				"invested": 26270,
 				"minute": 16
 			},
 			{
-				"balance": 15,
-				"cents": 12429,
-				"gross": 81125,
-				"invested": 81110,
+				"balance": 41122,
+				"cents": 13560,
+				"gross": 67392,
+				"invested": 26270,
 				"minute": 17
 			},
 			{
-				"balance": 11729,
-				"cents": 20714,
-				"gross": 101839,
-				"invested": 90110,
+				"balance": 54682,
+				"cents": 13560,
+				"gross": 80952,
+				"invested": 26270,
 				"minute": 18
 			},
 			{
-				"balance": 25491,
-				"cents": 28262,
-				"gross": 130101,
-				"invested": 104610,
+				"balance": 63722,
+				"cents": 9040,
+				"gross": 89992,
+				"invested": 26270,
 				"minute": 19
 			},
 			{
-				"balance": 8007,
-				"cents": 22516,
-				"gross": 152617,
-				"invested": 144610,
+				"balance": 77282,
+				"cents": 13560,
+				"gross": 103552,
+				"invested": 26270,
 				"minute": 20
 			},
 			{
-				"balance": 56475,
-				"cents": 48468,
-				"gross": 201085,
-				"invested": 144610,
+				"balance": 86322,
+				"cents": 9040,
+				"gross": 112592,
+				"invested": 26270,
 				"minute": 21
 			},
 			{
-				"balance": 5709,
-				"cents": 24234,
-				"gross": 225319,
-				"invested": 219610,
+				"balance": 97145,
+				"cents": 10823,
+				"gross": 123415,
+				"invested": 26270,
 				"minute": 22
 			},
 			{
-				"balance": 6678,
-				"cents": 48469,
-				"gross": 273788,
-				"invested": 267110,
+				"balance": 2797,
+				"cents": 10152,
+				"gross": 133567,
+				"invested": 130770,
 				"minute": 23
 			},
 			{
-				"balance": 147,
-				"cents": 48469,
-				"gross": 322257,
-				"invested": 322110,
+				"balance": 4157,
+				"cents": 13960,
+				"gross": 147527,
+				"invested": 143370,
 				"minute": 24
 			},
 			{
-				"balance": 48616,
-				"cents": 48469,
-				"gross": 370726,
-				"invested": 322110,
+				"balance": 3623,
+				"cents": 22966,
+				"gross": 170493,
+				"invested": 166870,
 				"minute": 25
 			},
 			{
-				"balance": 97085,
-				"cents": 48469,
-				"gross": 419195,
-				"invested": 322110,
+				"balance": 5589,
+				"cents": 22966,
+				"gross": 193459,
+				"invested": 187870,
 				"minute": 26
 			},
 			{
-				"balance": 145554,
-				"cents": 48469,
-				"gross": 467664,
-				"invested": 322110,
+				"balance": 55027,
+				"cents": 49438,
+				"gross": 242897,
+				"invested": 187870,
 				"minute": 27
 			},
 			{
-				"balance": 4023,
-				"cents": 48469,
-				"gross": 516133,
-				"invested": 512110,
+				"balance": 4746,
+				"cents": 24719,
+				"gross": 267616,
+				"invested": 262870,
 				"minute": 28
 			},
 			{
-				"balance": 100961,
-				"cents": 96938,
-				"gross": 613071,
-				"invested": 512110,
+				"balance": 53699,
+				"cents": 48953,
+				"gross": 316569,
+				"invested": 262870,
 				"minute": 29
 			},
 			{
-				"balance": 197899,
-				"cents": 96938,
-				"gross": 710009,
-				"invested": 512110,
+				"balance": 6199,
+				"cents": 0,
+				"gross": 316569,
+				"invested": 310370,
 				"minute": 30
 			}
 		],
-		"on_field_g": 110135,
+		"on_field_g": 120146,
 		"processed_g": {
-			"cut": 88449,
-			"grated": 67411
+			"cut": 66622,
+			"grated": 21150
 		},
 		"purchases": [
 			{
-				"at_s": 60.5575361688932,
+				"at_s": 59.1059418400129,
 				"capacity_g": 150,
-				"cost": 50,
+				"cost": 120,
 				"euros_min_after": {
 					"raw": 5.83528709022579
 				},
 				"id": "bag",
 				"level": 1,
-				"payback_s": 31.360875921301
+				"payback_s": 75.2661022111224
 			},
 			{
-				"at_s": 68.3908695022265,
+				"at_s": 82.3626808444659,
 				"capacity_g": 150,
-				"cost": 50,
+				"cost": 110,
 				"euros_min_after": {
 					"raw": 6.08173623565695
 				},
 				"id": "power",
 				"level": 1,
-				"payback_s": 121.728967440788
+				"payback_s": 267.803728369734
 			},
 			{
-				"at_s": 91.0226085066795,
-				"capacity_g": 250,
-				"cost": 125,
+				"at_s": 104.994419848919,
+				"capacity_g": 150,
+				"cost": 130,
 				"euros_min_after": {
-					"raw": 7.34451454451164
-				},
-				"id": "bag2",
-				"level": 1,
-				"payback_s": 59.3928478768563
-			},
-			{
-				"at_s": 119.279347511133,
-				"capacity_g": 250,
-				"cost": 75,
-				"euros_min_after": {
-					"raw": 8.83085087744469
+					"raw": 6.74659010244427
 				},
 				"id": "speed",
 				"level": 1,
-				"payback_s": 44.6643648169715
+				"payback_s": 117.319013841206
 			},
 			{
-				"at_s": 127.112680844466,
+				"at_s": 125.126158853372,
 				"capacity_g": 250,
-				"cost": 80,
+				"cost": 240,
 				"euros_min_after": {
-					"raw": 9.36070193009137
+					"raw": 8.32058788556878
 				},
-				"id": "sale",
+				"id": "bag2",
 				"level": 1,
-				"payback_s": 90.5914969126383
+				"payback_s": 91.4867870488028
 			},
 			{
-				"at_s": 146.723586515586,
+				"at_s": 151.731117999554,
 				"capacity_g": 250,
 				"cost": 150,
 				"euros_min_after": {
-					"raw": 9.88394510402257
+					"raw": 8.9706834308541
 				},
 				"id": "reach",
 				"level": 1,
-				"payback_s": 396.231972353648
+				"payback_s": 497.728552907188
 			},
 			{
-				"at_s": 170.866833950056,
+				"at_s": 159.564451332887,
+				"capacity_g": 250,
+				"cost": 150,
+				"euros_min_after": {
+					"raw": 9.52523477021599
+				},
+				"id": "sale",
+				"level": 1,
+				"payback_s": 162.293359715912
+			},
+			{
+				"at_s": 204.18427953516,
 				"capacity_g": 400,
 				"cost": 310,
 				"euros_min_after": {
-					"raw": 12.1139924430017
+					"raw": 10.6694151998208
 				},
 				"id": "bag3",
 				"level": 1,
-				"payback_s": 135.562612437608
+				"payback_s": 162.561773639355
 			},
 			{
-				"at_s": 201.780914717859,
+				"at_s": 212.017612868494,
 				"capacity_g": 400,
 				"cost": 175,
 				"euros_min_after": {
-					"raw": 12.2770922175456
+					"raw": 10.7957326296305
 				},
 				"id": "move",
 				"level": 1,
-				"payback_s": 643.77771393983
+				"payback_s": 831.2392055332
 			},
 			{
-				"at_s": 209.505552399018,
-				"capacity_g": 400,
-				"cost": 200,
-				"euros_min_after": {
-					"raw": 13.8622020141481
-				},
-				"id": "press",
-				"level": 1,
-				"payback_s": 75.7045349522196
-			},
-			{
-				"at_s": 237.400145741957,
+				"at_s": 245.6413728781,
 				"capacity_g": 400,
 				"cost": 245,
 				"euros_min_after": {
-					"raw": 15.7491944212121
+					"raw": 12.3904375805584
 				},
 				"id": "tempo",
 				"level": 1,
-				"payback_s": 77.9017443046942
+				"payback_s": 92.1800612172573
 			},
 			{
-				"at_s": 245.124783423117,
+				"at_s": 253.366010559259,
 				"capacity_g": 400,
 				"cost": 250,
 				"euros_min_after": {
-					"raw": 15.7491944212121
+					"raw": 12.3904375805584
 				},
 				"id": "discount",
 				"level": 1,
 				"payback_s": null
 			},
 			{
-				"at_s": 270.602710099389,
+				"at_s": 306.222226230644,
 				"capacity_g": 600,
 				"cost": 540,
 				"euros_min_after": {
-					"raw": 18.2582586381116
+					"raw": 13.4117649108424
 				},
 				"id": "bag4",
 				"level": 1,
-				"payback_s": 153.471167537766
+				"payback_s": 317.234240573908
 			},
 			{
-				"at_s": 505.026442474442,
+				"at_s": 313.946863911804,
+				"capacity_g": 600,
+				"cost": 340,
+				"euros_min_after": {
+					"raw": 15.5897438666769
+				},
+				"id": "press",
+				"level": 1,
+				"payback_s": 93.664816849358
+			},
+			{
+				"at_s": 591.948956761484,
 				"capacity_g": 600,
 				"cost": 6460,
 				"euros_min_after": {
-					"cut": 47.2374949878806,
-					"raw": 29.6459122650296
+					"cut": 59.2587333649462,
+					"raw": 39.1973842551862
 				},
 				"id": "knife",
 				"level": 1,
-				"payback_s": 129.021184434486
+				"payback_s": 88.7586372969224
 			},
 			{
-				"at_s": 512.751080155601,
+				"at_s": 599.673594442644,
 				"capacity_g": 600,
 				"cost": 480,
 				"euros_min_after": {
-					"cut": 49.8893004699847,
-					"raw": 31.3323563759145
+					"cut": 62.6050092304435,
+					"raw": 41.3812385208323
 				},
 				"id": "trade",
 				"level": 1,
-				"payback_s": 108.605251004869
+				"payback_s": 86.0658270794414
 			},
 			{
-				"at_s": 536.224051876919,
+				"at_s": 621.563232830628,
 				"capacity_g": 1000,
 				"cost": 1250,
 				"euros_min_after": {
-					"cut": 64.8468435191746,
-					"raw": 43.3590753359703
+					"cut": 73.8184969578461,
+					"raw": 51.7737673545804
 				},
 				"id": "bag5",
 				"level": 1,
-				"payback_s": 87.8618776710887
+				"payback_s": 66.8837402093209
 			},
 			{
-				"at_s": 567.968260027589,
+				"at_s": 649.315371218612,
 				"capacity_g": 1000,
 				"cost": 720,
 				"euros_min_after": {
-					"cut": 64.027865034755,
-					"raw": 43.3138434467053
+					"cut": 75.3068994025583,
+					"raw": 53.2500873354441
 				},
 				"id": "expert",
 				"level": 1,
-				"payback_s": 81.8837257292368
+				"payback_s": 290.244081185677
 			},
 			{
-				"at_s": 575.692897708748,
+				"at_s": 657.040008899771,
 				"capacity_g": 1000,
 				"cost": 920,
 				"euros_min_after": {
-					"cut": 68.9133035093175,
-					"raw": 47.9090581691431
+					"cut": 81.2568099243721,
+					"raw": 59.4013225484774
 				},
 				"id": "swift",
 				"level": 1,
-				"payback_s": 112.988834651004
+				"payback_s": 92.7745044192239
 			},
 			{
-				"at_s": 583.417535389908,
+				"at_s": 664.764646580931,
 				"capacity_g": 1000,
 				"cost": 950,
 				"euros_min_after": {
-					"cut": 70.6221544698163,
-					"raw": 49.5770283236742
+					"cut": 82.5114505703294,
+					"raw": 60.7519376674019
 				},
 				"id": "stride",
 				"level": 1,
-				"payback_s": 333.557468249671
+				"payback_s": 454.313354056117
 			},
 			{
-				"at_s": 608.96161494844,
+				"at_s": 690.308726139463,
 				"capacity_g": 1000,
 				"cost": 1300,
 				"euros_min_after": {
-					"cut": 88.7851934787457,
-					"raw": 60.1674599765942
+					"cut": 88.4051256110672,
+					"raw": 60.7519376674019
 				},
 				"id": "deli",
 				"level": 1,
-				"payback_s": 137.269509954017
+				"payback_s": 132.345267529774
 			},
 			{
-				"at_s": 636.799664401086,
+				"at_s": 697.935292555503,
 				"capacity_g": 1000,
 				"cost": 1380,
 				"euros_min_after": {
-					"cut": 91.7806253621635,
-					"raw": 55.8448948808209
+					"cut": 95.9950753023851,
+					"raw": 60.7519376674019
 				},
 				"id": "cut",
 				"level": 1,
-				"payback_s": 128.709270969756
+				"payback_s": 109.091632181323
 			},
 			{
-				"at_s": 663.221047187065,
+				"at_s": 739.628436805718,
 				"capacity_g": 1500,
 				"cost": 2800,
 				"euros_min_after": {
-					"cut": 100.582437129977,
-					"raw": 64.4220180802943
+					"cut": 95.1645737713597,
+					"raw": 62.6306851479744
 				},
 				"id": "bag6",
 				"level": 1,
-				"payback_s": 190.869794119364
+				"payback_s": 184.861504396858
 			},
 			{
-				"at_s": 670.847613603105,
+				"at_s": 747.255003221758,
 				"capacity_g": 1500,
 				"cost": 1550,
 				"euros_min_after": {
-					"cut": 112.213078226253,
-					"raw": 75.073707912964
+					"cut": 99.3325360531619,
+					"raw": 66.56995367493
 				},
 				"id": "depth",
 				"level": 1,
-				"payback_s": 79.9611983812142
+				"payback_s": 223.130618062569
 			},
 			{
-				"at_s": 701.53566305575,
+				"at_s": 776.315749446958,
 				"capacity_g": 1500,
 				"cost": 2100,
 				"euros_min_after": {
-					"cut": 112.213078226253,
-					"raw": 75.073707912964
+					"cut": 110.850987588743,
+					"raw": 76.4645016998465
 				},
 				"id": "grate",
 				"level": 1,
 				"payback_s": null
 			},
 			{
-				"at_s": 940.528939537093,
-				"capacity_g": 1500,
-				"cost": 42750,
-				"euros_min_after": {
-					"cut": 112.213078226253,
-					"grated": 212.221672325258,
-					"raw": 75.073707912964
-				},
-				"id": "grater",
-				"level": 1,
-				"payback_s": 256.47795803036
-			},
-			{
-				"at_s": 948.155505953133,
+				"at_s": 806.774713888013,
 				"capacity_g": 1500,
 				"cost": 3600,
 				"euros_min_after": {
-					"cut": 117.598681563335,
-					"grated": 222.422056272083,
-					"raw": 78.9427196190831
+					"cut": 104.29916285582,
+					"raw": 70.1550702277182
 				},
 				"id": "fair",
 				"level": 1,
-				"payback_s": 211.756734968034
+				"payback_s": 434.902819524104
 			},
 			{
-				"at_s": 989.310222072445,
-				"capacity_g": 2500,
+				"at_s": 1361.43114519465,
+				"capacity_g": 1550,
+				"cost": 104500,
+				"euros_min_after": {
+					"cut": 120.063677743057,
+					"grated": 233.749668051938,
+					"raw": 77.5665395681751
+				},
+				"id": "grater",
+				"level": 1,
+				"payback_s": 551.5191434727
+			},
+			{
+				"at_s": 1404.89091757759,
+				"capacity_g": 2550,
 				"cost": 12600,
 				"euros_min_after": {
-					"cut": 132.695337873064,
-					"grated": 246.376157043688,
-					"raw": 93.0737921099431
+					"cut": 135.300195302513,
+					"grated": 257.965045667782,
+					"raw": 91.304461673615
 				},
 				"id": "bag7",
 				"level": 1,
-				"payback_s": 315.603581703294
+				"payback_s": 312.198311334761
 			},
 			{
-				"at_s": 1047.38160485842,
-				"capacity_g": 2500,
+				"at_s": 1465.93402329387,
+				"capacity_g": 2550,
 				"cost": 9000,
 				"euros_min_after": {
-					"cut": 152.037716612498,
-					"grated": 269.529392280309,
-					"raw": 114.920345012007
+					"cut": 143.024306845736,
+					"grated": 267.9993672763,
+					"raw": 98.9879077589028
 				},
 				"id": "force",
 				"level": 1,
-				"payback_s": 233.228745132729
+				"payback_s": 538.152972435724
 			},
 			{
-				"at_s": 1101.11965431107,
-				"capacity_g": 2500,
+				"at_s": 1473.56058970991,
+				"capacity_g": 2550,
 				"cost": 14500,
 				"euros_min_after": {
-					"cut": 172.107568856639,
-					"grated": 327.826795591188,
-					"raw": 114.920345012007
+					"cut": 158.731369072273,
+					"grated": 318.850149112358,
+					"raw": 98.9879077589028
 				},
 				"id": "artisan",
 				"level": 1,
-				"payback_s": 149.234777295415
+				"payback_s": 171.088814878967
 			},
 			{
-				"at_s": 1167.18674306395,
-				"capacity_g": 2500,
-				"cost": 40000,
+				"at_s": 1524.40369542618,
+				"capacity_g": 2550,
+				"cost": 21000,
 				"euros_min_after": {
-					"cut": 197.337588587199,
-					"grated": 378.206086591777,
-					"raw": 121.416914118312
+					"cut": 170.858133946912,
+					"grated": 343.188053466358,
+					"raw": 98.9879077589028
 				},
 				"id": "merchant",
 				"level": 1,
-				"payback_s": 895.127030661273
+				"payback_s": 517.710967087811
 			},
 			{
-				"at_s": 1290.1504273807,
-				"capacity_g": 5000,
+				"at_s": 1661.67987974293,
+				"capacity_g": 5050,
 				"cost": 75000,
 				"euros_min_after": {
-					"cut": 233.487317132212,
-					"grated": 437.918771883318,
-					"raw": 150.951270012259
+					"cut": 197.180771339284,
+					"grated": 390.150759691522,
+					"raw": 118.133940311879
 				},
 				"id": "bag8",
 				"level": 1,
-				"payback_s": 753.608714468157
+				"payback_s": 958.207131084954
 			},
 			{
-				"at_s": 1364.18519976364,
-				"capacity_g": 5000,
+				"at_s": 1744.58965212587,
+				"capacity_g": 5050,
 				"cost": 47500,
 				"euros_min_after": {
-					"cut": 265.851930840421,
-					"grated": 477.570630900995,
-					"raw": 184.184533858025
+					"cut": 210.945863228381,
+					"grated": 409.370969646786,
+					"raw": 129.765452778476
 				},
 				"id": "giant",
 				"level": 1,
-				"payback_s": 718.755707955444
-			},
-			{
-				"at_s": 1432.70621428494,
-				"capacity_g": 5000,
-				"cost": 55000,
-				"euros_min_after": {
-					"cut": 311.614929141684,
-					"grated": 577.935591407179,
-					"raw": 203.48091310297
-				},
-				"id": "rhythm",
-				"level": 1,
-				"payback_s": 328.80000981983
-			},
-			{
-				"at_s": 1641.61057312205,
-				"capacity_g": 5000,
-				"cost": 190000,
-				"euros_min_after": {
-					"cut": 392.413490990039,
-					"grated": 753.431183264806,
-					"raw": 240.894709875367
-				},
-				"id": "master",
-				"level": 1,
-				"payback_s": 649.588965701677
+				"payback_s": 1482.81418706323
 			}
 		],
-		"required_g_s_after_30min_for_5h": 436.917222222222,
+		"required_g_s_after_30min_for_5h": 438.851666666667,
 		"seconds": {
-			"aim": 74.2247152813185,
-			"cut": 271.166666666666,
-			"extract": 671.229166666667,
-			"grate": 231.933333333334,
+			"aim": 88.1230664626881,
+			"cut": 276.683333333334,
+			"extract": 802.624999999999,
+			"grate": 95.0950027523181,
 			"orientation": 28.0,
-			"return": 85.696981395367,
-			"sell": 72.8000000000009,
-			"shop": 259.92795242572,
-			"swap": 18.0,
-			"walk": 87.0211842309268
+			"return": 89.6097395647314,
+			"sell": 82.6000000000014,
+			"shop": 240.679851803421,
+			"swap": 8.0,
+			"walk": 88.5840060835071
 		},
-		"spent": 512110,
+		"spent": 310370,
 		"tools_s": {
-			"grater": 940.528939537093,
+			"grater": 1361.43114519465,
 			"hands": 0,
-			"knife": 505.026442474442
+			"knife": 591.948956761484
 		},
-		"trips": 52,
+		"trips": 59,
 		"unaffordable_s": [
 			[
 				0.0,
-				52.7242028355598
+				51.2726085066795
 			],
 			[
-				68.3908695022265,
-				83.1892751733462
+				59.1059418400129,
+				74.5293475111326
 			],
 			[
-				91.0226085066795,
-				111.446014177799
+				82.3626808444659,
+				97.1610865155856
 			],
 			[
-				127.112680844466,
-				138.890253182252
+				104.994419848919,
+				117.292825520039
 			],
 			[
-				146.723586515586,
-				163.033500616722
+				125.126158853372,
+				143.89778466622
 			],
 			[
-				170.866833950056,
-				193.947581384526
+				159.564451332887,
+				177.957698767357
 			],
 			[
-				209.505552399018,
-				229.675508060798
+				212.017612868494,
+				237.91673519694
 			],
 			[
-				245.124783423117,
-				262.87807241823
+				253.366010559259,
+				275.931799554372
 			],
 			[
-				270.602710099389,
-				293.605999094502
+				313.946863911804,
+				340.887652906917
 			],
 			[
-				512.751080155601,
-				528.499414195759
+				599.673594442644,
+				613.838595149468
 			],
 			[
-				536.224051876919,
-				560.243622346429
+				621.563232830628,
+				641.590733537452
 			],
 			[
-				583.417535389908,
-				601.3350485324
+				664.764646580931,
+				682.682159723423
 			],
 			[
-				608.96161494844,
-				629.173097985046
+				697.935292555503,
+				714.436139031329
 			],
 			[
-				670.847613603105,
-				693.90909663971
+				747.255003221758,
+				768.689183030918
 			],
 			[
-				701.53566305575,
-				724.597146092356
+				776.315749446958,
+				799.148147471973
 			],
 			[
-				948.155505953133,
-				981.683655656405
+				806.774713888013,
+				851.041291722188
 			],
 			[
-				989.310222072445,
-				1039.75503844238
+				1361.43114519465,
+				1397.26435116155
 			],
 			[
-				1047.38160485842,
-				1093.49308789503
+				1404.89091757759,
+				1458.30745687783
 			],
 			[
-				1101.11965431107,
-				1159.56017664791
+				1473.56058970991,
+				1516.77712901014
 			],
 			[
-				1167.18674306395,
-				1244.07815499775
+				1524.40369542618,
+				1610.83677402665
 			],
 			[
-				1290.1504273807,
-				1356.5586333476
+				1661.67987974293,
+				1736.96308570983
 			],
 			[
-				1364.18519976364,
-				1425.0796478689
+				1744.58965212587,
+				1800.0
+			]
+		]
+	},
+	"Ineficiente": {
+		"balance": 81237,
+		"capacity_g": 2550,
+		"distance_m": 13.8907346725464,
+		"extracted_g": 82258,
+		"gross": 219607,
+		"initial_g": 7184594,
+		"longest_purchase_gap_s": 187.132356356857,
+		"manual_finish_s": 76362.5681310355,
+		"manual_g_s": 95.2533714707684,
+		"milestones_s": {
+			"hay": 1005.60275205673,
+			"meadow": 118.637861688932,
+			"mill": 473.139955394654,
+			"open_hay": 118.637861688932,
+			"open_mill": 118.637861688932,
+			"open_peak": 1005.60275205673,
+			"open_ridge": 473.139955394654,
+			"ridge": 1396.65304665328,
+			"workshop": 1660.53010530629
+		},
+		"minutes": [
+			{
+				"balance": 70,
+				"cents": 200,
+				"gross": 200,
+				"invested": 130,
+				"minute": 1
+			},
+			{
+				"balance": 165,
+				"cents": 365,
+				"gross": 565,
+				"invested": 400,
+				"minute": 2
+			},
+			{
+				"balance": 159,
+				"cents": 414,
+				"gross": 979,
+				"invested": 820,
+				"minute": 3
+			},
+			{
+				"balance": 150,
+				"cents": 501,
+				"gross": 1480,
+				"invested": 1330,
+				"minute": 4
+			},
+			{
+				"balance": 490,
+				"cents": 890,
+				"gross": 2370,
+				"invested": 1880,
+				"minute": 5
+			},
+			{
+				"balance": 410,
+				"cents": 940,
+				"gross": 3310,
+				"invested": 2900,
+				"minute": 6
+			},
+			{
+				"balance": 776,
+				"cents": 706,
+				"gross": 4016,
+				"invested": 3240,
+				"minute": 7
+			},
+			{
+				"balance": 666,
+				"cents": 1760,
+				"gross": 5776,
+				"invested": 5110,
+				"minute": 8
+			},
+			{
+				"balance": 968,
+				"cents": 1602,
+				"gross": 7378,
+				"invested": 6410,
+				"minute": 9
+			},
+			{
+				"balance": 1190,
+				"cents": 1602,
+				"gross": 8980,
+				"invested": 7790,
+				"minute": 10
+			},
+			{
+				"balance": 21,
+				"cents": 801,
+				"gross": 9781,
+				"invested": 9760,
+				"minute": 11
+			},
+			{
+				"balance": 509,
+				"cents": 2588,
+				"gross": 12369,
+				"invested": 11860,
+				"minute": 12
+			},
+			{
+				"balance": 3097,
+				"cents": 2588,
+				"gross": 14957,
+				"invested": 11860,
+				"minute": 13
+			},
+			{
+				"balance": 2154,
+				"cents": 2657,
+				"gross": 17614,
+				"invested": 15460,
+				"minute": 14
+			},
+			{
+				"balance": 717,
+				"cents": 1363,
+				"gross": 18977,
+				"invested": 18260,
+				"minute": 15
+			},
+			{
+				"balance": 1179,
+				"cents": 2012,
+				"gross": 20989,
+				"invested": 19810,
+				"minute": 16
+			},
+			{
+				"balance": 5644,
+				"cents": 4465,
+				"gross": 25454,
+				"invested": 19810,
+				"minute": 17
+			},
+			{
+				"balance": 6046,
+				"cents": 6862,
+				"gross": 32316,
+				"invested": 26270,
+				"minute": 18
+			},
+			{
+				"balance": 886,
+				"cents": 9340,
+				"gross": 41656,
+				"invested": 40770,
+				"minute": 19
+			},
+			{
+				"balance": 10226,
+				"cents": 9340,
+				"gross": 50996,
+				"invested": 40770,
+				"minute": 20
+			},
+			{
+				"balance": 9979,
+				"cents": 12353,
+				"gross": 63349,
+				"invested": 53370,
+				"minute": 21
+			},
+			{
+				"balance": 4345,
+				"cents": 15366,
+				"gross": 78715,
+				"invested": 74370,
+				"minute": 22
+			},
+			{
+				"balance": 11885,
+				"cents": 16540,
+				"gross": 95255,
+				"invested": 83370,
+				"minute": 23
+			},
+			{
+				"balance": 28369,
+				"cents": 16484,
+				"gross": 111739,
+				"invested": 83370,
+				"minute": 24
+			},
+			{
+				"balance": 46347,
+				"cents": 17978,
+				"gross": 129717,
+				"invested": 83370,
+				"minute": 25
+			},
+			{
+				"balance": 336,
+				"cents": 8989,
+				"gross": 138706,
+				"invested": 138370,
+				"minute": 26
+			},
+			{
+				"balance": 27303,
+				"cents": 26967,
+				"gross": 165673,
+				"invested": 138370,
+				"minute": 27
+			},
+			{
+				"balance": 45281,
+				"cents": 17978,
+				"gross": 183651,
+				"invested": 138370,
+				"minute": 28
+			},
+			{
+				"balance": 63259,
+				"cents": 17978,
+				"gross": 201629,
+				"invested": 138370,
+				"minute": 29
+			},
+			{
+				"balance": 81237,
+				"cents": 17978,
+				"gross": 219607,
+				"invested": 138370,
+				"minute": 30
+			}
+		],
+		"on_field_g": 120146,
+		"processed_g": {
+			"cut": 59911,
+			"grated": 0
+		},
+		"purchases": [
+			{
+				"at_s": 59.1059418400129,
+				"capacity_g": 100,
+				"cost": 130,
+				"euros_min_after": {
+					"raw": 5.33014045864124
+				},
+				"id": "speed",
+				"level": 1,
+				"payback_s": 172.773048627728
+			},
+			{
+				"at_s": 78.1960141777992,
+				"capacity_g": 100,
+				"cost": 150,
+				"euros_min_after": {
+					"raw": 5.64994888615972
+				},
+				"id": "sale",
+				"level": 1,
+				"payback_s": 281.418475111326
+			},
+			{
+				"at_s": 97.2860865155856,
+				"capacity_g": 150,
+				"cost": 120,
+				"euros_min_after": {
+					"raw": 6.88266714048661
+				},
+				"id": "bag",
+				"level": 1,
+				"payback_s": 58.4075069443296
+			},
+			{
+				"at_s": 129.195397857825,
+				"capacity_g": 150,
+				"cost": 175,
+				"euros_min_after": {
+					"raw": 7.05858252274344
+				},
+				"id": "move",
+				"level": 1,
+				"payback_s": 596.877877607681
+			},
+			{
+				"at_s": 166.667509811339,
+				"capacity_g": 150,
+				"cost": 245,
+				"euros_min_after": {
+					"raw": 7.35481013751521
+				},
+				"id": "tempo",
+				"level": 1,
+				"payback_s": 237.824152426783
+			},
+			{
+				"at_s": 188.015884628676,
+				"capacity_g": 150,
+				"cost": 250,
+				"euros_min_after": {
+					"raw": 7.35481013751521
+				},
+				"id": "discount",
+				"level": 1,
+				"payback_s": null
+			},
+			{
+				"at_s": 209.364259446013,
+				"capacity_g": 150,
+				"cost": 110,
+				"euros_min_after": {
+					"raw": 7.59883194615802
+				},
+				"id": "power",
+				"level": 1,
+				"payback_s": 270.467628967581
+			},
+			{
+				"at_s": 230.27513426335,
+				"capacity_g": 150,
+				"cost": 150,
+				"euros_min_after": {
+					"raw": 7.82332175071698
+				},
+				"id": "reach",
+				"level": 1,
+				"payback_s": 400.909075478132
+			},
+			{
+				"at_s": 250.807630702308,
+				"capacity_g": 250,
+				"cost": 240,
+				"euros_min_after": {
+					"raw": 9.9609690310346
+				},
+				"id": "bag2",
+				"level": 1,
+				"payback_s": 67.3637794812453
+			},
+			{
+				"at_s": 275.277627141267,
+				"capacity_g": 400,
+				"cost": 310,
+				"euros_min_after": {
+					"raw": 11.6744998549247
+				},
+				"id": "bag3",
+				"level": 1,
+				"payback_s": 108.547799319851
+			},
+			{
+				"at_s": 305.872623580225,
+				"capacity_g": 400,
+				"cost": 480,
+				"euros_min_after": {
+					"raw": 12.3303706332912
+				},
+				"id": "trade",
+				"level": 1,
+				"payback_s": 439.110888149741
+			},
+			{
+				"at_s": 359.337978776983,
+				"capacity_g": 600,
+				"cost": 540,
+				"euros_min_after": {
+					"raw": 13.7776892875757
+				},
+				"id": "bag4",
+				"level": 1,
+				"payback_s": 223.862242803867
+			},
+			{
+				"at_s": 367.062616458142,
+				"capacity_g": 600,
+				"cost": 340,
+				"euros_min_after": {
+					"raw": 15.5476022087154
+				},
+				"id": "press",
+				"level": 1,
+				"payback_s": 115.259907740907
+			},
+			{
+				"at_s": 429.277971654899,
+				"capacity_g": 600,
+				"cost": 920,
+				"euros_min_after": {
+					"raw": 17.4264629484936
+				},
+				"id": "swift",
+				"level": 1,
+				"payback_s": 293.795057990925
+			},
+			{
+				"at_s": 461.310468093858,
+				"capacity_g": 600,
+				"cost": 950,
+				"euros_min_after": {
+					"raw": 17.789086209007
+				},
+				"id": "stride",
+				"level": 1,
+				"payback_s": 1571.87930855008
+			},
+			{
+				"at_s": 509.163522253983,
+				"capacity_g": 650,
+				"cost": 1300,
+				"euros_min_after": {
+					"raw": 18.9107362678594
+				},
+				"id": "deli",
+				"level": 1,
+				"payback_s": null
+			},
+			{
+				"at_s": 567.618358198251,
+				"capacity_g": 650,
+				"cost": 1380,
+				"euros_min_after": {
+					"raw": 18.9107362678594
+				},
+				"id": "cut",
+				"level": 1,
+				"payback_s": null
+			},
+			{
+				"at_s": 626.07319414252,
+				"capacity_g": 1050,
+				"cost": 1250,
+				"euros_min_after": {
+					"raw": 20.545588165657
+				},
+				"id": "bag5",
+				"level": 1,
+				"payback_s": 458.757151648038
+			},
+			{
+				"at_s": 633.69976055856,
+				"capacity_g": 1050,
+				"cost": 720,
+				"euros_min_after": {
+					"raw": 25.0135838482725
+				},
+				"id": "expert",
+				"level": 1,
+				"payback_s": 96.6876493817711
+			},
+			{
+				"at_s": 703.404596502828,
+				"capacity_g": 1050,
+				"cost": 2100,
+				"euros_min_after": {
+					"raw": 25.0135838482725
+				},
+				"id": "grate",
+				"level": 1,
+				"payback_s": null
+			},
+			{
+				"at_s": 804.148567211211,
+				"capacity_g": 1050,
+				"cost": 3600,
+				"euros_min_after": {
+					"raw": 26.3473839143705
+				},
+				"id": "fair",
+				"level": 1,
+				"payback_s": 1619.4331181277
+			},
+			{
+				"at_s": 873.85340315548,
+				"capacity_g": 1550,
+				"cost": 2800,
+				"euros_min_after": {
+					"raw": 27.5684826042582
+				},
+				"id": "bag6",
+				"level": 1,
+				"payback_s": 1375.8101731765
+			},
+			{
+				"at_s": 925.269104335634,
+				"capacity_g": 1550,
+				"cost": 1550,
+				"euros_min_after": {
+					"raw": 33.9681876897852
+				},
+				"id": "depth",
+				"level": 1,
+				"payback_s": 145.319196364721
+			},
+			{
+				"at_s": 1055.30639273483,
+				"capacity_g": 1550,
+				"cost": 6460,
+				"euros_min_after": {
+					"cut": 118.087589426057,
+					"raw": 78.3098767518589
+				},
+				"id": "knife",
+				"level": 1,
+				"payback_s": 45.9240042958175
+			},
+			{
+				"at_s": 1134.11740826068,
+				"capacity_g": 1550,
+				"cost": 14500,
+				"euros_min_after": {
+					"cut": 127.393652798558,
+					"raw": 78.3098767518589
+				},
+				"id": "artisan",
+				"level": 1,
+				"payback_s": 934.874355756954
+			},
+			{
+				"at_s": 1207.72842378654,
+				"capacity_g": 2550,
+				"cost": 12600,
+				"euros_min_after": {
+					"cut": 145.903680718526,
+					"raw": 90.9525825437407
+				},
+				"id": "bag7",
+				"level": 1,
+				"payback_s": 408.427260763031
+			},
+			{
+				"at_s": 1310.1394393124,
+				"capacity_g": 2550,
+				"cost": 21000,
+				"euros_min_after": {
+					"cut": 157.051078946012,
+					"raw": 90.9525825437407
+				},
+				"id": "merchant",
+				"level": 1,
+				"payback_s": 1130.30859245096
+			},
+			{
+				"at_s": 1349.36082209837,
+				"capacity_g": 2550,
+				"cost": 9000,
+				"euros_min_after": {
+					"cut": 165.797085660044,
+					"raw": 97.8030259656093
+				},
+				"id": "force",
+				"level": 1,
+				"payback_s": 617.42463464345
+			},
+			{
+				"at_s": 1536.49317845523,
+				"capacity_g": 2550,
+				"cost": 55000,
+				"euros_min_after": {
+					"cut": 201.466483800173,
+					"raw": 113.630000691377
+				},
+				"id": "rhythm",
+				"level": 1,
+				"payback_s": 1325.39199756361
+			}
+		],
+		"required_g_s_after_30min_for_5h": 438.415802469136,
+		"seconds": {
+			"aim": 98.8288288288275,
+			"cut": 173.749698192537,
+			"extract": 987.604166666667,
+			"grate": 0.0,
+			"orientation": 28.0,
+			"return": 101.107441221647,
+			"sell": 86.8000000000019,
+			"shop": 223.828157349896,
+			"swap": 0.0,
+			"walk": 100.081707740423
+		},
+		"spent": 138370,
+		"tools_s": {
+			"hands": 0,
+			"knife": 1055.30639273483
+		},
+		"trips": 62,
+		"unaffordable_s": [
+			[
+				0.0,
+				51.2726085066795
 			],
 			[
-				1432.70621428494,
-				1633.98400670601
+				59.1059418400129,
+				70.3626808444659
 			],
 			[
-				1641.61057312205,
-				1796.00503220978
+				78.1960141777992,
+				89.4527531822523
+			],
+			[
+				97.2860865155856,
+				111.146992186705
+			],
+			[
+				129.195397857825,
+				144.069134994002
+			],
+			[
+				188.015884628676,
+				201.639621764854
+			],
+			[
+				209.364259446013,
+				222.55049658219
+			],
+			[
+				230.27513426335,
+				243.082993021149
+			],
+			[
+				250.807630702308,
+				267.552989460107
+			],
+			[
+				275.277627141267,
+				298.147985899066
+			],
+			[
+				305.872623580225,
+				328.742982338024
+			],
+			[
+				367.062616458142,
+				394.307975215941
+			],
+			[
+				429.277971654899,
+				453.585830412698
+			],
+			[
+				461.310468093858,
+				501.536955837943
+			],
+			[
+				509.163522253983,
+				534.577657018097
+			],
+			[
+				567.618358198251,
+				593.032492962365
+			],
+			[
+				633.69976055856,
+				695.778030086788
+			],
+			[
+				703.404596502828,
+				734.443731266943
+			],
+			[
+				804.148567211211,
+				835.187701975325
+			],
+			[
+				873.85340315548,
+				917.642537919594
+			],
+			[
+				925.269104335634,
+				1046.92794661954
+			],
+			[
+				1055.30639273483,
+				1102.76269214137
+			],
+			[
+				1134.11740826068,
+				1178.10704100056
+			],
+			[
+				1207.72842378654,
+				1239.32324015648
+			],
+			[
+				1310.1394393124,
+				1341.73425568233
+			],
+			[
+				1349.36082209837,
+				1528.86661203919
+			],
+			[
+				1536.49317845523,
+				1697.11741425664
 			]
 		]
 	},
 	"Optimizador": {
-		"balance": 198943,
-		"capacity_g": 6050,
+		"balance": 42614,
+		"capacity_g": 5050,
 		"distance_m": 13.7405414581299,
-		"extracted_g": 177735,
-		"gross": 1408053,
-		"initial_g": 7174583,
-		"longest_purchase_gap_s": 182.558804422617,
-		"manual_finish_s": 42851.784010792,
-		"manual_g_s": 170.439559902211,
+		"extracted_g": 140346,
+		"gross": 767984,
+		"initial_g": 7184594,
+		"longest_purchase_gap_s": 307.644219636663,
+		"manual_finish_s": 54914.7281893379,
+		"manual_g_s": 132.623252347059,
 		"milestones_s": {
-			"blueprint": 1409.38482604291,
-			"hay": 338.377744262177,
-			"meadow": 73.8658190878844,
-			"mill": 1409.38482604291,
-			"open_hay": 73.8658190878844,
-			"open_mill": 73.8658190878844,
-			"open_peak": 684.019760906502,
-			"open_ridge": 338.377744262177,
-			"peak": 1392.09381001056,
-			"ridge": 684.019760906502,
-			"workshop": 1045.69114166368
+			"blueprint": 1637.3408925019,
+			"hay": 531.899755835848,
+			"meadow": 62.0989405265221,
+			"mill": 1637.3408925019,
+			"open_hay": 62.0989405265221,
+			"open_mill": 62.0989405265221,
+			"open_peak": 817.342726008031,
+			"open_ridge": 531.899755835848,
+			"peak": 1625.44187646956,
+			"ridge": 817.342726008031,
+			"workshop": 1223.35370120828
 		},
 		"minutes": [
 			{
-				"balance": 100,
-				"cents": 400,
-				"gross": 400,
-				"invested": 300,
+				"balance": 30,
+				"cents": 600,
+				"gross": 600,
+				"invested": 570,
 				"minute": 1
 			},
 			{
-				"balance": 169,
-				"cents": 809,
-				"gross": 1209,
-				"invested": 1040,
+				"balance": 265,
+				"cents": 905,
+				"gross": 1505,
+				"invested": 1240,
 				"minute": 2
 			},
 			{
-				"balance": 103,
-				"cents": 1864,
-				"gross": 3073,
-				"invested": 2970,
+				"balance": 39,
+				"cents": 1224,
+				"gross": 2729,
+				"invested": 2690,
 				"minute": 3
 			},
 			{
-				"balance": 990,
-				"cents": 2917,
-				"gross": 5990,
-				"invested": 5000,
+				"balance": 401,
+				"cents": 1632,
+				"gross": 4361,
+				"invested": 3960,
 				"minute": 4
 			},
 			{
-				"balance": 1017,
-				"cents": 3147,
-				"gross": 9137,
-				"invested": 8120,
+				"balance": 557,
+				"cents": 2956,
+				"gross": 7317,
+				"invested": 6760,
 				"minute": 5
 			},
 			{
-				"balance": 5656,
-				"cents": 4639,
-				"gross": 13776,
-				"invested": 8120,
+				"balance": 1151,
+				"cents": 2464,
+				"gross": 9781,
+				"invested": 8630,
 				"minute": 6
 			},
 			{
-				"balance": 628,
-				"cents": 6912,
-				"gross": 20688,
-				"invested": 20060,
+				"balance": 4847,
+				"cents": 3696,
+				"gross": 13477,
+				"invested": 8630,
 				"minute": 7
 			},
 			{
-				"balance": 2467,
-				"cents": 12939,
-				"gross": 33627,
-				"invested": 31160,
+				"balance": 579,
+				"cents": 4872,
+				"gross": 18349,
+				"invested": 17770,
 				"minute": 8
 			},
 			{
-				"balance": 12220,
-				"cents": 13353,
-				"gross": 46980,
-				"invested": 34760,
+				"balance": 5939,
+				"cents": 10260,
+				"gross": 28609,
+				"invested": 22670,
 				"minute": 9
 			},
 			{
-				"balance": 30300,
-				"cents": 18080,
-				"gross": 65060,
-				"invested": 34760,
+				"balance": 6094,
+				"cents": 12755,
+				"gross": 41364,
+				"invested": 35270,
 				"minute": 10
 			},
 			{
-				"balance": 1110,
-				"cents": 13560,
-				"gross": 78620,
-				"invested": 77510,
+				"balance": 10067,
+				"cents": 16573,
+				"gross": 57937,
+				"invested": 47870,
 				"minute": 11
 			},
 			{
-				"balance": 8487,
-				"cents": 19977,
-				"gross": 98597,
-				"invested": 90110,
+				"balance": 10633,
+				"cents": 15066,
+				"gross": 73003,
+				"invested": 62370,
 				"minute": 12
 			},
 			{
-				"balance": 39019,
-				"cents": 45032,
-				"gross": 143629,
-				"invested": 104610,
+				"balance": 33232,
+				"cents": 22599,
+				"gross": 95602,
+				"invested": 62370,
 				"minute": 13
 			},
 			{
-				"balance": 14035,
-				"cents": 22516,
-				"gross": 166145,
-				"invested": 152110,
+				"balance": 529,
+				"cents": 14797,
+				"gross": 110399,
+				"invested": 109870,
 				"minute": 14
 			},
 			{
-				"balance": 19067,
-				"cents": 45032,
-				"gross": 211177,
-				"invested": 192110,
+				"balance": 25093,
+				"cents": 24564,
+				"gross": 134963,
+				"invested": 109870,
 				"minute": 15
 			},
 			{
-				"balance": 67535,
-				"cents": 48468,
-				"gross": 259645,
-				"invested": 192110,
+				"balance": 41469,
+				"cents": 16376,
+				"gross": 151339,
+				"invested": 109870,
 				"minute": 16
 			},
 			{
-				"balance": 16769,
-				"cents": 24234,
-				"gross": 283879,
-				"invested": 267110,
+				"balance": 66033,
+				"cents": 24564,
+				"gross": 175903,
+				"invested": 109870,
 				"minute": 17
 			},
 			{
-				"balance": 58707,
-				"cents": 96938,
-				"gross": 380817,
-				"invested": 322110,
+				"balance": 82409,
+				"cents": 16376,
+				"gross": 192279,
+				"invested": 109870,
 				"minute": 18
 			},
 			{
-				"balance": 107176,
-				"cents": 48469,
-				"gross": 429286,
-				"invested": 322110,
+				"balance": 2473,
+				"cents": 24564,
+				"gross": 216843,
+				"invested": 214370,
 				"minute": 19
 			},
 			{
-				"balance": 155645,
-				"cents": 48469,
-				"gross": 477755,
-				"invested": 322110,
+				"balance": 3989,
+				"cents": 22516,
+				"gross": 239359,
+				"invested": 235370,
 				"minute": 20
 			},
 			{
-				"balance": 62583,
-				"cents": 96938,
-				"gross": 574693,
-				"invested": 512110,
+				"balance": 52457,
+				"cents": 48468,
+				"gross": 287827,
+				"invested": 235370,
 				"minute": 21
 			},
 			{
-				"balance": 159521,
-				"cents": 96938,
-				"gross": 671631,
-				"invested": 512110,
+				"balance": 1691,
+				"cents": 24234,
+				"gross": 312061,
+				"invested": 310370,
 				"minute": 22
 			},
 			{
-				"balance": 37990,
+				"balance": 50160,
 				"cents": 48469,
-				"gross": 720100,
-				"invested": 682110,
+				"gross": 360530,
+				"invested": 310370,
 				"minute": 23
 			},
 			{
-				"balance": 123056,
-				"cents": 85066,
-				"gross": 805166,
-				"invested": 682110,
+				"balance": 43629,
+				"cents": 48469,
+				"gross": 408999,
+				"invested": 365370,
 				"minute": 24
 			},
 			{
-				"balance": 58962,
-				"cents": 97906,
-				"gross": 903072,
-				"invested": 844110,
+				"balance": 92098,
+				"cents": 48469,
+				"gross": 457468,
+				"invested": 365370,
 				"minute": 25
 			},
 			{
-				"balance": 156868,
-				"cents": 97906,
-				"gross": 1000978,
-				"invested": 844110,
+				"balance": 140567,
+				"cents": 48469,
+				"gross": 505937,
+				"invested": 365370,
 				"minute": 26
 			},
 			{
-				"balance": 88468,
-				"cents": 107600,
-				"gross": 1108578,
-				"invested": 1020110,
+				"balance": 47505,
+				"cents": 96938,
+				"gross": 602875,
+				"invested": 555370,
 				"minute": 27
 			},
 			{
-				"balance": 16762,
-				"cents": 117294,
-				"gross": 1225872,
-				"invested": 1209110,
+				"balance": 65755,
+				"cents": 18250,
+				"gross": 621125,
+				"invested": 555370,
 				"minute": 28
 			},
 			{
-				"balance": 77489,
-				"cents": 60727,
-				"gross": 1286599,
-				"invested": 1209110,
+				"balance": 163661,
+				"cents": 97906,
+				"gross": 719031,
+				"invested": 555370,
 				"minute": 29
 			},
 			{
-				"balance": 198943,
-				"cents": 121454,
-				"gross": 1408053,
-				"invested": 1209110,
+				"balance": 42614,
+				"cents": 48953,
+				"gross": 767984,
+				"invested": 725370,
 				"minute": 30
 			}
 		],
-		"on_field_g": 110135,
+		"on_field_g": 120146,
 		"processed_g": {
-			"cut": 159272,
-			"grated": 137772
+			"cut": 127071,
+			"grated": 62234
 		},
 		"purchases": [
 			{
-				"at_s": 27.3782273859855,
+				"at_s": 23.97801549129,
 				"capacity_g": 100,
-				"cost": 50,
+				"cost": 110,
 				"euros_min_after": {
 					"raw": 7.07564850146052
 				},
@@ -3195,1390 +3739,1311 @@
 				"payback_s": null
 			},
 			{
-				"at_s": 30.2115607193189,
+				"at_s": 35.2911369299277,
 				"capacity_g": 150,
-				"cost": 50,
+				"cost": 120,
 				"euros_min_after": {
 					"raw": 8.45881507312451
 				},
 				"id": "bag",
 				"level": 1,
-				"payback_s": 21.6893616536069
+				"payback_s": 52.0544679686566
 			},
 			{
-				"at_s": 54.3244702632611,
+				"at_s": 59.4040464738699,
 				"capacity_g": 150,
-				"cost": 200,
+				"cost": 340,
 				"euros_min_after": {
 					"raw": 9.41443460970247
 				},
 				"id": "press",
 				"level": 1,
-				"payback_s": 125.5729873729
+				"payback_s": 213.474078533929
 			},
 			{
-				"at_s": 66.7175917018988,
-				"capacity_g": 250,
-				"cost": 125,
+				"at_s": 76.3138094383631,
+				"capacity_g": 150,
+				"cost": 130,
 				"euros_min_after": {
-					"raw": 11.7189439985993
-				},
-				"id": "bag2",
-				"level": 1,
-				"payback_s": 43.0815968328801
-			},
-			{
-				"at_s": 69.5509250352322,
-				"capacity_g": 250,
-				"cost": 75,
-				"euros_min_after": {
-					"raw": 13.4170700363122
+					"raw": 11.3186300944599
 				},
 				"id": "speed",
 				"level": 1,
-				"payback_s": 26.4997997796481
+				"payback_s": 58.4089619980267
 			},
 			{
-				"at_s": 78.1640464738699,
+				"at_s": 87.8937842975518,
 				"capacity_g": 250,
-				"cost": 80,
+				"cost": 240,
 				"euros_min_after": {
-					"raw": 14.8185591774544
+					"raw": 13.3639580977928
 				},
-				"id": "sale",
+				"id": "bag2",
 				"level": 1,
-				"payback_s": 57.2255365616236
+				"payback_s": 70.4043555680814
 			},
 			{
-				"at_s": 91.9940213330587,
+				"at_s": 103.073759156741,
 				"capacity_g": 250,
 				"cost": 150,
 				"euros_min_after": {
-					"raw": 16.1544778591423
+					"raw": 13.5298133655692
 				},
 				"id": "reach",
 				"level": 1,
-				"payback_s": 404.784010534257
+				"payback_s": 542.64179369517
 			},
 			{
-				"at_s": 105.672644840896,
+				"at_s": 118.102382664578,
+				"capacity_g": 250,
+				"cost": 150,
+				"euros_min_after": {
+					"raw": 14.366201828168
+				},
+				"id": "sale",
+				"level": 1,
+				"payback_s": 107.605501539742
+			},
+			{
+				"at_s": 133.131006172415,
 				"capacity_g": 400,
 				"cost": 310,
 				"euros_min_after": {
-					"raw": 17.7014791694878
+					"raw": 15.4943476827567
 				},
 				"id": "bag3",
 				"level": 1,
-				"payback_s": 120.232606628147
+				"payback_s": 164.872298420855
 			},
 			{
-				"at_s": 124.301268348733,
+				"at_s": 135.964339505749,
 				"capacity_g": 400,
 				"cost": 175,
 				"euros_min_after": {
-					"raw": 17.9154998132865
+					"raw": 15.6580779332709
 				},
 				"id": "move",
 				"level": 1,
-				"payback_s": 490.606878553268
+				"payback_s": 641.298719511428
 			},
 			{
-				"at_s": 142.632503831459,
+				"at_s": 174.402172790041,
 				"capacity_g": 400,
 				"cost": 720,
 				"euros_min_after": {
-					"raw": 22.4459362382913
+					"raw": 19.0118750626484
 				},
 				"id": "expert",
 				"level": 1,
-				"payback_s": 108.039852849338
+				"payback_s": 128.809222303849
 			},
 			{
-				"at_s": 157.813739314185,
+				"at_s": 177.1268104712,
 				"capacity_g": 400,
 				"cost": 245,
 				"euros_min_after": {
-					"raw": 25.7160252869575
+					"raw": 21.9077655150806
 				},
 				"id": "tempo",
 				"level": 1,
-				"payback_s": 44.9529042825186
+				"payback_s": 50.7615886769948
 			},
 			{
-				"at_s": 160.538376995345,
+				"at_s": 192.614045953926,
 				"capacity_g": 400,
 				"cost": 250,
 				"euros_min_after": {
-					"raw": 25.7160252869575
+					"raw": 21.9077655150806
 				},
 				"id": "discount",
 				"level": 1,
 				"payback_s": null
 			},
 			{
-				"at_s": 174.13561247807,
+				"at_s": 208.101281436652,
 				"capacity_g": 600,
 				"cost": 540,
 				"euros_min_after": {
-					"raw": 28.6638591796398
+					"raw": 23.760228337762
 				},
 				"id": "bag4",
 				"level": 1,
-				"payback_s": 109.911213384271
+				"payback_s": 174.902295491692
 			},
 			{
-				"at_s": 191.512847960796,
+				"at_s": 228.502516919378,
 				"capacity_g": 600,
 				"cost": 480,
 				"euros_min_after": {
-					"raw": 30.2608456196483
+					"raw": 25.0840124880087
 				},
 				"id": "trade",
 				"level": 1,
-				"payback_s": 180.339665250048
+				"payback_s": 217.55812678851
 			},
 			{
-				"at_s": 223.542681245089,
+				"at_s": 266.58035020367,
 				"capacity_g": 600,
 				"cost": 1550,
 				"euros_min_after": {
-					"raw": 33.7427571177275
+					"raw": 30.2608456196483
 				},
 				"id": "depth",
 				"level": 1,
-				"payback_s": 267.094669268026
+				"payback_s": 179.646509043542
 			},
 			{
-				"at_s": 252.170514529381,
+				"at_s": 298.610183487962,
 				"capacity_g": 1000,
 				"cost": 1250,
 				"euros_min_after": {
-					"raw": 38.5228773693749
+					"raw": 32.7215776445165
 				},
 				"id": "bag5",
 				"level": 1,
-				"payback_s": 198.374167497239
+				"payback_s": 304.78735287731
 			},
 			{
-				"at_s": 274.083750012107,
+				"at_s": 323.925418970688,
 				"capacity_g": 1000,
 				"cost": 920,
 				"euros_min_after": {
-					"raw": 43.9670304806274
+					"raw": 37.4684509986467
 				},
 				"id": "swift",
 				"level": 1,
-				"payback_s": 101.393180669198
+				"payback_s": 116.287071261279
 			},
 			{
-				"at_s": 293.968105348793,
+				"at_s": 346.378654453414,
 				"capacity_g": 1000,
 				"cost": 950,
 				"euros_min_after": {
-					"raw": 41.8634677247805
+					"raw": 37.794601084987
 				},
 				"id": "stride",
 				"level": 1,
-				"payback_s": 766.221679710471
+				"payback_s": 1747.66165600609
 			},
 			{
-				"at_s": 379.533573404685,
+				"at_s": 448.409287767834,
 				"capacity_g": 1000,
 				"cost": 6460,
 				"euros_min_after": {
-					"cut": 109.224105605878,
-					"raw": 89.4109462767228
+					"cut": 96.383727171549,
+					"raw": 79.3569057821081
 				},
 				"id": "knife",
 				"level": 1,
-				"payback_s": 59.5637888130335
+				"payback_s": 62.6907300268171
 			},
 			{
-				"at_s": 396.942590920175,
+				"at_s": 464.816887912587,
 				"capacity_g": 1000,
 				"cost": 1300,
 				"euros_min_after": {
-					"cut": 116.692420519101,
-					"raw": 89.4109462767228
+					"cut": 114.940579290483,
+					"raw": 92.0429455248255
 				},
 				"id": "deli",
 				"level": 1,
-				"payback_s": 104.441230593936
+				"payback_s": 101.791726405269
 			},
 			{
-				"at_s": 399.569157336215,
+				"at_s": 467.443454328627,
 				"capacity_g": 1000,
 				"cost": 1380,
 				"euros_min_after": {
-					"cut": 129.06088742304,
-					"raw": 89.4109462767228
+					"cut": 128.110075675624,
+					"raw": 92.0429455248255
 				},
 				"id": "cut",
 				"level": 1,
-				"payback_s": 66.94443267955
+				"payback_s": 62.8725636717743
 			},
 			{
-				"at_s": 415.561508185038,
+				"at_s": 483.294829785703,
 				"capacity_g": 1500,
 				"cost": 2800,
 				"euros_min_after": {
-					"cut": 137.314528308965,
-					"raw": 101.641550499709
+					"cut": 121.25224026743,
+					"raw": 89.9122613239993
 				},
 				"id": "bag6",
 				"level": 1,
-				"payback_s": 203.546534580268
+				"payback_s": 242.716099763097
 			},
 			{
-				"at_s": 437.033859033861,
+				"at_s": 503.765763263789,
 				"capacity_g": 1500,
 				"cost": 2100,
 				"euros_min_after": {
-					"cut": 137.314528308965,
-					"raw": 101.641550499709
+					"cut": 133.15126234169,
+					"raw": 101.621901972688
 				},
 				"id": "grate",
 				"level": 1,
 				"payback_s": null
 			},
 			{
-				"at_s": 477.351994315466,
+				"at_s": 542.653505782911,
 				"capacity_g": 1500,
 				"cost": 9000,
 				"euros_min_after": {
-					"cut": 156.440196069262,
-					"raw": 126.014066936281
+					"cut": 145.756566448551,
+					"raw": 115.31761824277
 				},
 				"id": "force",
 				"level": 1,
-				"payback_s": 282.343083006487
+				"payback_s": 765.161370463253
 			},
 			{
-				"at_s": 496.520345164289,
+				"at_s": 563.549856631734,
 				"capacity_g": 1500,
 				"cost": 3600,
 				"euros_min_after": {
-					"cut": 163.948454957817,
-					"raw": 132.508349870559
+					"cut": 148.441817142279,
+					"raw": 112.310280248272
 				},
 				"id": "fair",
 				"level": 1,
-				"payback_s": 287.683207526657
+				"payback_s": 317.735381439701
 			},
 			{
-				"at_s": 648.774851174621,
-				"capacity_g": 1500,
-				"cost": 42750,
-				"euros_min_after": {
-					"cut": 163.948454957817,
-					"grated": 276.113575433877,
-					"raw": 132.508349870559
-				},
-				"id": "grater",
-				"level": 1,
-				"payback_s": 228.680715458908
-			},
-			{
-				"at_s": 678.40986869011,
+				"at_s": 620.985776346122,
 				"capacity_g": 2500,
 				"cost": 12600,
 				"euros_min_after": {
-					"cut": 179.391898143,
-					"grated": 298.914453794181,
-					"raw": 152.321315905963
+					"cut": 160.989529506264,
+					"raw": 126.222219254307
 				},
 				"id": "bag7",
 				"level": 1,
-				"payback_s": 331.566173922566
+				"payback_s": 602.500263051845
 			},
 			{
-				"at_s": 741.306448851898,
+				"at_s": 679.762578294394,
 				"capacity_g": 2500,
 				"cost": 14500,
 				"euros_min_after": {
-					"cut": 224.682075621396,
-					"grated": 403.084386276655,
-					"raw": 163.974954859482
+					"cut": 183.668609687552,
+					"raw": 126.222219254307
 				},
 				"id": "artisan",
 				"level": 1,
-				"payback_s": 109.801312136655
+				"payback_s": 383.613441570624
 			},
 			{
-				"at_s": 810.964140560535,
+				"at_s": 829.463851307129,
 				"capacity_g": 2500,
 				"cost": 47500,
 				"euros_min_after": {
-					"cut": 250.332998969423,
-					"grated": 431.960808876789,
-					"raw": 195.04341603349
+					"cut": 204.868582287521,
+					"raw": 148.759482696517
 				},
 				"id": "giant",
 				"level": 1,
-				"payback_s": 986.964361709686
+				"payback_s": 1943.94196252689
 			},
 			{
-				"at_s": 876.140825979864,
+				"at_s": 1137.10807094379,
 				"capacity_g": 2500,
-				"cost": 40000,
+				"cost": 104500,
 				"euros_min_after": {
-					"cut": 269.44122128939,
-					"grated": 464.919978784868,
-					"raw": 195.04341603349
+					"cut": 209.903333065863,
+					"grated": 385.382315479062,
+					"raw": 147.798218889006
+				},
+				"id": "grater",
+				"level": 1,
+				"payback_s": 357.307747843903
+			},
+			{
+				"at_s": 1174.78969686148,
+				"capacity_g": 2500,
+				"cost": 21000,
+				"euros_min_after": {
+					"cut": 225.925509808189,
+					"grated": 414.787485935317,
+					"raw": 147.798218889006
 				},
 				"id": "merchant",
 				"level": 1,
-				"payback_s": 728.173678734443
+				"payback_s": 428.49607074187
 			},
 			{
-				"at_s": 972.592570900837,
+				"at_s": 1282.58144178245,
 				"capacity_g": 5000,
 				"cost": 75000,
 				"euros_min_after": {
-					"cut": 309.950121365584,
-					"grated": 526.502555847419,
-					"raw": 237.956452989412
+					"cut": 253.72859365933,
+					"grated": 463.116051339014,
+					"raw": 171.192793236122
 				},
 				"id": "bag8",
 				"level": 1,
-				"payback_s": 730.7261590286
+				"payback_s": 931.126335410669
 			},
 			{
-				"at_s": 1030.45419681852,
+				"at_s": 1410.79812720178,
 				"capacity_g": 5000,
 				"cost": 55000,
 				"euros_min_after": {
-					"cut": 369.758785023518,
-					"grated": 646.496710588059,
-					"raw": 266.12728119709
+					"cut": 300.838711287335,
+					"grated": 564.303219618327,
+					"raw": 193.124911398376
 				},
 				"id": "rhythm",
 				"level": 1,
-				"payback_s": 275.013396038561
+				"payback_s": 326.12830817548
 			},
 			{
-				"at_s": 1213.01300124114,
+				"at_s": 1619.56493162439,
 				"capacity_g": 5000,
 				"cost": 190000,
 				"euros_min_after": {
-					"cut": 478.700444368132,
-					"grated": 861.899431420721,
-					"raw": 322.775228769374
+					"cut": 360.367304738551,
+					"grated": 709.387920240328,
+					"raw": 214.100128136009
 				},
 				"id": "master",
 				"level": 1,
-				"payback_s": 529.241225734386
+				"payback_s": 785.747908023826
 			},
 			{
-				"at_s": 1350.60380566376,
-				"capacity_g": 5000,
+				"at_s": 1764.00155880965,
+				"capacity_g": 5050,
 				"cost": 170000,
 				"euros_min_after": {
-					"cut": 499.880418638294,
-					"grated": 886.49130474957,
-					"raw": 345.397188191639
+					"cut": 388.699419845134,
+					"grated": 771.363097680662,
+					"raw": 226.380024328325
 				},
 				"id": "prado_grip",
 				"level": 1,
-				"payback_s": 4147.71167027532
-			},
-			{
-				"at_s": 1447.52658432542,
-				"capacity_g": 5050,
-				"cost": 162000,
-				"euros_min_after": {
-					"cut": 546.104720900851,
-					"grated": 973.937499560666,
-					"raw": 343.595889294609
-				},
-				"id": "prado_cut",
-				"level": 1,
-				"payback_s": 3444.00029249928
-			},
-			{
-				"at_s": 1570.78430012527,
-				"capacity_g": 6050,
-				"cost": 176000,
-				"euros_min_after": {
-					"cut": 562.119762939333,
-					"grated": 991.315920950574,
-					"raw": 361.715937806737
-				},
-				"id": "prado_bag",
-				"level": 1,
-				"payback_s": 6076.50129034883
-			},
-			{
-				"at_s": 1679.90022857917,
-				"capacity_g": 6050,
-				"cost": 189000,
-				"euros_min_after": {
-					"cut": 582.073090358684,
-					"grated": 1026.47436239817,
-					"raw": 376.414779398969
-				},
-				"id": "prado_sale",
-				"level": 1,
-				"payback_s": 3225.39894633901
+				"payback_s": 4435.78644614691
 			}
 		],
-		"required_g_s_after_30min_for_5h": 431.904197530864,
+		"required_g_s_after_30min_for_5h": 434.83012345679,
 		"seconds": {
-			"aim": 39.6257691653901,
-			"cut": 357.277767282322,
-			"extract": 691.866,
-			"grate": 366.783333333334,
+			"aim": 41.074417814039,
+			"cut": 365.949999999999,
+			"extract": 894.42,
+			"grate": 187.266666666667,
 			"orientation": 5.0,
-			"return": 79.7412271556229,
-			"sell": 46.1500000000014,
-			"shop": 101.430260433692,
-			"swap": 33.0,
-			"walk": 79.1256426296381
+			"return": 75.2764032183381,
+			"sell": 46.8000000000011,
+			"shop": 93.5505611855723,
+			"swap": 16.0,
+			"walk": 74.6619511153839
 		},
-		"spent": 1209110,
+		"spent": 725370,
 		"tools_s": {
-			"grater": 648.774851174621,
+			"grater": 1137.10807094379,
 			"hands": 0,
-			"knife": 379.533573404685
+			"knife": 448.409287767834
 		},
-		"trips": 71,
+		"trips": 72,
 		"unaffordable_s": [
 			[
 				0.0,
-				24.5448940526522
+				21.1446821579566
 			],
 			[
-				30.2115607193189,
-				40.8513488246233
+				23.97801549129,
+				32.4578035965944
 			],
 			[
-				69.5509250352322,
-				75.3307131405366
+				35.2911369299277,
+				45.9309250352322
 			],
 			[
-				78.1640464738699,
-				89.1606879997253
+				59.4040464738699,
+				73.4804761050298
 			],
 			[
-				105.672644840896,
-				121.4679350154
+				76.3138094383631,
+				85.0604509642185
 			],
 			[
-				142.632503831459,
-				155.089101633026
+				87.8937842975518,
+				100.240425823407
 			],
 			[
-				160.538376995345,
-				171.410974796911
+				103.073759156741,
+				115.269049331245
 			],
 			[
-				174.13561247807,
-				188.788210279637
+				135.964339505749,
+				153.820937307315
 			],
 			[
-				191.512847960796,
-				206.165445762363
+				177.1268104712,
+				189.889408272767
 			],
 			[
-				223.542681245089,
-				236.683279046655
+				192.614045953926,
+				205.376643755493
 			],
 			[
-				252.170514529381,
-				271.359112330947
+				208.101281436652,
+				225.777879238219
 			],
 			[
-				274.083750012107,
-				291.243467667634
+				228.502516919378,
+				246.179114720944
 			],
 			[
-				293.968105348793,
-				310.610454392822
+				266.58035020367,
+				281.232948005237
 			],
 			[
-				379.533573404685,
-				394.316024504135
+				298.610183487962,
+				321.200781289529
 			],
 			[
-				399.569157336215,
-				412.934941768998
+				323.925418970688,
+				343.654016772254
 			],
 			[
-				415.561508185038,
-				434.407292617821
+				346.378654453414,
+				365.937003497443
 			],
 			[
-				437.033859033861,
-				455.879643466643
+				448.409287767834,
+				462.190321496547
 			],
 			[
-				477.351994315466,
-				493.893778748249
+				467.443454328627,
+				480.668263369663
 			],
 			[
-				496.520345164289,
-				546.145698462637
+				483.294829785703,
+				501.139196847749
 			],
 			[
-				648.774851174621,
-				675.78330227407
+				503.765763263789,
+				522.470572304825
 			],
 			[
-				678.40986869011,
-				738.679882435858
+				542.653505782911,
+				560.923290215694
 			],
 			[
-				741.306448851898,
-				808.337574144495
+				563.549856631734,
+				618.359209930082
 			],
 			[
-				810.964140560535,
-				873.514259563824
+				620.985776346122,
+				677.136011878354
 			],
 			[
-				876.140825979864,
-				938.690944983153
+				679.762578294394,
+				753.587931592741
 			],
 			[
-				972.592570900837,
-				1027.82763040248
+				829.463851307129,
+				899.679029812062
 			],
 			[
-				1030.45419681852,
-				1210.3864348251
+				1137.10807094379,
+				1172.16313044544
 			],
 			[
-				1213.01300124114,
-				1347.97723924772
+				1174.78969686148,
+				1279.95487536641
 			],
 			[
-				1350.60380566376,
-				1444.90001790938
+				1282.58144178245,
+				1408.17156078574
 			],
 			[
-				1447.52658432542,
-				1568.15773370923
+				1410.79812720178,
+				1616.93836520835
 			],
 			[
-				1570.78430012527,
-				1677.27366216313
+				1619.56493162439,
+				1722.12720504766
 			],
 			[
-				1679.90022857917,
+				1764.00155880965,
 				1800.0
 			]
 		]
 	},
 	"Personaje": {
-		"balance": 61702,
+		"balance": 6483,
 		"capacity_g": 5050,
 		"distance_m": 13.8907346725464,
-		"extracted_g": 99897,
-		"gross": 573812,
-		"initial_g": 7174583,
-		"longest_purchase_gap_s": 208.904358837106,
-		"manual_finish_s": 56253.2951164465,
-		"manual_g_s": 129.922091672708,
+		"extracted_g": 92158,
+		"gross": 267353,
+		"initial_g": 7184594,
+		"longest_purchase_gap_s": 264.818584660599,
+		"manual_finish_s": 60492.0587178726,
+		"manual_g_s": 120.841492953803,
 		"milestones_s": {
-			"hay": 587.203955144898,
-			"meadow": 136.166050346692,
-			"mill": 308.795375693115,
-			"open_hay": 136.166050346692,
-			"open_mill": 136.166050346692,
-			"open_peak": 587.203955144898,
-			"open_ridge": 308.795375693115,
-			"ridge": 1038.01368542995,
-			"workshop": 1341.34002353158
+			"hay": 903.902079618778,
+			"meadow": 114.568622684479,
+			"mill": 441.327055706555,
+			"open_hay": 114.568622684479,
+			"open_mill": 114.568622684479,
+			"open_peak": 903.902079618778,
+			"open_ridge": 441.327055706555,
+			"ridge": 1282.29238985785,
+			"workshop": 1564.74040921062
 		},
 		"minutes": [
 			{
-				"balance": 100,
-				"cents": 100,
-				"gross": 100,
-				"invested": 0,
+				"balance": 80,
+				"cents": 200,
+				"gross": 200,
+				"invested": 120,
 				"minute": 1
 			},
 			{
-				"balance": 200,
-				"cents": 400,
-				"gross": 500,
-				"invested": 300,
+				"balance": 265,
+				"cents": 425,
+				"gross": 625,
+				"invested": 360,
 				"minute": 2
 			},
 			{
-				"balance": 71,
-				"cents": 411,
-				"gross": 911,
-				"invested": 840,
+				"balance": 251,
+				"cents": 526,
+				"gross": 1151,
+				"invested": 900,
 				"minute": 3
 			},
 			{
-				"balance": 586,
-				"cents": 890,
-				"gross": 1801,
-				"invested": 1215,
+				"balance": 44,
+				"cents": 278,
+				"gross": 1429,
+				"invested": 1385,
 				"minute": 4
 			},
 			{
-				"balance": 441,
+				"balance": 439,
 				"cents": 890,
-				"gross": 2691,
-				"invested": 2250,
+				"gross": 2319,
+				"invested": 1880,
 				"minute": 5
 			},
 			{
-				"balance": 1177,
-				"cents": 1216,
-				"gross": 3907,
-				"invested": 2730,
+				"balance": 192,
+				"cents": 1113,
+				"gross": 3432,
+				"invested": 3240,
 				"minute": 6
 			},
 			{
-				"balance": 1302,
-				"cents": 2095,
-				"gross": 6002,
-				"invested": 4700,
+				"balance": 354,
+				"cents": 1412,
+				"gross": 4844,
+				"invested": 4490,
 				"minute": 7
 			},
 			{
-				"balance": 726,
-				"cents": 1294,
-				"gross": 7296,
-				"invested": 6570,
+				"balance": 452,
+				"cents": 818,
+				"gross": 5662,
+				"invested": 5210,
 				"minute": 8
 			},
 			{
-				"balance": 634,
+				"balance": 1170,
 				"cents": 2588,
-				"gross": 9884,
-				"invested": 9250,
+				"gross": 8250,
+				"invested": 7080,
 				"minute": 9
 			},
 			{
-				"balance": 664,
-				"cents": 2830,
-				"gross": 12714,
-				"invested": 12050,
+				"balance": 1164,
+				"cents": 1294,
+				"gross": 9544,
+				"invested": 8380,
 				"minute": 10
 			},
 			{
-				"balance": 1200,
-				"cents": 2086,
-				"gross": 14800,
-				"invested": 13600,
+				"balance": 2372,
+				"cents": 2588,
+				"gross": 12132,
+				"invested": 9760,
 				"minute": 11
 			},
 			{
-				"balance": 3272,
-				"cents": 4172,
-				"gross": 18972,
-				"invested": 15700,
+				"balance": 866,
+				"cents": 1294,
+				"gross": 13426,
+				"invested": 12560,
 				"minute": 12
 			},
 			{
-				"balance": 7444,
-				"cents": 4172,
-				"gross": 23144,
-				"invested": 15700,
+				"balance": 1036,
+				"cents": 3820,
+				"gross": 17246,
+				"invested": 16210,
 				"minute": 13
 			},
 			{
-				"balance": 6510,
-				"cents": 9126,
-				"gross": 32270,
-				"invested": 25760,
+				"balance": 2946,
+				"cents": 1910,
+				"gross": 19156,
+				"invested": 16210,
 				"minute": 14
 			},
 			{
-				"balance": 3250,
-				"cents": 9340,
-				"gross": 41610,
-				"invested": 38360,
+				"balance": 306,
+				"cents": 3820,
+				"gross": 22976,
+				"invested": 22670,
 				"minute": 15
 			},
 			{
-				"balance": 1933,
-				"cents": 7683,
-				"gross": 49293,
-				"invested": 47360,
+				"balance": 5573,
+				"cents": 8867,
+				"gross": 31843,
+				"invested": 26270,
 				"minute": 16
 			},
 			{
-				"balance": 2799,
-				"cents": 15366,
-				"gross": 64659,
-				"invested": 61860,
+				"balance": 2313,
+				"cents": 9340,
+				"gross": 41183,
+				"invested": 38870,
 				"minute": 17
 			},
 			{
-				"balance": 24139,
-				"cents": 21340,
-				"gross": 85999,
-				"invested": 61860,
+				"balance": 8679,
+				"cents": 15366,
+				"gross": 56549,
+				"invested": 47870,
 				"minute": 18
 			},
 			{
-				"balance": 40841,
-				"cents": 16702,
-				"gross": 102701,
-				"invested": 61860,
+				"balance": 1862,
+				"cents": 7683,
+				"gross": 64232,
+				"invested": 62370,
 				"minute": 19
 			},
 			{
-				"balance": 6442,
-				"cents": 8351,
-				"gross": 111052,
-				"invested": 104610,
+				"balance": 17228,
+				"cents": 15366,
+				"gross": 79598,
+				"invested": 62370,
 				"minute": 20
 			},
 			{
-				"balance": 12374,
-				"cents": 45932,
-				"gross": 156984,
-				"invested": 144610,
+				"balance": 12181,
+				"cents": 15953,
+				"gross": 95551,
+				"invested": 83370,
 				"minute": 21
 			},
 			{
-				"balance": 37093,
-				"cents": 24719,
-				"gross": 181703,
-				"invested": 144610,
+				"balance": 32232,
+				"cents": 20051,
+				"gross": 115602,
+				"invested": 83370,
 				"minute": 22
 			},
 			{
-				"balance": 11531,
-				"cents": 49438,
-				"gross": 231141,
-				"invested": 219610,
+				"balance": 50210,
+				"cents": 17978,
+				"gross": 133580,
+				"invested": 83370,
 				"minute": 23
 			},
 			{
-				"balance": 60484,
-				"cents": 48953,
-				"gross": 280094,
-				"invested": 219610,
+				"balance": 59199,
+				"cents": 8989,
+				"gross": 142569,
+				"invested": 83370,
 				"minute": 24
 			},
 			{
-				"balance": 12984,
-				"cents": 0,
-				"gross": 280094,
-				"invested": 267110,
+				"balance": 2177,
+				"cents": 17978,
+				"gross": 160547,
+				"invested": 158370,
 				"minute": 25
 			},
 			{
-				"balance": 6937,
-				"cents": 48953,
-				"gross": 329047,
-				"invested": 322110,
+				"balance": 19978,
+				"cents": 17801,
+				"gross": 178348,
+				"invested": 158370,
 				"minute": 26
 			},
 			{
-				"balance": 104843,
-				"cents": 97906,
-				"gross": 426953,
-				"invested": 322110,
+				"balance": 37779,
+				"cents": 17801,
+				"gross": 196149,
+				"invested": 158370,
 				"minute": 27
 			},
 			{
-				"balance": 153796,
-				"cents": 48953,
-				"gross": 475906,
-				"invested": 322110,
+				"balance": 8080,
+				"cents": 17801,
+				"gross": 213950,
+				"invested": 205870,
 				"minute": 28
 			},
 			{
-				"balance": 12749,
-				"cents": 48953,
-				"gross": 524859,
-				"invested": 512110,
+				"balance": 25881,
+				"cents": 17801,
+				"gross": 231751,
+				"invested": 205870,
 				"minute": 29
 			},
 			{
-				"balance": 61702,
-				"cents": 48953,
-				"gross": 573812,
-				"invested": 512110,
+				"balance": 6483,
+				"cents": 35602,
+				"gross": 267353,
+				"invested": 260870,
 				"minute": 30
 			}
 		],
-		"on_field_g": 110135,
+		"on_field_g": 120146,
 		"processed_g": {
-			"cut": 81511,
-			"grated": 53150
+			"cut": 73037,
+			"grated": 0
 		},
 		"purchases": [
 			{
-				"at_s": 60.5575361688932,
+				"at_s": 59.1059418400129,
 				"capacity_g": 150,
-				"cost": 50,
+				"cost": 120,
 				"euros_min_after": {
 					"raw": 5.83528709022579
 				},
 				"id": "bag",
 				"level": 1,
-				"payback_s": 31.360875921301
+				"payback_s": 75.2661022111224
 			},
 			{
-				"at_s": 68.3908695022265,
+				"at_s": 82.3626808444659,
 				"capacity_g": 150,
-				"cost": 50,
+				"cost": 110,
 				"euros_min_after": {
 					"raw": 6.08173623565695
 				},
 				"id": "power",
 				"level": 1,
-				"payback_s": 121.728967440788
+				"payback_s": 267.803728369734
 			},
 			{
-				"at_s": 91.0226085066795,
-				"capacity_g": 250,
-				"cost": 125,
+				"at_s": 104.994419848919,
+				"capacity_g": 150,
+				"cost": 130,
 				"euros_min_after": {
-					"raw": 7.34451454451164
-				},
-				"id": "bag2",
-				"level": 1,
-				"payback_s": 59.3928478768563
-			},
-			{
-				"at_s": 119.279347511133,
-				"capacity_g": 250,
-				"cost": 75,
-				"euros_min_after": {
-					"raw": 8.83085087744469
+					"raw": 6.74659010244427
 				},
 				"id": "speed",
 				"level": 1,
-				"payback_s": 44.6643648169715
+				"payback_s": 117.319013841206
 			},
 			{
-				"at_s": 127.112680844466,
+				"at_s": 125.126158853372,
 				"capacity_g": 250,
-				"cost": 80,
+				"cost": 240,
 				"euros_min_after": {
-					"raw": 9.36070193009137
+					"raw": 8.32058788556878
 				},
-				"id": "sale",
+				"id": "bag2",
 				"level": 1,
-				"payback_s": 90.5914969126383
+				"payback_s": 91.4867870488028
 			},
 			{
-				"at_s": 146.723586515586,
+				"at_s": 152.549081559976,
 				"capacity_g": 250,
 				"cost": 150,
 				"euros_min_after": {
-					"raw": 9.88394510402257
+					"raw": 8.21395382321055
 				},
 				"id": "reach",
 				"level": 1,
-				"payback_s": 396.231972353648
+				"payback_s": 567.269290570417
 			},
 			{
-				"at_s": 172.205630843811,
+				"at_s": 179.593625888202,
+				"capacity_g": 250,
+				"cost": 150,
+				"euros_min_after": {
+					"raw": 8.68243027700582
+				},
+				"id": "sale",
+				"level": 1,
+				"payback_s": 192.112109948923
+			},
+			{
+				"at_s": 206.638170216427,
 				"capacity_g": 400,
 				"cost": 310,
 				"euros_min_after": {
-					"raw": 11.421053864057
+					"raw": 10.0743777113407
 				},
 				"id": "bag3",
 				"level": 1,
-				"payback_s": 94.4191813745869
+				"payback_s": 133.625735722464
 			},
 			{
-				"at_s": 203.416841838704,
+				"at_s": 214.471503549761,
 				"capacity_g": 400,
 				"cost": 175,
 				"euros_min_after": {
-					"raw": 11.6958080180036
+					"raw": 10.2875536575864
 				},
 				"id": "move",
 				"level": 1,
-				"payback_s": 382.159827219315
+				"payback_s": 492.550880384021
 			},
 			{
-				"at_s": 211.141479519863,
-				"capacity_g": 400,
-				"cost": 200,
-				"euros_min_after": {
-					"raw": 12.2550001571198
-				},
-				"id": "press",
-				"level": 1,
-				"payback_s": 214.595291324461
-			},
-			{
-				"at_s": 240.653142625488,
+				"at_s": 248.149833322052,
 				"capacity_g": 400,
 				"cost": 245,
 				"euros_min_after": {
-					"raw": 13.7839470780322
+					"raw": 11.6744998549247
 				},
 				"id": "tempo",
 				"level": 1,
-				"payback_s": 96.144606453881
+				"payback_s": 105.98824978367
 			},
 			{
-				"at_s": 248.377780306647,
+				"at_s": 278.744829761011,
 				"capacity_g": 400,
 				"cost": 250,
 				"euros_min_after": {
-					"raw": 13.7839470780322
+					"raw": 11.6744998549247
 				},
 				"id": "discount",
 				"level": 1,
 				"payback_s": null
 			},
 			{
-				"at_s": 294.405635503405,
+				"at_s": 309.339826199969,
 				"capacity_g": 600,
 				"cost": 540,
 				"euros_min_after": {
-					"raw": 16.5737229007609
+					"raw": 13.0361139434852
 				},
 				"id": "bag4",
 				"level": 1,
-				"payback_s": 151.56697938684
+				"payback_s": 237.952884537584
 			},
 			{
-				"at_s": 319.750631942363,
-				"capacity_g": 650,
+				"at_s": 317.064463881129,
+				"capacity_g": 600,
+				"cost": 340,
+				"euros_min_after": {
+					"raw": 14.7107624297761
+				},
+				"id": "press",
+				"level": 1,
+				"payback_s": 121.816609079461
+			},
+			{
+				"at_s": 352.034460320087,
+				"capacity_g": 600,
 				"cost": 480,
 				"euros_min_after": {
-					"raw": 17.6764160203565
+					"raw": 15.5476022087154
 				},
 				"id": "trade",
 				"level": 1,
-				"payback_s": 303.604200091306
+				"payback_s": 344.151900098514
 			},
 			{
-				"at_s": 376.106847613749,
-				"capacity_g": 1050,
+				"at_s": 414.249815516845,
+				"capacity_g": 1000,
 				"cost": 1250,
 				"euros_min_after": {
-					"raw": 21.7535118124262
+					"raw": 17.4781701652252
 				},
 				"id": "bag5",
 				"level": 1,
-				"payback_s": 377.154237401495
+				"payback_s": 388.486713182534
 			},
 			{
-				"at_s": 383.831485294908,
+				"at_s": 452.282311955803,
 				"capacity_g": 1050,
 				"cost": 720,
 				"euros_min_after": {
-					"raw": 26.2600805318719
+					"raw": 19.8617670558511
 				},
 				"id": "expert",
 				"level": 1,
-				"payback_s": 95.8600715741728
+				"payback_s": 190.365034487521
 			},
 			{
-				"at_s": 421.121911971181,
+				"at_s": 495.697738632075,
 				"capacity_g": 1050,
 				"cost": 920,
 				"euros_min_after": {
-					"raw": 29.7861691485942
+					"raw": 24.7926054209
 				},
 				"id": "swift",
 				"level": 1,
-				"payback_s": 156.547398548686
+				"payback_s": 181.633102205494
 			},
 			{
-				"at_s": 454.912338647453,
+				"at_s": 534.738165308348,
 				"capacity_g": 1050,
 				"cost": 950,
 				"euros_min_after": {
-					"raw": 30.1057017655501
+					"raw": 25.0135838482725
 				},
 				"id": "stride",
 				"level": 1,
-				"payback_s": 1783.8554493443
+				"payback_s": 2579.43730877948
 			},
 			{
-				"at_s": 488.328039827607,
+				"at_s": 573.403866488502,
 				"capacity_g": 1050,
 				"cost": 1300,
 				"euros_min_after": {
-					"raw": 30.1057017655501
+					"raw": 25.0135838482725
 				},
 				"id": "deli",
 				"level": 1,
 				"payback_s": null
 			},
 			{
-				"at_s": 521.743741007762,
+				"at_s": 612.069567668656,
 				"capacity_g": 1050,
 				"cost": 1380,
 				"euros_min_after": {
-					"raw": 30.1057017655501
+					"raw": 25.0135838482725
 				},
 				"id": "cut",
 				"level": 1,
 				"payback_s": null
 			},
 			{
-				"at_s": 580.94857695203,
+				"at_s": 681.774403612925,
 				"capacity_g": 1550,
 				"cost": 2800,
 				"euros_min_after": {
-					"raw": 32.2461423894084
+					"raw": 26.170875633267
 				},
 				"id": "bag6",
 				"level": 1,
-				"payback_s": 784.885121910847
+				"payback_s": 1451.6650180905
 			},
 			{
-				"at_s": 634.280716123745,
+				"at_s": 733.190104793079,
 				"capacity_g": 1550,
 				"cost": 1550,
 				"euros_min_after": {
-					"raw": 37.8797073032867
+					"raw": 32.2461423894084
 				},
 				"id": "depth",
 				"level": 1,
-				"payback_s": 221.209269555912
+				"payback_s": 153.079697950691
 			},
 			{
-				"at_s": 674.948720531345,
+				"at_s": 776.355805973234,
 				"capacity_g": 1550,
 				"cost": 2100,
 				"euros_min_after": {
-					"raw": 37.8797073032867
+					"raw": 32.2461423894084
 				},
 				"id": "grate",
 				"level": 1,
 				"payback_s": null
 			},
 			{
-				"at_s": 782.451480621315,
+				"at_s": 891.351656380864,
 				"capacity_g": 1550,
 				"cost": 6460,
 				"euros_min_after": {
-					"cut": 114.281726247506,
-					"raw": 76.0320316958576
+					"cut": 112.791938331586,
+					"raw": 77.2540184050091
 				},
 				"id": "knife",
 				"level": 1,
-				"payback_s": 50.7316436602265
+				"payback_s": 48.1216921958599
 			},
 			{
-				"at_s": 813.472863407294,
+				"at_s": 920.745735939397,
 				"capacity_g": 1550,
 				"cost": 3600,
 				"euros_min_after": {
-					"cut": 119.770121538567,
-					"raw": 79.8955961060978
+					"cut": 123.128442944084,
+					"raw": 84.8176317252901
 				},
 				"id": "fair",
 				"level": 1,
-				"payback_s": 393.557658559716
+				"payback_s": 384.132584867515
 			},
 			{
-				"at_s": 891.28387893315,
+				"at_s": 999.556751465253,
 				"capacity_g": 2550,
 				"cost": 12600,
 				"euros_min_after": {
-					"cut": 135.337618595348,
-					"raw": 94.9426380488023
+					"cut": 131.477610207966,
+					"raw": 90.9525825437407
 				},
 				"id": "bag7",
 				"level": 1,
-				"payback_s": 485.627199570072
+				"payback_s": 564.599571810544
 			},
 			{
-				"at_s": 932.971928385796,
+				"at_s": 1042.2448009179,
 				"capacity_g": 2550,
 				"cost": 9000,
 				"euros_min_after": {
-					"cut": 155.065150236802,
-					"raw": 117.227851939567
+					"cut": 138.039387578416,
+					"raw": 97.8030259656093
 				},
 				"id": "force",
 				"level": 1,
-				"payback_s": 273.729126286275
+				"payback_s": 822.947761732638
 			},
 			{
-				"at_s": 1000.05479420838,
+				"at_s": 1116.66100007382,
 				"capacity_g": 2550,
 				"cost": 14500,
 				"euros_min_after": {
-					"cut": 175.534641115831,
-					"raw": 117.227851939567
+					"cut": 154.028900740764,
+					"raw": 97.8030259656093
 				},
 				"id": "artisan",
 				"level": 1,
-				"payback_s": 425.022783977153
+				"payback_s": 544.106622363396
 			},
 			{
-				"at_s": 1163.12236359782,
+				"at_s": 1214.07201559967,
 				"capacity_g": 2550,
-				"cost": 42750,
+				"cost": 21000,
 				"euros_min_after": {
-					"cut": 184.83701968761,
-					"grated": 355.527291737068,
-					"raw": 121.844567228714
-				},
-				"id": "grater",
-				"level": 1,
-				"payback_s": 150.272184184978
-			},
-			{
-				"at_s": 1248.26534194766,
-				"capacity_g": 2550,
-				"cost": 40000,
-				"euros_min_after": {
-					"cut": 198.958205002027,
-					"grated": 382.664770724052,
-					"raw": 121.844567228714
+					"cut": 165.797085660044,
+					"raw": 97.8030259656093
 				},
 				"id": "merchant",
 				"level": 1,
-				"payback_s": 884.385760796387
+				"payback_s": 1070.68337950377
 			},
 			{
-				"at_s": 1372.16652626441,
+				"at_s": 1478.89060026027,
 				"capacity_g": 5050,
 				"cost": 75000,
 				"euros_min_after": {
-					"cut": 234.202938245976,
-					"grated": 440.220162157315,
-					"raw": 150.900339143347
+					"cut": 204.740435981957,
+					"raw": 124.445659399811
 				},
 				"id": "bag8",
 				"level": 1,
-				"payback_s": 781.855511349936
+				"payback_s": 1597.31670852149
 			},
 			{
-				"at_s": 1446.51379864735,
+				"at_s": 1643.01678457702,
 				"capacity_g": 5050,
 				"cost": 47500,
 				"euros_min_after": {
-					"cut": 268.506679199451,
-					"grated": 482.339538560656,
-					"raw": 186.005296679723
+					"cut": 218.684243526059,
+					"raw": 136.582141140934
 				},
 				"id": "giant",
 				"level": 1,
-				"payback_s": 676.648194576306
+				"payback_s": 2043.91805537041
 			},
 			{
-				"at_s": 1515.03481316866,
+				"at_s": 1797.16419530886,
 				"capacity_g": 5050,
 				"cost": 55000,
 				"euros_min_after": {
-					"cut": 314.726658363184,
-					"grated": 583.706719886022,
-					"raw": 205.492430974435
+					"cut": 255.576168246018,
+					"raw": 152.616262353156
 				},
 				"id": "rhythm",
 				"level": 1,
-				"payback_s": 325.549152778324
-			},
-			{
-				"at_s": 1723.93917200576,
-				"capacity_g": 5050,
-				"cost": 190000,
-				"euros_min_after": {
-					"cut": 392.388558309289,
-					"grated": 755.652612315337,
-					"raw": 239.883233279769
-				},
-				"id": "master",
-				"level": 1,
-				"payback_s": 662.999263252913
+				"payback_s": 894.504698534927
 			}
 		],
-		"required_g_s_after_30min_for_5h": 436.709012345679,
+		"required_g_s_after_30min_for_5h": 437.804691358025,
 		"seconds": {
-			"aim": 73.6902940676518,
-			"cut": 234.866666666666,
-			"extract": 773.3125,
-			"grate": 176.316666666668,
+			"aim": 77.647860555219,
+			"cut": 238.333333333333,
+			"extract": 973.479166666667,
+			"grate": 0.0,
 			"orientation": 28.0,
-			"return": 87.7252550637542,
-			"sell": 68.6000000000011,
-			"shop": 255.717227852239,
-			"swap": 13.0,
-			"walk": 88.7713896830202
+			"return": 86.226578802547,
+			"sell": 71.4000000000015,
+			"shop": 239.712215320911,
+			"swap": 0.0,
+			"walk": 85.2008453213226
 		},
-		"spent": 512110,
+		"spent": 260870,
 		"tools_s": {
-			"grater": 1163.12236359782,
 			"hands": 0,
-			"knife": 782.451480621315
+			"knife": 891.351656380864
 		},
-		"trips": 49,
+		"trips": 51,
 		"unaffordable_s": [
 			[
 				0.0,
-				52.7242028355598
+				51.2726085066795
 			],
 			[
-				68.3908695022265,
-				83.1892751733462
+				59.1059418400129,
+				74.5293475111326
 			],
 			[
-				91.0226085066795,
-				111.446014177799
+				82.3626808444659,
+				97.1610865155856
 			],
 			[
-				127.112680844466,
-				138.890253182252
+				104.994419848919,
+				117.292825520039
 			],
 			[
-				146.723586515586,
-				164.372297510478
+				125.126158853372,
+				144.715748226643
 			],
 			[
-				172.205630843811,
-				195.58350850537
+				152.549081559976,
+				171.760292554868
 			],
 			[
-				211.141479519863,
-				232.928504944329
+				214.471503549761,
+				240.425195640893
 			],
 			[
-				248.377780306647,
-				267.748139064446
+				248.149833322052,
+				271.020192079851
 			],
 			[
-				294.405635503405,
-				312.025994261204
+				317.064463881129,
+				344.309822638928
 			],
 			[
-				319.750631942363,
-				344.066420937476
+				352.034460320087,
+				379.279819077886
 			],
 			[
-				383.831485294908,
-				413.397274290021
+				414.249815516845,
+				444.557674274644
 			],
 			[
-				421.121911971181,
-				447.187700966294
+				452.282311955803,
+				487.973100950916
 			],
 			[
-				454.912338647453,
-				480.701473411567
+				495.697738632075,
+				527.013527627188
 			],
 			[
-				488.328039827607,
-				514.117174591721
+				534.738165308348,
+				565.777300072462
 			],
 			[
-				521.743741007762,
-				547.532875771876
+				573.403866488502,
+				604.443001252616
 			],
 			[
-				580.94857695203,
-				626.654149707705
+				612.069567668656,
+				643.108702432771
 			],
 			[
-				634.280716123745,
-				667.322154115305
+				681.774403612925,
+				725.563538377039
 			],
 			[
-				674.948720531345,
-				741.031596514466
+				733.190104793079,
+				768.729239557194
 			],
 			[
-				782.451480621315,
-				805.846296991254
+				776.355805973234,
+				847.434075501462
 			],
 			[
-				813.472863407294,
-				860.262496147171
+				891.351656380864,
+				913.119169523357
 			],
 			[
-				891.28387893315,
-				925.345361969755
+				920.745735939397,
+				968.202035345941
 			],
 			[
-				932.971928385796,
-				992.42822779234
+				999.556751465253,
+				1034.61823450186
 			],
 			[
-				1000.05479420838,
-				1127.63571151563
+				1042.2448009179,
+				1109.03443365778
 			],
 			[
-				1163.12236359782,
-				1240.63877553162
+				1116.66100007382,
+				1206.44544918363
 			],
 			[
-				1248.26534194766,
-				1325.78175388147
+				1214.07201559967,
+				1379.62691594353
 			],
 			[
-				1372.16652626441,
-				1438.88723223131
+				1478.89060026027,
+				1635.39021816098
 			],
 			[
-				1446.51379864735,
-				1507.40824675262
+				1643.01678457702,
+				1789.53762889282
 			],
 			[
-				1515.03481316866,
-				1716.31260558972
-			],
-			[
-				1723.93917200576,
+				1797.16419530886,
 				1800.0
 			]
 		]
 	},
 	"Solo manos": {
-		"balance": 19135,
+		"balance": 16018,
 		"capacity_g": 150,
-		"distance_m": 10.0335683822632,
-		"extracted_g": 17008,
-		"gross": 19135,
-		"initial_g": 7174583,
+		"distance_m": 5.22398328781128,
+		"extracted_g": 14866,
+		"gross": 16018,
+		"initial_g": 7184594,
 		"longest_purchase_gap_s": 0.0,
-		"manual_finish_s": 767188.400474365,
-		"manual_g_s": 9.3515592809663,
+		"manual_finish_s": 784533.185750458,
+		"manual_g_s": 9.15986204561636,
 		"milestones_s": {
-			"hay": 1115.5201718092,
-			"meadow": 119.415434026718,
-			"mill": 414.924147760868,
-			"open_hay": 119.415434026718,
-			"open_mill": 119.415434026718,
-			"open_peak": 1115.5201718092,
-			"open_ridge": 414.924147760868
+			"meadow": 105.665434026718,
+			"mill": 725.478447306157,
+			"open_hay": 105.665434026718,
+			"open_mill": 105.665434026718,
+			"open_ridge": 725.478447306157
 		},
 		"minutes": [
 			{
-				"balance": 100,
-				"cents": 100,
-				"gross": 100,
+				"balance": 200,
+				"cents": 200,
+				"gross": 200,
 				"invested": 0,
 				"minute": 1
 			},
 			{
-				"balance": 600,
-				"cents": 500,
-				"gross": 600,
+				"balance": 625,
+				"cents": 425,
+				"gross": 625,
 				"invested": 0,
 				"minute": 2
 			},
 			{
-				"balance": 1045,
-				"cents": 445,
-				"gross": 1045,
+				"balance": 1150,
+				"cents": 525,
+				"gross": 1150,
 				"invested": 0,
 				"minute": 3
 			},
 			{
-				"balance": 1465,
+				"balance": 1570,
 				"cents": 420,
-				"gross": 1465,
+				"gross": 1570,
 				"invested": 0,
 				"minute": 4
 			},
 			{
 				"balance": 1990,
-				"cents": 525,
+				"cents": 420,
 				"gross": 1990,
 				"invested": 0,
 				"minute": 5
@@ -4591,197 +5056,197 @@
 				"minute": 6
 			},
 			{
-				"balance": 2959,
-				"cents": 444,
-				"gross": 2959,
+				"balance": 2935,
+				"cents": 420,
+				"gross": 2935,
 				"invested": 0,
 				"minute": 7
 			},
 			{
-				"balance": 3619,
-				"cents": 660,
-				"gross": 3619,
+				"balance": 3355,
+				"cents": 420,
+				"gross": 3355,
 				"invested": 0,
 				"minute": 8
 			},
 			{
-				"balance": 4279,
-				"cents": 660,
-				"gross": 4279,
+				"balance": 3880,
+				"cents": 525,
+				"gross": 3880,
 				"invested": 0,
 				"minute": 9
 			},
 			{
-				"balance": 5104,
-				"cents": 825,
-				"gross": 5104,
+				"balance": 4300,
+				"cents": 420,
+				"gross": 4300,
 				"invested": 0,
 				"minute": 10
 			},
 			{
-				"balance": 5764,
-				"cents": 660,
-				"gross": 5764,
+				"balance": 4720,
+				"cents": 420,
+				"gross": 4720,
 				"invested": 0,
 				"minute": 11
 			},
 			{
-				"balance": 6424,
-				"cents": 660,
-				"gross": 6424,
+				"balance": 5245,
+				"cents": 525,
+				"gross": 5245,
 				"invested": 0,
 				"minute": 12
 			},
 			{
-				"balance": 7249,
-				"cents": 825,
-				"gross": 7249,
+				"balance": 5788,
+				"cents": 543,
+				"gross": 5788,
 				"invested": 0,
 				"minute": 13
 			},
 			{
-				"balance": 7909,
-				"cents": 660,
-				"gross": 7909,
+				"balance": 6283,
+				"cents": 495,
+				"gross": 6283,
 				"invested": 0,
 				"minute": 14
 			},
 			{
-				"balance": 8734,
-				"cents": 825,
-				"gross": 8734,
+				"balance": 6943,
+				"cents": 660,
+				"gross": 6943,
 				"invested": 0,
 				"minute": 15
 			},
 			{
-				"balance": 9559,
-				"cents": 825,
-				"gross": 9559,
+				"balance": 7603,
+				"cents": 660,
+				"gross": 7603,
 				"invested": 0,
 				"minute": 16
 			},
 			{
-				"balance": 10219,
-				"cents": 660,
-				"gross": 10219,
+				"balance": 8098,
+				"cents": 495,
+				"gross": 8098,
 				"invested": 0,
 				"minute": 17
 			},
 			{
-				"balance": 11044,
-				"cents": 825,
-				"gross": 11044,
+				"balance": 8758,
+				"cents": 660,
+				"gross": 8758,
 				"invested": 0,
 				"minute": 18
 			},
 			{
-				"balance": 11714,
-				"cents": 670,
-				"gross": 11714,
+				"balance": 9418,
+				"cents": 660,
+				"gross": 9418,
 				"invested": 0,
 				"minute": 19
 			},
 			{
-				"balance": 12438,
-				"cents": 724,
-				"gross": 12438,
+				"balance": 9913,
+				"cents": 495,
+				"gross": 9913,
 				"invested": 0,
 				"minute": 20
 			},
 			{
-				"balance": 12981,
-				"cents": 543,
-				"gross": 12981,
+				"balance": 10573,
+				"cents": 660,
+				"gross": 10573,
 				"invested": 0,
 				"minute": 21
 			},
 			{
-				"balance": 13705,
-				"cents": 724,
-				"gross": 13705,
+				"balance": 11233,
+				"cents": 660,
+				"gross": 11233,
 				"invested": 0,
 				"minute": 22
 			},
 			{
-				"balance": 14429,
-				"cents": 724,
-				"gross": 14429,
+				"balance": 11728,
+				"cents": 495,
+				"gross": 11728,
 				"invested": 0,
 				"minute": 23
 			},
 			{
-				"balance": 15153,
-				"cents": 724,
-				"gross": 15153,
+				"balance": 12388,
+				"cents": 660,
+				"gross": 12388,
 				"invested": 0,
 				"minute": 24
 			},
 			{
-				"balance": 15696,
-				"cents": 543,
-				"gross": 15696,
+				"balance": 13048,
+				"cents": 660,
+				"gross": 13048,
 				"invested": 0,
 				"minute": 25
 			},
 			{
-				"balance": 16420,
-				"cents": 724,
-				"gross": 16420,
+				"balance": 13543,
+				"cents": 495,
+				"gross": 13543,
 				"invested": 0,
 				"minute": 26
 			},
 			{
-				"balance": 17144,
-				"cents": 724,
-				"gross": 17144,
+				"balance": 14203,
+				"cents": 660,
+				"gross": 14203,
 				"invested": 0,
 				"minute": 27
 			},
 			{
-				"balance": 17868,
-				"cents": 724,
-				"gross": 17868,
+				"balance": 14863,
+				"cents": 660,
+				"gross": 14863,
 				"invested": 0,
 				"minute": 28
 			},
 			{
-				"balance": 18411,
-				"cents": 543,
-				"gross": 18411,
+				"balance": 15358,
+				"cents": 495,
+				"gross": 15358,
 				"invested": 0,
 				"minute": 29
 			},
 			{
-				"balance": 19135,
-				"cents": 724,
-				"gross": 19135,
+				"balance": 16018,
+				"cents": 660,
+				"gross": 16018,
 				"invested": 0,
 				"minute": 30
 			}
 		],
-		"on_field_g": 110135,
+		"on_field_g": 120146,
 		"processed_g": {
 			"cut": 0,
 			"grated": 0
 		},
 		"purchases": [],
-		"required_g_s_after_30min_for_5h": 441.825617283951,
+		"required_g_s_after_30min_for_5h": 442.575802469136,
 		"seconds": {
-			"aim": 250.0,
+			"aim": 236.0,
 			"cut": 0.0,
-			"extract": 920.21243664025,
+			"extract": 1011.53943393231,
 			"grate": 0.0,
 			"orientation": 28.0,
-			"return": 214.560456705098,
-			"sell": 173.600000000003,
+			"return": 180.255879735944,
+			"sell": 163.800000000003,
 			"swap": 0.0,
-			"walk": 213.627106654648
+			"walk": 180.404686331746
 		},
 		"spent": 0,
 		"tools_s": {
 			"hands": 0
 		},
-		"trips": 124,
+		"trips": 117,
 		"unaffordable_s": []
 	}
 }

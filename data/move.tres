@@ -1,17 +1,21 @@
-[gd_resource type="Resource" script_class="Upgrade" format=3]
+[gd_resource type="Resource" script_class="Upgrade" format=3 uid="uid://bqcaplcsy5xny"]
 
-[ext_resource type="Script" path="res://data/upgrade.gd" id="1"]
-[ext_resource type="Texture2D" path="res://data/icons/move.svg" id="2"]
+[ext_resource type="Script" uid="uid://tgmijunl7gri" path="res://data/upgrade.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://ce5gnvlicadc1" path="res://data/icons/move.svg" id="2"]
 
 [resource]
 script = ExtResource("1")
 id = "move"
 title = "Paso ligero"
-description = "Camina y corre más rápido, incluso con la bolsa llena."
+description = "Marcha y carrera +8 %."
 icon = ExtResource("2")
-category = "Transporte"
-position = Vector2(-55, 136)
+category = "Marcha"
+constellation = "agility"
+scope = "global"
+track = "move"
+depth = 1
+position = Vector2(-148, -58)
 base_cents = 175
-dependencies = ["bag"]
-modifiers = {"move_pct":15}
+dependencies = []
+modifiers = {"move_pct":8}
 special = false

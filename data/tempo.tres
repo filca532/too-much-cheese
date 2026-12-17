@@ -1,17 +1,21 @@
-[gd_resource type="Resource" script_class="Upgrade" format=3]
+[gd_resource type="Resource" script_class="Upgrade" format=3 uid="uid://c1svjt7u8rhef"]
 
-[ext_resource type="Script" path="res://data/upgrade.gd" id="1"]
-[ext_resource type="Texture2D" path="res://data/icons/clock.svg" id="2"]
+[ext_resource type="Script" uid="uid://tgmijunl7gri" path="res://data/upgrade.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bpeu83agdbukc" path="res://data/icons/clock.svg" id="2"]
 
 [resource]
 script = ExtResource("1")
 id = "tempo"
 title = "A buen compás"
-description = "Acelera el trabajo a mano y con cuchillo."
+description = "Frecuencia de extracción +15 %."
 icon = ExtResource("2")
-category = "Agilidad"
-position = Vector2(145, 136)
+category = "Ritmo"
+constellation = "manual"
+scope = "hands"
+track = "tempo"
+depth = 2
+position = Vector2(268, -122)
 base_cents = 245
 dependencies = ["speed"]
-modifiers = {"rate_pct":25}
+modifiers = {"rate_pct":15}
 special = false

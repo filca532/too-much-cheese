@@ -1,0 +1,18 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://data/constellation.gd" id="1"]
+[ext_resource type="Texture2D" path="res://data/icons/bag.svg" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "transport"
+title = "Transporte y capacidad"
+description = "Amplía la mochila, recoge los últimos restos y llega al mostrador desde más lejos."
+icon = ExtResource("2")
+tint = Color(0.5608, 0.8784, 0.6745, 1)
+atlas_position = Vector2(0, -141)
+center_id = "origin_transport"
+scope = "global"
+tool_id = ""
+mastery = "bag8"
+nodes = ["bag","bag2","bag3","bag4","bag5","bag6","bag7","bag8","prado_bag","aldea_bag","feria_bag","comarca_bag","cumbre_bag","gather","sweep","counter","prado_counter","aldea_counter","feria_counter","comarca_counter","cumbre_counter","porter"]

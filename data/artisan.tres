@@ -1,17 +1,21 @@
-[gd_resource type="Resource" script_class="Upgrade" format=3]
+[gd_resource type="Resource" script_class="Upgrade" format=3 uid="uid://d1xsstmf6fne5"]
 
-[ext_resource type="Script" path="res://data/upgrade.gd" id="1"]
-[ext_resource type="Texture2D" path="res://data/icons/cheese.svg" id="2"]
+[ext_resource type="Script" uid="uid://tgmijunl7gri" path="res://data/upgrade.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://df5q7epm0l8n1" path="res://data/icons/cheese.svg" id="2"]
 
 [resource]
 script = ExtResource("1")
 id = "artisan"
 title = "Manos hábiles"
-description = "Corta y ralla 100 g adicionales por lote."
+description = "Cantidad por lote +100 g."
 icon = ExtResource("2")
-category = "Agilidad"
-position = Vector2(145, 544)
+category = "Corte"
+constellation = "knife"
+scope = "knife"
+track = "artisan"
+depth = 2
+position = Vector2(271, 133)
 base_cents = 14500
-dependencies = ["cut","grate"]
+dependencies = ["cut"]
 modifiers = {"batch_g":100}
-special = true
+special = false

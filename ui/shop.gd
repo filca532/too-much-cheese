@@ -11,7 +11,6 @@ var title := "Herramientas"
 var balance := Label.new()
 var notice := Label.new()
 var rows := VBoxContainer.new()
-var sound := AudioStreamPlayer.new()
 var scroll := ScrollContainer.new()
 
 func style(color: Color, padding := 10) -> StyleBoxFlat:
@@ -50,8 +49,6 @@ func bind(farmer: Farmer, overlay: FarmHUD) -> void:
 	p = player.progress
 	hide()
 	layer = 5
-	add_child(sound)
-	sound.stream = Tones.note(620,1140,.28)
 	var shade := ColorRect.new()
 	add_child(shade)
 	shade.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
@@ -131,6 +128,9 @@ func populate() -> void:
 		var icon := TextureRect.new()
 		row.add_child(icon)
 		icon.texture = u.icon
+		if done and p.equipped == u.id:
+			icon.pivot_offset = Vector2(54,62)
+			icon.create_tween().tween_property(icon,"scale",Vector2.ONE,.32).from(Vector2.ONE*.62).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
 		icon.self_modulate = Geometry.P.PINE
 		icon.custom_minimum_size = Vector2(108,124)
 		icon.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
@@ -155,8 +155,8 @@ func transact(u: Upgrade) -> void:
 		p.equip(u.id)
 		notice.text = "En uso   ·   "+u.title
 	elif p.buy(u,player.wallet):
-		sound.play()
+		player.get_node("Camera/Hands").foley.cue("tool")
 		notice.modulate.a = .3
 		create_tween().tween_property(notice,"modulate:a",1.0,.16)
-		notice.text = "¡Compra realizada!   ·   "+u.title
+		notice.text = u.title+" equipado   ·   Nueva constelación en el atlas de mejoras"
 	refresh()

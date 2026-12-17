@@ -1,6 +1,41 @@
 extends "res://ui/shop.gd"
 const D = preload("res://data/world.gd")
 var confirm := ""
+var options := false
+const LABELS := {"bob":"Balanceo al andar","shake":"Sacudida al extraer","motion":"Movimiento de herramientas","particles":"Partículas","effects":"Efectos de sonido","ambient":"Ambiente","mouse":"Sensibilidad del ratón"}
+
+func preferences() -> void:
+	for key in LABELS:
+		var row := line(rows)
+		var caption := label(row,LABELS[key])
+		caption.custom_minimum_size.x = 280
+		var bar := HSlider.new()
+		row.add_child(bar)
+		bar.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		bar.min_value = .1 if key == "mouse" else 0
+		bar.max_value = 2 if key == "mouse" else 1
+		bar.step = .05
+		bar.value = player.settings[key]
+		var percent := label(row,"%d %%" % roundi(bar.value*100))
+		percent.custom_minimum_size.x = 70
+		bar.value_changed.connect(func(value):
+			player.settings[key] = value
+			percent.text = "%d %%" % roundi(value*100)
+			player.apply_settings())
+	var hold := CheckBox.new()
+	rows.add_child(hold)
+	hold.text = "Extraer continuamente al mantener pulsado"
+	hold.disabled = not player.hold_unlocked
+	if hold.disabled:
+		hold.text += "   ·   Completa el Cheddar del Henil"
+	hold.button_pressed = player.probe.continuous_enabled
+	hold.toggled.connect(func(on): player.settings.hold = on; player.apply_settings())
+
+func close() -> void:
+	if options:
+		player.apply_settings(true)
+	options = false
+	super.close()
 
 func bind(farmer: Farmer, overlay: FarmHUD) -> void:
 	title = "Diario del Quesero"
@@ -23,6 +58,14 @@ func meter(parent: Node, fraction: float) -> void:
 func populate() -> void:
 	var w = get_parent().world
 	var controls := line(rows)
+	button(controls,"Diario" if options else "Ajustes",func():
+		if options:
+			player.apply_settings(true)
+		options = not options
+		refresh())
+	if options:
+		preferences()
+		return
 	button(controls,"Guardar",action.bind("Guardar"))
 	button(controls,"Recargar",action.bind("Recargar"))
 	button(controls,"Partida nueva",action.bind("Partida nueva"))
@@ -66,14 +109,14 @@ func populate() -> void:
 			label(body,w.state(id)+"   ·   "+(FarmHUD.mass(w.left[id]) if known else w.reason(b.requires,zone)),15,MUTED)
 			if not known:
 				access(body,id,b.requires,zone)
-			meter(body,1.0-float(w.left[id])/b.grams)
+			meter(body,1.0-float(w.left[id])/D.mass(id,w.legacy))
 			label(body,("✓  " if w.gifts.has(b.passive) else "◇  ")+gift.name+"   "+gift.effect,14,MINT)
 		label(rows,("✓  " if w.rewards.has(z.reward) else "100 %   ·   ")+z.prize,17,GOLD)
 		if zone == "farm":
 			if w.rewards.has("blueprint"):
 				var reserve: int = D.DELIVERY_COUNT*D.DELIVERY_MASS-w.delivered_g
 				label(rows,"Pedidos detrás del Molino   ·   "+FarmHUD.mass(reserve)+" pendientes",17,GOLD)
-			label(rows,"Taller de robótica   ·   "+("Abierto" if w.rewards.has("workshop") else w.reason(D.WORKSHOP,zone)),17,MINT)
+			label(rows,"Taller del poblado   ·   "+("Abierto" if w.rewards.has("workshop") else w.reason(D.WORKSHOP,zone)),17,MINT)
 	var contents := player.bag.contents()
 	for item in contents:
 		label(rows,"%s   ·   %s   ·   %s" % [D.KINDS.get(str(item.variety),{"name":"Alpino"}).name,item.processing,FarmHUD.mass(contents[item])])

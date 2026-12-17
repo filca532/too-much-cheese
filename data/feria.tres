@@ -18,158 +18,209 @@
 script = ExtResource("skill")
 id = "feria_grip"
 title = "Presión de palma"
-description = "Arranca porciones mayores con las manos y el cuchillo."
+description = "Fuerza +70 %."
 icon = ExtResource("power")
-category = "Fuerza"
-position = Vector2(-330, 2528)
+category = "Presa"
+constellation = "manual"
+scope = "hands"
+track = "power"
+depth = 1
 base_cents = 561000
-dependencies = ["aldea_master"]
+dependencies = ["aldea_grip"]
 modifiers = {"power_pct":70}
+special = false
 
 [sub_resource type="Resource" id="feria_reach"]
 script = ExtResource("skill")
 id = "feria_reach"
 title = "Brazo de palanca"
-description = "Llega más lejos al extraer queso con ambas herramientas."
+description = "Alcance +0,2 m."
 icon = ExtResource("reach")
-category = "Fuerza"
-position = Vector2(-330, 2688)
+category = "Alcance"
+constellation = "manual"
+scope = "hands"
+track = "reach"
+depth = 1
 base_cents = 783000
-dependencies = ["feria_grip"]
+dependencies = ["aldea_reach"]
 modifiers = {"reach_m":0.2}
+special = false
 
 [sub_resource type="Resource" id="feria_blade"]
 script = ExtResource("skill")
 id = "feria_blade"
 title = "Corte en bloque"
-description = "Extrae más masa y profundiza el corte del cuchillo."
+description = "Profundidad de la lámina +10 %. Fuerza +25 %."
 icon = ExtResource("knife")
-category = "Fuerza"
-position = Vector2(-330, 2848)
+category = "Filo"
+constellation = "knife"
+scope = "knife"
+track = "depth"
+depth = 2
 base_cents = 1086000
-dependencies = ["feria_reach"]
+dependencies = ["aldea_blade"]
 modifiers = {"depth_pct":10,"power_pct":25}
+special = true
 
 [sub_resource type="Resource" id="feria_bag"]
 script = ExtResource("skill")
 id = "feria_bag"
 title = "Cajón de feria"
-description = "Aumenta la capacidad compartida de la mochila."
+description = "Capacidad +3000 g."
 icon = ExtResource("bag")
-category = "Transporte"
-position = Vector2(-110, 2528)
+category = "Bolsas"
+constellation = "transport"
+scope = "global"
+track = "bag8"
+depth = 5
 base_cents = 579000
-dependencies = ["aldea_master"]
+dependencies = ["aldea_bag"]
 modifiers = {"capacity_g":3000}
+special = true
 
 [sub_resource type="Resource" id="feria_walk"]
 script = ExtResource("skill")
 id = "feria_walk"
-title = "Paso ligero"
-description = "Avanza mientras mantienes R para cortar o rallar. La velocidad se calcula sobre la marcha normal."
+title = "Paso de feria"
+description = "Marcha al procesar +10 %."
 icon = ExtResource("move")
-category = "Transporte"
-position = Vector2(-110, 2688)
+category = "En marcha"
+constellation = "agility"
+scope = "global"
+track = "balance"
+depth = 2
 base_cents = 757000
-dependencies = ["feria_bag"]
-modifiers = {"work_move_pct":20}
+dependencies = ["aldea_walk"]
+modifiers = {"work_move_pct":10}
+special = true
 
 [sub_resource type="Resource" id="feria_counter"]
 script = ExtResource("skill")
 id = "feria_counter"
 title = "Venta al paso"
-description = "Vende y abre los puestos desde más lejos."
+description = "Alcance en puestos +0,25 m."
 icon = ExtResource("discount")
-category = "Transporte"
-position = Vector2(-110, 2848)
+category = "Puestos"
+constellation = "transport"
+scope = "global"
+track = "counter"
+depth = 1
 base_cents = 1015000
-dependencies = ["feria_walk"]
+dependencies = ["aldea_counter"]
 modifiers = {"counter_m":0.25}
+special = false
 
 [sub_resource type="Resource" id="feria_cut"]
 script = ExtResource("skill")
 id = "feria_cut"
 title = "Corte cruzado"
-description = "Acorta el tiempo de cada lote de corte."
+description = "Velocidad de corte +25 %."
 icon = ExtResource("knife")
-category = "Agilidad"
-position = Vector2(110, 2528)
+category = "Corte"
+constellation = "knife"
+scope = "knife"
+track = "cut"
+depth = 1
 base_cents = 534000
-dependencies = ["aldea_master"]
+dependencies = ["aldea_cut"]
 modifiers = {"cut_pct":25}
+special = false
 
 [sub_resource type="Resource" id="feria_grate"]
 script = ExtResource("skill")
 id = "feria_grate"
 title = "Virutas largas"
-description = "Termina antes cada lote de queso rallado."
+description = "Velocidad de rallado +25 %."
 icon = ExtResource("grater")
-category = "Agilidad"
-position = Vector2(110, 2688)
+category = "Cadencia"
+constellation = "grater"
+scope = "grater"
+track = "grate"
+depth = 1
 base_cents = 721000
-dependencies = ["feria_cut"]
+dependencies = ["aldea_grate"]
 modifiers = {"grate_pct":25}
+special = false
 
 [sub_resource type="Resource" id="feria_batch"]
 script = ExtResource("skill")
 id = "feria_batch"
 title = "Mesa de feria"
-description = "Procesa más gramos por lote con ambos utensilios."
+description = "Cantidad por lote +100 g."
 icon = ExtResource("clock")
-category = "Agilidad"
-position = Vector2(110, 2848)
+category = "Corte"
+constellation = "knife"
+scope = "knife"
+track = "artisan"
+depth = 2
 base_cents = 1050000
-dependencies = ["feria_grate"]
+dependencies = ["aldea_batch"]
 modifiers = {"batch_g":100}
+special = true
 
 [sub_resource type="Resource" id="feria_sale"]
 script = ExtResource("skill")
 id = "feria_sale"
 title = "Precio de feria"
-description = "Mejora el precio de los tres tipos de queso."
+description = "Precio de venta +2 %."
 icon = ExtResource("sale")
-category = "Economía"
-position = Vector2(330, 2528)
+category = "Ventas"
+constellation = "commerce"
+scope = "commerce"
+track = "trade"
+depth = 2
 base_cents = 623000
-dependencies = ["aldea_master"]
-modifiers = {"sale_pct":5}
+dependencies = ["aldea_sale"]
+modifiers = {"sale_pct":2}
+special = true
 
 [sub_resource type="Resource" id="feria_quality"]
 script = ExtResource("skill")
 id = "feria_quality"
 title = "Selección del jurado"
-description = "Cobra más por el queso cortado y rallado."
+description = "Prima por cortado y rallado +2 %."
 icon = ExtResource("cheese")
-category = "Economía"
-position = Vector2(330, 2688)
+category = "Elaborados"
+constellation = "commerce"
+scope = "commerce"
+track = "deli"
+depth = 1
 base_cents = 846000
-dependencies = ["feria_sale"]
-modifiers = {"processed_pct":7}
+dependencies = ["aldea_quality"]
+modifiers = {"processed_pct":2}
+special = false
 
 [sub_resource type="Resource" id="feria_order"]
 script = ExtResource("skill")
 id = "feria_order"
 title = "Caja de exposición"
-description = "Gana una prima en toda la venta si llenas la mochila, incluso con una mezcla."
+description = "Prima con la mochila llena +2 %."
 icon = ExtResource("bag")
-category = "Economía"
-position = Vector2(330, 2848)
+category = "Entrega"
+constellation = "commerce"
+scope = "commerce"
+track = "full"
+depth = 1
 base_cents = 1104000
-dependencies = ["feria_quality"]
-modifiers = {"full_pct":6}
+dependencies = ["aldea_order"]
+modifiers = {"full_pct":2}
+special = false
 
 [sub_resource type="Resource" id="feria_master"]
 script = ExtResource("skill")
 id = "feria_master"
 title = "Estrella de la feria"
-description = "Aumenta la fuerza de extracción de ambos utensilios."
+description = "Fuerza +65 %."
 icon = ExtResource("star")
-category = "Maestría"
-position = Vector2(0, 3008)
+category = "Presa"
+constellation = "manual"
+scope = "hands"
+track = "power"
+depth = 1
 base_cents = 1869000
-dependencies = ["feria_blade","feria_counter","feria_batch","feria_order"]
+dependencies = ["cumbre_grip"]
 modifiers = {"power_pct":65}
-special = true
+special = false
 
 [resource]
 script = ExtResource("catalog")

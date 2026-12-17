@@ -1,17 +1,21 @@
-[gd_resource type="Resource" script_class="Upgrade" format=3]
+[gd_resource type="Resource" script_class="Upgrade" format=3 uid="uid://bxqsj1003j0vh"]
 
-[ext_resource type="Script" path="res://data/upgrade.gd" id="1"]
-[ext_resource type="Texture2D" path="res://data/icons/bag.svg" id="2"]
+[ext_resource type="Script" uid="uid://tgmijunl7gri" path="res://data/upgrade.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cpv1jloc3jwme" path="res://data/icons/bag.svg" id="2"]
 
 [resource]
 script = ExtResource("1")
 id = "bag"
 title = "Bolsa de tela"
-description = "Guarda más queso de cualquier tipo."
+description = "Capacidad +50 g."
 icon = ExtResource("2")
-category = "Transporte"
-position = Vector2(-110, 0)
-base_cents = 50
+category = "Bolsas"
+constellation = "transport"
+scope = "global"
+track = "bag"
+depth = 1
+position = Vector2(-130, -22)
+base_cents = 120
 dependencies = []
 modifiers = {"capacity_g":50}
 special = false

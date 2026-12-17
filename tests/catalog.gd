@@ -19,6 +19,22 @@ func _initialize() -> void:
 	a.base_cents = 1
 	a.modifiers["unknown"] = 1
 	assert(not Progression.validate([a]).is_empty())
+	var atlas := p.TREE.constellations.duplicate()
+	var star: Resource = atlas[0].duplicate()
+	atlas[0] = star
+	star.center_id = ""
+	assert(not Progression.validate_atlas(atlas,p.CATALOG).is_empty())
+	star.center_id = "origin_manual"
+	star.atlas_position = atlas[1].atlas_position
+	assert(not Progression.validate_atlas(atlas,p.CATALOG).is_empty())
+	var copy := p.CATALOG.duplicate()
+	var edge := p.find("edge").duplicate() as Upgrade
+	copy[copy.find(p.find("edge"))] = edge
+	edge.scope = "hands"
+	assert(not Progression.validate_atlas(p.TREE.constellations,copy).is_empty())
+	edge.scope = "knife"
+	edge.position = p.find("depth").position
+	assert(not Progression.validate_atlas(p.TREE.constellations,copy).is_empty())
 	var wallet := Wallet.new()
 	wallet.credit(100000)
 	assert(not p.buy(a,wallet) and wallet.cents == 100000)
@@ -28,25 +44,13 @@ func _initialize() -> void:
 	assert(wallet.cents == 100000-root_skill.base_cents)
 	assert(p.buy(p.find("discount"),wallet))
 	assert(p.price(p.find("knife")) == 6460)
-	assert(p.price(p.find("power")) == 50)
+	assert(p.price(p.find("power")) == 60)
 	assert(p.stats().tool.power_g == 1)
-	assert(p.stats(p.find("power")).tool.power_g == 2)
-	p.practice(10)
-	assert(p.stats().tool.power_g == 2)
-	p.practice(90)
-	assert(p.stats().tool.power_g == 10)
-	p.practice(399)
-	assert(p.stats().tool.power_g == 10)
-	p.practice(1)
-	assert(p.stats().tool.power_g == 11)
-	p.practice(1699)
-	assert(p.stats().tool.power_g == 11)
-	p.practice(1)
-	assert(p.stats().tool.power_g == 12)
-	p.practice(3300)
-	assert(p.stats().tool.power_g == 13)
-	assert(p.stats(p.find("power")).tool.power_g == 14)
-	assert(p.stats(null,"knife").tool.power_g == 24)
+	assert(p.stats(null,"knife").tool.power_g == 40)
+	var path := Progression.new(100,4.8,7.8)
+	for id in ["power","press","expert","force"]:
+		path.levels[id] = 1
+		assert(path.stats().tool.power_g == {"power":2,"press":5,"expert":10,"force":15}[id])
 	assert(p.buy(p.find("knife"),wallet))
 	assert(p.equip("hands") and p.stats().bonus == 6)
 	assert(p.stats(root_skill).bonus == 6)

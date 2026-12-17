@@ -1,17 +1,21 @@
-[gd_resource type="Resource" script_class="Upgrade" format=3]
+[gd_resource type="Resource" script_class="Upgrade" format=3 uid="uid://baaktsm5e6lt6"]
 
-[ext_resource type="Script" path="res://data/upgrade.gd" id="1"]
-[ext_resource type="Texture2D" path="res://data/icons/speed.svg" id="2"]
+[ext_resource type="Script" uid="uid://tgmijunl7gri" path="res://data/upgrade.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://vp6mgjv2nt0r" path="res://data/icons/speed.svg" id="2"]
 
 [resource]
 script = ExtResource("1")
 id = "speed"
 title = "Dedos veloces"
-description = "Reduce la espera entre dos extracciones."
+description = "Frecuencia de extracción +12 %."
 icon = ExtResource("2")
-category = "Agilidad"
-position = Vector2(110, 0)
-base_cents = 75
+category = "Ritmo"
+constellation = "manual"
+scope = "hands"
+track = "speed"
+depth = 1
+position = Vector2(145, -42)
+base_cents = 130
 dependencies = []
-modifiers = {"rate_pct":20}
+modifiers = {"rate_pct":12}
 special = false

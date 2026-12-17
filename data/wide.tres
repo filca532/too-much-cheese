@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Upgrade" format=3]
+
+[ext_resource type="Script" path="res://data/upgrade.gd" id="1"]
+[ext_resource type="Texture2D" path="res://data/icons/reach.svg" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "wide"
+title = "Corte amplio"
+description = "Anchura de la lámina +55 %."
+icon = ExtResource("2")
+category = "Filo"
+constellation = "knife"
+scope = "knife"
+track = "wide"
+depth = 2
+position = Vector2(-262, 53)
+base_cents = 5100
+dependencies = ["edge"]
+modifiers = {"width_pct":55}
+special = true

@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Upgrade" format=3]
+
+[ext_resource type="Script" path="res://data/upgrade.gd" id="1"]
+[ext_resource type="Texture2D" path="res://data/icons/clock.svg" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "walk"
+title = "Manos libres"
+description = "Marcha al procesar +10 %."
+icon = ExtResource("2")
+category = "En marcha"
+constellation = "agility"
+scope = "global"
+track = "walk"
+depth = 1
+position = Vector2(0, 142)
+base_cents = 520
+dependencies = []
+modifiers = {"work_move_pct":10}
+special = false

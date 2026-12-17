@@ -2,7 +2,12 @@ extends SceneTree
 
 const D = preload("res://data/world.gd")
 const Territory = preload("res://systems/territory.gd")
-const PROFILES = ["Casual","Equilibrado","Optimizador","Bloques","Herramientas","Personaje","Solo manos"]
+const PROFILES = ["Casual","Equilibrado","Optimizador","Bloques","Herramientas","Personaje","Solo manos","Ineficiente","Comercio","Transporte","Agilidad","Manos"]
+var audit := OS.get_cmdline_user_args().has("--audit")
+var opening_only := false
+var samples := []
+var active_cycle := {}
+var manual_hits := 0
 var world: Territory
 var current: String
 var stall: Vector3
@@ -37,12 +42,62 @@ func _initialize() -> void:
 			for j in scene.get_node_property_count(i):
 				if scene.get_node_property_name(i,j) == &"position":
 					stall = scene.get_node_property_value(i,j)
-	assert(stall != Vector3.ZERO)
+				elif scene.get_node_property_name(i,j) == &"transform":
+					stall = scene.get_node_property_value(i,j).origin
+	if stall == Vector3.ZERO:
+		push_error("No se encontró el puesto de venta")
+		player.free()
+		wallet.free()
+		quit(1)
+		return
 	for b in D.BLOCKS.values():
 		var mass := CheeseVolume.new(b.size,D.STEP,D.KINDS[b.kind].density,D.profile(b)).total
 		assert(mass == b.grams)
 		on_field += mass
 	initial = on_field + (0 if farm_only else D.DELIVERY_COUNT*D.DELIVERY_MASS)
+	if audit:
+		var summary := {}
+		for i in [0,1,2,4,7,8,9,10,11]:
+			profile = i
+			p = Progression.new(player.get_node("Inventory").capacity,player.speed,player.sprint_speed)
+			horizon = 7200
+			simulate()
+			assert(samples.size() == 9)
+			if farm_only and (stock or not unlocks.has("grater")):
+				push_error("Objetivo no alcanzado en dos horas: "+PROFILES[i])
+			var ten: Dictionary = samples[3]
+			if farm_only:
+				assert(ten.hands_g < 40 and ten.done.size() < 3 and not stock)
+				summary[PROFILES[i]] = {"manual_hits":manual_hits,"hold_s":roundi(milestones.hold),"hands_10min_g":ten.hands_g,"blocks_10min":ten.done.size(),
+					"knife_s":roundi(unlocks.knife),"grater_s":roundi(unlocks.grater),
+					"last_block_s":roundi(milestones.blueprint),"trips":trips,"grated_g":processed.grated,
+					"gross_cents":p.earned,"remaining_cents":wallet.cents}
+			var goals := milestones.values()
+			for buy in purchases:
+				goals.append(buy.at_s)
+			goals.sort()
+			for sample in samples:
+				sample.next_goal_s = null
+				for at in goals:
+					if at > sample.minute*60:
+						sample.next_goal_s = at-sample.minute*60
+						break
+			var report := {"minutes":samples,"events_s":milestones,"tools_s":unlocks,"trips":trips,"processed_g":processed,"purchases":purchases,"stock_g":stock,"activities":activities}
+			var file := FileAccess.open("res://.godot/atlas_"+PROFILES[i]+".json",FileAccess.WRITE)
+			if not file:
+				push_error("Error escribiendo auditoría")
+				quit(1)
+				return
+			file.store_string(JSON.stringify(report,"  ")+"\n")
+			file.close()
+		if farm_only:
+			var output := FileAccess.open("res://tests/atlas.json",FileAccess.WRITE)
+			output.store_string(JSON.stringify(summary,"  ")+"\n")
+			output.close()
+		player.free()
+		wallet.free()
+		quit()
+		return
 	for duration in [1800.0,float(TARGET_SECONDS)]:
 		if farm_only and duration < TARGET_SECONDS:
 			continue
@@ -54,9 +109,9 @@ func _initialize() -> void:
 			report[PROFILES[i]] = simulate()
 			if horizon == 1800 and OS.get_cmdline_user_args().has("--compare-start"):
 				check_opening(player)
-		var path := "res://tests/campaign.json" if horizon == TARGET_SECONDS else "res://tests/progression.json"
+		var path := "res://.godot/atlas-campaign.json" if horizon == TARGET_SECONDS else "res://.godot/atlas-progression.json"
 		if farm_only:
-			path = "res://tests/farm_only.json"
+			path = "res://.godot/atlas-farm.json"
 		var file := FileAccess.open(path,FileAccess.WRITE)
 		if not file:
 			push_error("No se pudo guardar "+path)
@@ -71,13 +126,14 @@ func _initialize() -> void:
 # Compare every purchase up to and including the original capstone in the same world.
 func check_opening(player: Farmer) -> void:
 	var expanded := purchases.duplicate()
-	var catalog := Progression.CATALOG
-	Progression.CATALOG = Progression.TREE.items
+	opening_only = true
 	p = Progression.new(player.get_node("Inventory").capacity,player.speed,player.sprint_speed)
 	simulate()
-	Progression.CATALOG = catalog
+	opening_only = false
 	var compared := 0
 	for event in purchases:
+		if compared < expanded.size() and p.find(expanded[compared].id) not in p.TREE.items:
+			break
 		assert(compared < expanded.size())
 		var actual: Dictionary = expanded[compared]
 		assert(event.id == actual.id and event.cost == actual.cost and is_equal_approx(event.at_s,actual.at_s))
@@ -89,6 +145,26 @@ func check_opening(player: Farmer) -> void:
 func advance(activity: String, seconds: float) -> bool:
 	var until := time + seconds
 	var step := minf(until,horizon)-time
+	if audit and current:
+		for minute in [1,3,5,10,15,20,30,45,60]:
+			var elapsed: float = minute*60-time
+			if elapsed < 0 or elapsed >= step:
+				continue
+			var g := initial-stock
+			if activity == "extract":
+				g += active_cycle.yields_g[floori(elapsed/active_cycle.seconds_per_hit)]
+			var prev: Dictionary = samples.back() if samples else {"g":0,"minute":0}
+			var stats := p.stats(null,"knife" if p.level("knife") else "hands")
+			var t: HarvestTool = stats.tool
+			var walking: float = activities.get("walk",0)+activities.get("return",0)
+			if activity in ["walk","return"]:
+				walking += elapsed
+			samples.append({"minute":minute,"cents":wallet.cents,"gross_cents":p.earned,"g":g,
+				"g_min":float(g-prev.g)/(minute-prev.minute),"capacity":stats.capacity,
+				"hands_g":p.stats(null,"hands").tool.power_g, "power":D.power(t.power_g,D.BLOCKS[current].kind,t.resistance_factor) if stock else 0,
+				"tools":unlocks.keys(),"skills":p.levels.keys().filter(func(id): return not p.find(id).tool),
+				"done":world.blocks("farm").filter(func(id): return not world.left[id]),
+				"trips":trips,"walk_s":walking})
 	activities[activity] = activities.get(activity,0.0)+step
 	time += step
 	return until <= horizon
@@ -96,7 +172,8 @@ func advance(activity: String, seconds: float) -> bool:
 func plan(extra: Upgrade = null, remaining := 2147483647) -> Dictionary:
 	var kind: String = D.BLOCKS[current].kind
 	var knife: HarvestTool = p.stats(extra,"knife").tool
-	var grater: HarvestTool = p.stats(extra,"grater").tool
+	var grating := p.stats(extra,"grater")
+	var grater: HarvestTool = grating.tool
 	var can_cut := p.level("knife") > 0 or extra == p.find("knife")
 	var can_grate := p.level("grater") > 0 or extra == p.find("grater")
 	var s := p.stats(extra,"knife" if can_cut else "hands")
@@ -104,9 +181,8 @@ func plan(extra: Upgrade = null, remaining := 2147483647) -> Dictionary:
 	var grams := mini(s.capacity,remaining)
 	var yields_g := PackedInt32Array([0])
 	var collected := 0
-	var base_power := tool.power_g - tool.practice_bonus(p.hand_grams)
 	while collected < grams:
-		collected += D.power(base_power + tool.practice_bonus(p.hand_grams+collected),kind,can_cut)
+		collected += D.power(tool.power_g,kind,tool.resistance_factor)
 		yields_g.append(mini(grams,collected))
 	var hits := yields_g.size()-1
 	var travel: float = maxf(0.0,distance_m*(1.4 if profile == 0 else 1.08)-s.counter)/(s.sprint if profile == 2 else s.speed)
@@ -124,7 +200,7 @@ func plan(extra: Upgrade = null, remaining := 2147483647) -> Dictionary:
 		var bonus: int = s.bonus + (s.full if grams == s.capacity else 0)
 		var price := Market.quote({D.product(kind,Progression.RAW):grams-cut, D.product(kind,knife.output):cut-grated, D.product(kind,grater.output):grated},bonus,s.processed)
 		# Walking during processing shortens only the outbound trip.
-		var overlap := minf(travel,(cut_time+grate_time)*s.work_move)
+		var overlap := minf(travel,(cut_time*s.work_move+grate_time*grating.work_move)*s.speed/(s.sprint if profile == 2 else s.speed))
 		var rate := price/(duration+cut_time+grate_time+swap-overlap)
 		best.rates[["raw","cut","grated"][mode]] = rate*.6
 		if rate > best.rate:
@@ -137,15 +213,19 @@ func choice() -> Upgrade:
 	var best: Upgrade
 	var score := -INF
 	for u in p.CATALOG:
-		if not p.available(u):
+		if (opening_only and u not in p.TREE.items) or not p.available(u):
 			continue
 		var rank := -float(p.price(u))
 		if u.tool:
-			rank *= [.24,.22,.15,.22,.055,.55][profile]
+			rank *= [.24,.22,.15,.22,.055,.55,0,.72,.22,.22,.22,.22][profile]
 		elif u.id.begins_with("bag"):
 			rank *= .28 if profile in [0,3] else .55
 		elif profile == 2 and u.modifiers.has("power_pct"):
 			rank *= .33
+		if profile == 7 and (u.id.begins_with("bag") or u.modifiers.has("power_pct")):
+			rank *= 2.5
+		if profile >= 8 and u.constellation == ["commerce","transport","agility","manual"][profile-8]:
+			rank *= .28
 		if rank > score:
 			best = u
 			score = rank
@@ -165,6 +245,9 @@ func track_gap() -> void:
 		gap_start = time
 
 func simulate() -> Dictionary:
+	manual_hits = 0
+	samples = []
+	current = ""
 	wallet.cents = 0
 	stock = initial
 	time = 0
@@ -181,7 +264,10 @@ func simulate() -> Dictionary:
 		minutes.append({"minute":i+1,"cents":0})
 	world = Territory.new(p)
 	milestones = {}
-	world.finished.connect(func(id): milestones[id] = time)
+	world.finished.connect(func(id):
+		milestones[id] = time
+		if id == D.HOLD_BLOCK:
+			milestones.hold = time)
 	world.awarded.connect(func(id): milestones[id] = time)
 	world.unlocked.connect(func(id): milestones["open_"+id] = time)
 	advance("orientation",40 if profile == 0 else 5 if profile == 2 else 28)
@@ -197,6 +283,7 @@ func simulate() -> Dictionary:
 			current = options.back() if profile in [2,4] else options.front()
 		distance_m = stall.distance_to(D.DELIVERY_POS if delivery else D.BLOCKS[current].pos)
 		var cycle := plan(null,world.delivery_left() if delivery else world.left[current])
+		active_cycle = cycle
 		if trips and not advance("return",cycle.travel):
 			break
 		if not advance("aim",cycle.aim):
@@ -205,6 +292,8 @@ func simulate() -> Dictionary:
 		if not advance("extract",cycle.extract):
 			stock -= cycle.yields_g[floori((time-start)/cycle.seconds_per_hit)]
 			break
+		if not milestones.has("hold"):
+			manual_hits += cycle.yields_g.size()-1
 		stock -= cycle.grams
 		var previous := p.stats()
 		if delivery:
@@ -218,8 +307,6 @@ func simulate() -> Dictionary:
 			cycle.price = Market.quote({D.product(kind,Progression.RAW):cycle.grams-cycle.cut,
 				D.product(kind,p.find("knife").tool.output):cycle.cut-cycle.grated,
 				D.product(kind,p.find("grater").tool.output):cycle.grated},rate,after.processed)
-		if not p.level("knife"):
-			p.practice(cycle.grams)
 		start = time
 		if not advance("cut",cycle.cut_time):
 			var tool := p.stats(null,"knife").tool as HarvestTool
@@ -252,7 +339,7 @@ func simulate() -> Dictionary:
 				break
 			invested += cost
 			var gain: float = plan().rate-before
-			purchases.append({"id":u.id,"capacity_g":p.stats().capacity,"level":p.level(u.id),"at_s":time,"cost":cost,"euros_min_after":plan().rates,"payback_s":cost/gain if gain>0 else null})
+			purchases.append({"id":u.id,"star":u.constellation,"capacity_g":p.stats().capacity,"level":p.level(u.id),"at_s":time,"cost":cost,"euros_min_after":plan().rates,"payback_s":cost/gain if gain>0 else null})
 			if u.tool:
 				unlocks[u.id] = time
 			track_gap()

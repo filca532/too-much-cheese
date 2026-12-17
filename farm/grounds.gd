@@ -108,7 +108,7 @@ func setup(world) -> void:
 	sign_at(Vector3(0,2.75,-18.8),D.ZONES.pass.name+"   ·   "+("J para viajar" if world.opened.has("pass") else "Próximamente"))
 
 func set_workshop(open: bool) -> void:
-	board.text = "Robótica   ·   "+("Abierto" if open else "Granja al %d %%" % (D.WORKSHOP.progress*100))
+	board.text = "Taller del poblado   ·   "+("Abierto" if open else "Granja al %d %%" % (D.WORKSHOP.progress*100))
 	if open and is_instance_valid(workshop):
 		workshop.queue_free()
 

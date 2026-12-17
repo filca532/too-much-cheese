@@ -89,7 +89,7 @@ func carve(point: Vector3, tool: HarvestTool, space: int) -> int:
 	if slicing:
 		# Thin across the blade, long along the camera ray.
 		var axes := tool.orientation
-		span = (axes.x.abs()*.45 + axes.y.abs()*1.25 + axes.z.abs()*2.2*tool.depth)*(radius+1.5)
+		span = (axes.x.abs()*.45*tool.width + axes.y.abs()*1.25 + axes.z.abs()*2.2*tool.depth)*(radius+1.5)
 	var lo := Vector3i((center-span).ceil()).max(Vector3i.ZERO)
 	var hi := Vector3i((center+span).floor()).min(size-Vector3i.ONE)
 	var distances := PackedFloat32Array()
@@ -106,7 +106,7 @@ func carve(point: Vector3, tool: HarvestTool, space: int) -> int:
 				var d := delta.abs()[delta.abs().max_axis_index()] if tool.pattern == HarvestTool.Pattern.BOX else delta.length()
 				if slicing:
 					var local := (Vector3(p)-center)*tool.orientation
-					d = (local / Vector3(.45,1.25,2.2*tool.depth)).length()
+					d = (local / Vector3(.45*tool.width,1.25,2.2*tool.depth)).length()
 				else:
 					d *= 1.0 + 0.12*_noise.get_noise_3dv(Vector3(p)+phase)
 				if d <= radius and solid(p):

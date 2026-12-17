@@ -5,6 +5,10 @@ extends Node3D
 
 const D = preload("res://data/world.gd")
 const Territory = preload("res://systems/territory.gd")
+const SaleProfile = preload("res://data/sale_profile.gd")
+@export var sale_profile: SaleProfile = preload("res://data/sale_feedback.tres")
+const Feedback = preload("res://systems/sale_feedback.gd")
+var feedback: Feedback
 var order_sign: Label3D
 var world: Territory
 var store := preload("res://systems/save.gd").new()
@@ -38,7 +42,17 @@ func _input(event: InputEvent) -> void:
 		_apply_graphics()
 
 func _apply_graphics() -> void:
-	var ink: MeshInstance3D = $Player/Camera/Ink
+	var ink: MeshInstance3D = $Player/Camera.get_node_or_null("Ink")
+	if not ink:
+		ink = MeshInstance3D.new()
+		ink.name = "Ink"
+		var quad := QuadMesh.new()
+		quad.size = Vector2(2,2)
+		ink.mesh = quad
+		ink.material_override = preload("res://art/ink.tres")
+		ink.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+		ink.extra_cull_margin = 16384
+		$Player/Camera.add_child(ink)
 	ink.visible = outlines > 0 and RenderingServer.get_current_rendering_method() == "forward_plus"
 	ink.material_override.set_shader_parameter("quality", .48 if outlines == 1 else 1.0)
 	for child in get_children():
@@ -64,6 +78,8 @@ func _ready() -> void:
 			set_physics_process(false)
 			get_tree().change_scene_to_file.call_deferred(destination)
 			return
+	player.hold_unlocked = world.left[D.HOLD_BLOCK] == 0
+	player.apply_settings()
 	grounds = Grounds.new()
 	journal = Journal.new()
 	add_child(grounds)
@@ -73,6 +89,8 @@ func _ready() -> void:
 			continue
 		var block: CheeseBlock = preload("res://cheese/block.tscn").instantiate()
 		block.configure(id)
+		if world.legacy:
+			block.grams_per_voxel = 1
 		block.name = {"meadow":"Large","mill":"Small"}.get(id,id)
 		block.locked = not world.opened.has(id)
 		block.restored = world.fields.get(id)
@@ -80,6 +98,10 @@ func _ready() -> void:
 		block.traces.connect(func(): residual[block.block_id] = block)
 		block.removed.connect(_removed.bind(block))
 		add_child(block)
+	var audio = $Player/Camera/Hands.foley
+	world.passive_acquired.connect(func(_id): get_tree().create_timer(.38).timeout.connect(audio.cue.bind("gift")))
+	world.finished.connect(func(_id): audio.cue("finish"))
+	world.awarded.connect(func(_id): audio.cue("zone"))
 	world.unlocked.connect(_unlock)
 	world.finished.connect(_finish)
 	world.awarded.connect(_reward)
@@ -89,6 +111,12 @@ func _ready() -> void:
 	_apply_graphics()
 	$HUD.bind(player, market)
 	market.sold.connect(player.progress.record)
+	feedback = Feedback.new()
+	add_child(feedback)
+	feedback.setup($Stall,player,$HUD,sale_profile)
+	market.completed.connect(func(sale):
+		if sale.record:
+			request_save())
 	player.progress.updated.connect(func():
 		var stats := player.progress.stats()
 		market.bonus_percent = stats.bonus
@@ -117,7 +145,15 @@ func _ready() -> void:
 func _removed(n: int, block: CheeseBlock) -> void:
 	var id := block.block_id
 	world.fields[id] = block.volume
-	world.remove(id,n)
+	var previous: int = world.left[id]
+	if world.remove(id,n) and D.DISCOVERIES.has(id):
+		var secret: Dictionary = D.DISCOVERIES[id]
+		var threshold := roundi(block.volume.total*(1.0-secret.fraction))
+		if previous > threshold and world.left[id] <= threshold:
+			$HUD.banner(secret.name,"Hallazgo en "+D.BLOCKS[id].name,"star")
+			$Player/Camera/Hands.foley.cue("gold")
+			block.golden = true
+			request_save()
 
 func _unlock(id: String) -> void:
 	if blocks.has(id):
@@ -130,7 +166,7 @@ func _reward(id: String) -> void:
 		_queue_delivery.call_deferred()
 	if id == "workshop" and world.active == "farm":
 		grounds.set_workshop(true)
-		$HUD.banner("Taller de robótica abierto","Visita la casa del tejado rojo","star")
+		$HUD.banner("Taller del poblado abierto","Visita la casa del tejado rojo","star")
 	request_save()
 
 func _queue_delivery() -> void:
@@ -172,6 +208,10 @@ func _delivery_removed(n: int, block: CheeseBlock) -> void:
 	request_save()
 
 func _finish(id: String) -> void:
+	var just_unlocked: bool = not $Player.hold_unlocked and id == D.HOLD_BLOCK
+	if just_unlocked:
+		$Player.hold_unlocked = true
+		$Player.apply_settings()
 	var b: Dictionary = D.BLOCKS[id]
 	var gift: Dictionary = D.GIFTS[b.passive]
 	residual.erase(id)
@@ -187,12 +227,17 @@ func _finish(id: String) -> void:
 	var burst := preload("res://tools/crumbs.tscn").instantiate()
 	add_child(burst)
 	burst.position = b.pos+Vector3.UP*.45
-	burst.amount = 65
+	burst.amount = maxi(1,roundi(28*float($Player.settings.particles)))
+	burst.visible = $Player.settings.particles > 0
 	burst.lifetime = 1.15
 	burst.finished.connect(burst.queue_free)
 	burst.emitting = true
 	var zone: Dictionary = D.ZONES[b.zone]
 	var extra: String = zone.prize if world.rewards.has(zone.reward) else "%s · %d %%" % [zone.name,world.progress(b.zone)*100]
+	if just_unlocked:
+		extra = "Mantén el clic para extraer" if $Player.probe.continuous_enabled else "Clic continuo disponible en Ajustes"
+	elif id == "meadow" and not $Player.hold_unlocked:
+		extra = "Clic continuo al completar el Cheddar del Henil"
 	$HUD.banner(b.name+"   ·   "+gift.name,gift.effect+"   /   "+extra,gift.icon)
 	if b.zone == "farm" and world.delivery_left():
 		$HUD._show_notice("Pedidos de parmesano detrás del Molino",6)
@@ -280,6 +325,7 @@ func _physics_process(delta: float) -> void:
 		var n := chosen.gather(eye,tool,player.bag)
 		if n:
 			probe._cooldown = tool.interval
+			probe.source_block = chosen
 			probe.harvested.emit(tool,point,n)
 			if residual.is_empty():
 				$HUD.guide(point,INF)

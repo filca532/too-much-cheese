@@ -4,7 +4,12 @@
 [ext_resource type="Resource" path="res://data/cut.tres" id="2"]
 [ext_resource type="Resource" path="res://data/grated.tres" id="3"]
 
+[ext_resource type="PackedScene" path="res://tools/crumbs.tscn" id="4"]
+
 [resource]
+particles = ExtResource("4")
+shaving = true
+scatter = 0.32
 script = ExtResource("1")
 power_g = 0
 radius = 0.1

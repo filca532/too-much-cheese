@@ -1,13 +1,12 @@
-[gd_resource type="Resource" script_class="HarvestTool" format=3]
+[gd_resource type="Resource" script_class="HarvestTool" format=3 uid="uid://cjk35wyocjp83"]
 
-[ext_resource type="Script" path="res://tools/tool.gd" id="1"]
+[ext_resource type="Script" uid="uid://xb2d7oywryff" path="res://tools/tool.gd" id="1"]
 [ext_resource type="PackedScene" path="res://tools/crumbs.tscn" id="2"]
 
 [resource]
 script = ExtResource("1")
 power_g = 1
 strength_scale_g = 10
-practice_thresholds_g = [10, 22, 34, 46, 56, 68, 78, 88, 98, 500, 2200, 5500]
 radius = 0.047
 reach = 1.5
 interval = 0.5

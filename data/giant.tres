@@ -1,17 +1,21 @@
-[gd_resource type="Resource" script_class="Upgrade" format=3]
+[gd_resource type="Resource" script_class="Upgrade" format=3 uid="uid://cmmhqkmqrajnu"]
 
-[ext_resource type="Script" path="res://data/upgrade.gd" id="1"]
-[ext_resource type="Texture2D" path="res://data/icons/star.svg" id="2"]
+[ext_resource type="Script" uid="uid://tgmijunl7gri" path="res://data/upgrade.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cft2e6fioiayh" path="res://data/icons/star.svg" id="2"]
 
 [resource]
 script = ExtResource("1")
 id = "giant"
 title = "Fuerza colosal"
-description = "Alcanza el centro del bloque con menos golpes."
+description = "+6 g por golpe con las manos. Alcance +0,4 m."
 icon = ExtResource("2")
-category = "Fuerza"
-position = Vector2(-330, 680)
+category = "Superficie"
+constellation = "manual"
+scope = "hands"
+track = "giant"
+depth = 3
+position = Vector2(185, 235)
 base_cents = 47500
-dependencies = ["force"]
-modifiers = {"power_pct":95,"reach_m":0.4}
+dependencies = ["area","force"]
+modifiers = {"power_pct":60,"reach_m":0.4}
 special = true

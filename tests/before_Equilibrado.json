@@ -1,0 +1,828 @@
+{
+  "activities": {
+    "aim": 76.3086860445344,
+    "cut": 275.666666666666,
+    "depleted": 5305.99491175371,
+    "extract": 744.083333333334,
+    "grate": 224.833333333335,
+    "orientation": 28.0,
+    "return": 94.1225358822919,
+    "sell": 74.2000000000013,
+    "shop": 263.343794268279,
+    "swap": 18.0,
+    "walk": 95.4467387178516
+  },
+  "events_s": {
+    "blueprint": 1887.33848526284,
+    "hay": 579.577388728858,
+    "meadow": 136.166050346692,
+    "mill": 308.795375693115,
+    "open_hay": 136.166050346692,
+    "open_mill": 136.166050346692,
+    "open_peak": 579.577388728858,
+    "open_ridge": 308.795375693115,
+    "peak": 1887.33848526284,
+    "ridge": 1020.22202547394,
+    "workshop": 1359.08912377408
+  },
+  "minutes": [
+    {
+      "capacity": 100,
+      "cents": 100,
+      "done": [],
+      "g": 100,
+      "g_min": 100.0,
+      "gross_cents": 100,
+      "minute": 1,
+      "next_goal_s": 0.557536168893179,
+      "power": 10,
+      "skills": [],
+      "tools": [
+        "hands"
+      ],
+      "trips": 1,
+      "walk_s": 1.32420283555985
+    },
+    {
+      "capacity": 400,
+      "cents": 71,
+      "done": [
+        "meadow"
+      ],
+      "g": 966,
+      "g_min": 433.0,
+      "gross_cents": 911,
+      "minute": 3,
+      "next_goal_s": 23.4168418387035,
+      "power": 13,
+      "skills": [
+        "bag",
+        "power",
+        "bag2",
+        "speed",
+        "sale",
+        "reach",
+        "bag3"
+      ],
+      "tools": [
+        "hands"
+      ],
+      "trips": 5,
+      "walk_s": 15.5850539088249
+    },
+    {
+      "capacity": 600,
+      "cents": 441,
+      "done": [
+        "meadow"
+      ],
+      "g": 2535,
+      "g_min": 784.5,
+      "gross_cents": 2691,
+      "minute": 5,
+      "next_goal_s": 8.7953756931152,
+      "power": 15,
+      "skills": [
+        "bag",
+        "power",
+        "bag2",
+        "speed",
+        "sale",
+        "reach",
+        "bag3",
+        "move",
+        "press",
+        "tempo",
+        "discount",
+        "bag4"
+      ],
+      "tools": [
+        "hands"
+      ],
+      "trips": 9,
+      "walk_s": 30.5045952387479
+    },
+    {
+      "capacity": 1050,
+      "cents": 3464,
+      "done": [
+        "meadow",
+        "mill",
+        "hay"
+      ],
+      "g": 11377,
+      "g_min": 1768.4,
+      "gross_cents": 12714,
+      "minute": 10,
+      "next_goal_s": 72.4889053900737,
+      "power": 19,
+      "skills": [
+        "bag",
+        "power",
+        "bag2",
+        "speed",
+        "sale",
+        "reach",
+        "bag3",
+        "move",
+        "press",
+        "tempo",
+        "discount",
+        "bag4",
+        "trade",
+        "bag5",
+        "expert",
+        "swift",
+        "stride",
+        "deli",
+        "cut"
+      ],
+      "tools": [
+        "hands"
+      ],
+      "trips": 19,
+      "walk_s": 51.0468571982345
+    },
+    {
+      "capacity": 2550,
+      "cents": 3217,
+      "done": [
+        "meadow",
+        "mill",
+        "hay"
+      ],
+      "g": 26102,
+      "g_min": 2945.0,
+      "gross_cents": 50577,
+      "minute": 15,
+      "next_goal_s": 120.222025473944,
+      "power": 69,
+      "skills": [
+        "bag",
+        "power",
+        "bag2",
+        "speed",
+        "sale",
+        "reach",
+        "bag3",
+        "move",
+        "press",
+        "tempo",
+        "discount",
+        "bag4",
+        "trade",
+        "bag5",
+        "expert",
+        "swift",
+        "stride",
+        "deli",
+        "cut",
+        "bag6",
+        "depth",
+        "grate",
+        "fair",
+        "bag7",
+        "force"
+      ],
+      "tools": [
+        "hands",
+        "knife"
+      ],
+      "trips": 29,
+      "walk_s": 84.9950208976223
+    },
+    {
+      "capacity": 2550,
+      "cents": 34631,
+      "done": [
+        "meadow",
+        "mill",
+        "hay",
+        "ridge"
+      ],
+      "g": 46747,
+      "g_min": 4129.0,
+      "gross_cents": 139241,
+      "minute": 20,
+      "next_goal_s": 8.06716980722126,
+      "power": 68,
+      "skills": [
+        "bag",
+        "power",
+        "bag2",
+        "speed",
+        "sale",
+        "reach",
+        "bag3",
+        "move",
+        "press",
+        "tempo",
+        "discount",
+        "bag4",
+        "trade",
+        "bag5",
+        "expert",
+        "swift",
+        "stride",
+        "deli",
+        "cut",
+        "bag6",
+        "depth",
+        "grate",
+        "fair",
+        "bag7",
+        "force",
+        "artisan"
+      ],
+      "tools": [
+        "hands",
+        "knife",
+        "grater"
+      ],
+      "trips": 37,
+      "walk_s": 119.07118509662
+    },
+    {
+      "capacity": 5050,
+      "cents": 115878,
+      "done": [
+        "meadow",
+        "mill",
+        "hay",
+        "ridge"
+      ],
+      "g": 99847,
+      "g_min": 5310.0,
+      "gross_cents": 627988,
+      "minute": 30,
+      "next_goal_s": 7.97591059715955,
+      "power": 114,
+      "skills": [
+        "bag",
+        "power",
+        "bag2",
+        "speed",
+        "sale",
+        "reach",
+        "bag3",
+        "move",
+        "press",
+        "tempo",
+        "discount",
+        "bag4",
+        "trade",
+        "bag5",
+        "expert",
+        "swift",
+        "stride",
+        "deli",
+        "cut",
+        "bag6",
+        "depth",
+        "grate",
+        "fair",
+        "bag7",
+        "force",
+        "artisan",
+        "merchant",
+        "bag8",
+        "giant",
+        "rhythm",
+        "master"
+      ],
+      "tools": [
+        "hands",
+        "knife",
+        "grater"
+      ],
+      "trips": 49,
+      "walk_s": 175.469656699439
+    },
+    {
+      "capacity": 5050,
+      "cents": 102559,
+      "done": [
+        "meadow",
+        "mill",
+        "hay",
+        "ridge",
+        "peak"
+      ],
+      "g": 110135,
+      "g_min": 685.866666666667,
+      "gross_cents": 776669,
+      "minute": 45,
+      "next_goal_s": null,
+      "power": 0,
+      "skills": [
+        "bag",
+        "power",
+        "bag2",
+        "speed",
+        "sale",
+        "reach",
+        "bag3",
+        "move",
+        "press",
+        "tempo",
+        "discount",
+        "bag4",
+        "trade",
+        "bag5",
+        "expert",
+        "swift",
+        "stride",
+        "deli",
+        "cut",
+        "bag6",
+        "depth",
+        "grate",
+        "fair",
+        "bag7",
+        "force",
+        "artisan",
+        "merchant",
+        "bag8",
+        "giant",
+        "rhythm",
+        "master",
+        "prado_cut"
+      ],
+      "tools": [
+        "hands",
+        "knife",
+        "grater"
+      ],
+      "trips": 53,
+      "walk_s": 189.569274600144
+    },
+    {
+      "capacity": 5050,
+      "cents": 102559,
+      "done": [
+        "meadow",
+        "mill",
+        "hay",
+        "ridge",
+        "peak"
+      ],
+      "g": 110135,
+      "g_min": 0.0,
+      "gross_cents": 776669,
+      "minute": 60,
+      "next_goal_s": null,
+      "power": 0,
+      "skills": [
+        "bag",
+        "power",
+        "bag2",
+        "speed",
+        "sale",
+        "reach",
+        "bag3",
+        "move",
+        "press",
+        "tempo",
+        "discount",
+        "bag4",
+        "trade",
+        "bag5",
+        "expert",
+        "swift",
+        "stride",
+        "deli",
+        "cut",
+        "bag6",
+        "depth",
+        "grate",
+        "fair",
+        "bag7",
+        "force",
+        "artisan",
+        "merchant",
+        "bag8",
+        "giant",
+        "rhythm",
+        "master",
+        "prado_cut"
+      ],
+      "tools": [
+        "hands",
+        "knife",
+        "grater"
+      ],
+      "trips": 53,
+      "walk_s": 189.569274600144
+    }
+  ],
+  "processed_g": {
+    "cut": 96349,
+    "grated": 71038
+  },
+  "purchases": [
+    {
+      "at_s": 60.5575361688932,
+      "capacity_g": 150,
+      "cost": 50,
+      "euros_min_after": {
+        "raw": 5.83528709022579
+      },
+      "id": "bag",
+      "level": 1,
+      "payback_s": 31.360875921301
+    },
+    {
+      "at_s": 68.3908695022265,
+      "capacity_g": 150,
+      "cost": 50,
+      "euros_min_after": {
+        "raw": 6.08173623565695
+      },
+      "id": "power",
+      "level": 1,
+      "payback_s": 121.728967440788
+    },
+    {
+      "at_s": 91.0226085066795,
+      "capacity_g": 250,
+      "cost": 125,
+      "euros_min_after": {
+        "raw": 7.34451454451164
+      },
+      "id": "bag2",
+      "level": 1,
+      "payback_s": 59.3928478768563
+    },
+    {
+      "at_s": 119.279347511133,
+      "capacity_g": 250,
+      "cost": 75,
+      "euros_min_after": {
+        "raw": 8.83085087744469
+      },
+      "id": "speed",
+      "level": 1,
+      "payback_s": 44.6643648169715
+    },
+    {
+      "at_s": 127.112680844466,
+      "capacity_g": 250,
+      "cost": 80,
+      "euros_min_after": {
+        "raw": 9.36070193009137
+      },
+      "id": "sale",
+      "level": 1,
+      "payback_s": 90.5914969126383
+    },
+    {
+      "at_s": 146.723586515586,
+      "capacity_g": 250,
+      "cost": 150,
+      "euros_min_after": {
+        "raw": 9.88394510402257
+      },
+      "id": "reach",
+      "level": 1,
+      "payback_s": 396.231972353648
+    },
+    {
+      "at_s": 172.205630843811,
+      "capacity_g": 400,
+      "cost": 310,
+      "euros_min_after": {
+        "raw": 11.421053864057
+      },
+      "id": "bag3",
+      "level": 1,
+      "payback_s": 94.4191813745869
+    },
+    {
+      "at_s": 203.416841838704,
+      "capacity_g": 400,
+      "cost": 175,
+      "euros_min_after": {
+        "raw": 11.6958080180036
+      },
+      "id": "move",
+      "level": 1,
+      "payback_s": 382.159827219315
+    },
+    {
+      "at_s": 211.141479519863,
+      "capacity_g": 400,
+      "cost": 200,
+      "euros_min_after": {
+        "raw": 12.2550001571198
+      },
+      "id": "press",
+      "level": 1,
+      "payback_s": 214.595291324461
+    },
+    {
+      "at_s": 240.653142625488,
+      "capacity_g": 400,
+      "cost": 245,
+      "euros_min_after": {
+        "raw": 13.7839470780322
+      },
+      "id": "tempo",
+      "level": 1,
+      "payback_s": 96.144606453881
+    },
+    {
+      "at_s": 248.377780306647,
+      "capacity_g": 400,
+      "cost": 250,
+      "euros_min_after": {
+        "raw": 13.7839470780322
+      },
+      "id": "discount",
+      "level": 1,
+      "payback_s": null
+    },
+    {
+      "at_s": 294.405635503405,
+      "capacity_g": 600,
+      "cost": 540,
+      "euros_min_after": {
+        "raw": 16.5737229007609
+      },
+      "id": "bag4",
+      "level": 1,
+      "payback_s": 151.56697938684
+    },
+    {
+      "at_s": 319.750631942363,
+      "capacity_g": 650,
+      "cost": 480,
+      "euros_min_after": {
+        "raw": 17.6764160203565
+      },
+      "id": "trade",
+      "level": 1,
+      "payback_s": 303.604200091306
+    },
+    {
+      "at_s": 376.106847613749,
+      "capacity_g": 1050,
+      "cost": 1250,
+      "euros_min_after": {
+        "raw": 21.7535118124262
+      },
+      "id": "bag5",
+      "level": 1,
+      "payback_s": 377.154237401495
+    },
+    {
+      "at_s": 383.831485294908,
+      "capacity_g": 1050,
+      "cost": 720,
+      "euros_min_after": {
+        "raw": 26.2600805318719
+      },
+      "id": "expert",
+      "level": 1,
+      "payback_s": 95.8600715741728
+    },
+    {
+      "at_s": 421.121911971181,
+      "capacity_g": 1050,
+      "cost": 920,
+      "euros_min_after": {
+        "raw": 29.7861691485942
+      },
+      "id": "swift",
+      "level": 1,
+      "payback_s": 156.547398548686
+    },
+    {
+      "at_s": 454.912338647453,
+      "capacity_g": 1050,
+      "cost": 950,
+      "euros_min_after": {
+        "raw": 30.1057017655501
+      },
+      "id": "stride",
+      "level": 1,
+      "payback_s": 1783.8554493443
+    },
+    {
+      "at_s": 488.328039827607,
+      "capacity_g": 1050,
+      "cost": 1300,
+      "euros_min_after": {
+        "raw": 30.1057017655501
+      },
+      "id": "deli",
+      "level": 1,
+      "payback_s": null
+    },
+    {
+      "at_s": 521.743741007762,
+      "capacity_g": 1050,
+      "cost": 1380,
+      "euros_min_after": {
+        "raw": 30.1057017655501
+      },
+      "id": "cut",
+      "level": 1,
+      "payback_s": null
+    },
+    {
+      "at_s": 672.488905390074,
+      "capacity_g": 1050,
+      "cost": 6460,
+      "euros_min_after": {
+        "cut": 89.1079624284958,
+        "raw": 56.0412222663709
+      },
+      "id": "knife",
+      "level": 1,
+      "payback_s": 66.6152121384671
+    },
+    {
+      "at_s": 700.443621509386,
+      "capacity_g": 1550,
+      "cost": 2800,
+      "euros_min_after": {
+        "cut": 102.588175670768,
+        "raw": 65.4323611753156
+      },
+      "id": "bag6",
+      "level": 1,
+      "payback_s": 124.627108622568
+    },
+    {
+      "at_s": 734.131670962031,
+      "capacity_g": 1550,
+      "cost": 1550,
+      "euros_min_after": {
+        "cut": 114.281726247506,
+        "raw": 76.0320316958576
+      },
+      "id": "depth",
+      "level": 1,
+      "payback_s": 79.5310195904086
+    },
+    {
+      "at_s": 741.758237378072,
+      "capacity_g": 1550,
+      "cost": 2100,
+      "euros_min_after": {
+        "cut": 114.281726247506,
+        "raw": 76.0320316958576
+      },
+      "id": "grate",
+      "level": 1,
+      "payback_s": null
+    },
+    {
+      "at_s": 772.77962016405,
+      "capacity_g": 1550,
+      "cost": 3600,
+      "euros_min_after": {
+        "cut": 119.770121538567,
+        "raw": 79.8955961060978
+      },
+      "id": "fair",
+      "level": 1,
+      "payback_s": 393.557658559716
+    },
+    {
+      "at_s": 850.590635689907,
+      "capacity_g": 2550,
+      "cost": 12600,
+      "euros_min_after": {
+        "cut": 135.337618595348,
+        "raw": 94.9426380488023
+      },
+      "id": "bag7",
+      "level": 1,
+      "payback_s": 485.627199570072
+    },
+    {
+      "at_s": 892.278685142552,
+      "capacity_g": 2550,
+      "cost": 9000,
+      "euros_min_after": {
+        "cut": 155.065150236802,
+        "raw": 117.227851939567
+      },
+      "id": "force",
+      "level": 1,
+      "payback_s": 273.729126286275
+    },
+    {
+      "at_s": 1068.33941907444,
+      "capacity_g": 2550,
+      "cost": 42750,
+      "euros_min_after": {
+        "cut": 163.879668774117,
+        "grated": 293.443919252633,
+        "raw": 121.844567228714
+      },
+      "id": "grater",
+      "level": 1,
+      "payback_s": 197.971276067801
+    },
+    {
+      "at_s": 1122.92419145738,
+      "capacity_g": 2550,
+      "cost": 14500,
+      "euros_min_after": {
+        "cut": 184.83701968761,
+        "grated": 355.527291737068,
+        "raw": 121.844567228714
+      },
+      "id": "artisan",
+      "level": 1,
+      "payback_s": 140.134139816281
+    },
+    {
+      "at_s": 1208.06716980722,
+      "capacity_g": 2550,
+      "cost": 40000,
+      "euros_min_after": {
+        "cut": 198.958205002027,
+        "grated": 382.664770724052,
+        "raw": 121.844567228714
+      },
+      "id": "merchant",
+      "level": 1,
+      "payback_s": 884.385760796387
+    },
+    {
+      "at_s": 1331.96835412397,
+      "capacity_g": 5050,
+      "cost": 75000,
+      "euros_min_after": {
+        "cut": 234.202938245976,
+        "grated": 440.220162157315,
+        "raw": 150.900339143347
+      },
+      "id": "bag8",
+      "level": 1,
+      "payback_s": 781.855511349936
+    },
+    {
+      "at_s": 1406.31562650691,
+      "capacity_g": 5050,
+      "cost": 47500,
+      "euros_min_after": {
+        "cut": 268.506679199451,
+        "grated": 482.339538560656,
+        "raw": 186.005296679723
+      },
+      "id": "giant",
+      "level": 1,
+      "payback_s": 676.648194576306
+    },
+    {
+      "at_s": 1474.83664102821,
+      "capacity_g": 5050,
+      "cost": 55000,
+      "euros_min_after": {
+        "cut": 314.726658363184,
+        "grated": 583.706719886022,
+        "raw": 205.492430974435
+      },
+      "id": "rhythm",
+      "level": 1,
+      "payback_s": 325.549152778324
+    },
+    {
+      "at_s": 1683.74099986532,
+      "capacity_g": 5050,
+      "cost": 190000,
+      "euros_min_after": {
+        "cut": 392.388558309289,
+        "grated": 755.652612315337,
+        "raw": 239.883233279769
+      },
+      "id": "master",
+      "level": 1,
+      "payback_s": 662.999263252913
+    },
+    {
+      "at_s": 1807.97591059716,
+      "capacity_g": 5050,
+      "cost": 162000,
+      "euros_min_after": {
+        "cut": 410.485263053608,
+        "grated": 779.724723280287,
+        "raw": 239.883233279769
+      },
+      "id": "prado_cut",
+      "level": 1,
+      "payback_s": 4037.86772757597
+    }
+  ],
+  "stock_g": 0,
+  "tools_s": {
+    "grater": 1068.33941907444,
+    "hands": 0,
+    "knife": 672.488905390074
+  },
+  "trips": 53
+}

@@ -2,6 +2,7 @@ class_name Wallet
 extends Node
 
 signal changed(balance: int)
+var best_sale := 0
 var cents: int = 0
 
 func credit(amount: int) -> void:

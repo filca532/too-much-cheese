@@ -1,24 +1,18 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://b4syj722rkyyo"]
 
-[ext_resource type="Script" path="res://farm/farm.gd" id="1"]
-[ext_resource type="Script" path="res://farm/landscape.gd" id="2"]
+[ext_resource type="Script" uid="uid://ca06qcvqviv0c" path="res://farm/farm.gd" id="1"]
+[ext_resource type="Script" uid="uid://n2xj760aufgx" path="res://farm/landscape.gd" id="2"]
 [ext_resource type="PackedScene" path="res://farm/stall.tscn" id="4"]
 [ext_resource type="PackedScene" path="res://player/player.tscn" id="5"]
-[ext_resource type="Script" path="res://ui/hud.gd" id="6"]
-
-
-[ext_resource type="Material" path="res://art/ink.tres" id="8"]
-
-[sub_resource type="QuadMesh" id="screen"]
-size = Vector2(2, 2)
+[ext_resource type="Script" uid="uid://wkw6sstprhll" path="res://ui/hud.gd" id="6"]
 
 [sub_resource type="ProceduralSkyMaterial" id="sky_material"]
 sky_top_color = Color(0.49, 0.71, 0.85, 1)
 sky_horizon_color = Color(0.84, 0.88, 0.84, 1)
 sky_curve = 0.43
-sun_angle_max = 0.0
-ground_horizon_color = Color(0.86, 0.94, 0.94, 1)
 ground_bottom_color = Color(0.6, 0.8, 0.57, 1)
+ground_horizon_color = Color(0.86, 0.94, 0.94, 1)
+sun_angle_max = 0.0
 
 [sub_resource type="Sky" id="sky"]
 sky_material = SubResource("sky_material")
@@ -34,44 +28,35 @@ fog_enabled = true
 fog_light_color = Color(0.79, 0.89, 0.94, 1)
 fog_density = 0.009
 
-[node name="Farm" type="Node3D"]
+[node name="Farm" type="Node3D" unique_id=396634760]
 script = ExtResource("1")
 
-[node name="Sky" type="WorldEnvironment" parent="."]
+[node name="Sky" type="WorldEnvironment" parent="." unique_id=1399661688]
 environment = SubResource("env")
 
-[node name="Sun" type="DirectionalLight3D" parent="."]
-rotation_degrees = Vector3(-44, -30, 0)
+[node name="Sun" type="DirectionalLight3D" parent="." unique_id=148958821]
+transform = Transform3D(0.8660254, 0.3473292, -0.3596699, 0, 0.7193398, 0.6946584, 0.5, -0.6015918, 0.6229665, 0, 0, 0)
 light_color = Color(1, 0.97, 0.9, 1)
 light_energy = 1.04
 shadow_enabled = true
 directional_shadow_max_distance = 55.0
 
-[node name="Meadow" type="StaticBody3D" parent="."]
+[node name="Meadow" type="StaticBody3D" parent="." unique_id=729754628]
 script = ExtResource("2")
 
-[node name="Stall" parent="." instance=ExtResource("4")]
-position = Vector3(5.7, 0, -0.6)
-rotation_degrees = Vector3(0, -70, 0)
+[node name="Stall" parent="." unique_id=1128582993 instance=ExtResource("4")]
+transform = Transform3D(0.34202015, 0, -0.9396926, 0, 1, 0, 0.9396926, 0, 0.34202015, 5.7, 0, -0.6)
 
-[node name="Shop" parent="." instance=ExtResource("4")]
-position = Vector3(5.7, 0, 3.35)
-rotation_degrees = Vector3(0, -110, 0)
+[node name="Shop" parent="." unique_id=1868070766 instance=ExtResource("4")]
+transform = Transform3D(-0.34202012, 0, -0.9396926, 0, 1, 0, 0.9396926, 0, -0.34202012, 5.7, 0, 3.35)
 kind = 1
 
-[node name="Tools" parent="." instance=ExtResource("4")]
-position = Vector3(1.2, 0, 7)
-rotation_degrees = Vector3(0, -170, 0)
+[node name="Tools" parent="." unique_id=1628600014 instance=ExtResource("4")]
+transform = Transform3D(-0.9848077, 0, -0.1736483, 0, 1, 0, 0.1736483, 0, -0.9848077, 1.2, 0, 7)
 kind = 2
 
-[node name="Player" parent="." instance=ExtResource("5")]
-position = Vector3(0, 0.03, 2.9)
+[node name="Player" parent="." unique_id=450013705 instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03, 2.9)
 
-[node name="HUD" type="CanvasLayer" parent="."]
+[node name="HUD" type="CanvasLayer" parent="." unique_id=611783767]
 script = ExtResource("6")
-
-[node name="Ink" type="MeshInstance3D" parent="Player/Camera"]
-mesh = SubResource("screen")
-material_override = ExtResource("8")
-cast_shadow = 0
-extra_cull_margin = 16384.0

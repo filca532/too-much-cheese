@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Upgrade" format=3]
+
+[ext_resource type="Script" path="res://data/upgrade.gd" id="1"]
+[ext_resource type="Texture2D" path="res://data/icons/cheese.svg" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "steel"
+title = "Acero templado"
+description = "Reducción de la penalización por dureza +45 %."
+icon = ExtResource("2")
+category = "Acero"
+constellation = "knife"
+scope = "knife"
+track = "steel"
+depth = 1
+position = Vector2(-102, 130)
+base_cents = 3900
+dependencies = []
+modifiers = {"resist_pct":45}
+special = false

@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Upgrade" format=3]
+
+[ext_resource type="Script" path="res://data/upgrade.gd" id="1"]
+[ext_resource type="Texture2D" path="res://data/icons/knife.svg" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "edge"
+title = "Filo I"
+description = "Fuerza +35 %."
+icon = ExtResource("2")
+category = "Filo"
+constellation = "knife"
+scope = "knife"
+track = "edge"
+depth = 1
+position = Vector2(-135, -80)
+base_cents = 1350
+dependencies = []
+modifiers = {"power_pct":35}
+special = false

@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Upgrade" format=3]
+
+[ext_resource type="Script" path="res://data/upgrade.gd" id="1"]
+[ext_resource type="Texture2D" path="res://data/icons/speed.svg" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "dash"
+title = "Zancada larga"
+description = "Carrera +12 %."
+icon = ExtResource("2")
+category = "Carrera"
+constellation = "agility"
+scope = "global"
+track = "dash"
+depth = 2
+position = Vector2(265, -172)
+base_cents = 1700
+dependencies = ["run"]
+modifiers = {"sprint_pct":12}
+special = true

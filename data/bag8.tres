@@ -1,16 +1,20 @@
-[gd_resource type="Resource" script_class="Upgrade" format=3]
+[gd_resource type="Resource" script_class="Upgrade" format=3 uid="uid://blhs8f54axrye"]
 
-[ext_resource type="Script" path="res://data/upgrade.gd" id="1"]
-[ext_resource type="Texture2D" path="res://data/icons/bag.svg" id="2"]
+[ext_resource type="Script" uid="uid://tgmijunl7gri" path="res://data/upgrade.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cpv1jloc3jwme" path="res://data/icons/bag.svg" id="2"]
 
 [resource]
 script = ExtResource("1")
 id = "bag8"
 title = "Mochila reforzada"
-description = "Transporta hasta 5 kg por viaje."
+description = "Capacidad +2500 g."
 icon = ExtResource("2")
-category = "Transporte"
-position = Vector2(-165, 952)
+category = "Bolsas"
+constellation = "transport"
+scope = "global"
+track = "bag8"
+depth = 5
+position = Vector2(-166, 263)
 base_cents = 75000
 dependencies = ["bag7"]
 modifiers = {"capacity_g":2500}

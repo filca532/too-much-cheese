@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Upgrade" format=3]
+
+[ext_resource type="Script" path="res://data/upgrade.gd" id="1"]
+[ext_resource type="Texture2D" path="res://data/icons/move.svg" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "glide"
+title = "A dos manos"
+description = "Marcha al rallar +15 %."
+icon = ExtResource("2")
+category = "En marcha"
+constellation = "grater"
+scope = "grater"
+track = "glide"
+depth = 1
+position = Vector2(0, 144)
+base_cents = 4900
+dependencies = []
+modifiers = {"grate_move_pct":15}
+special = false

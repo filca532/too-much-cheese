@@ -14,7 +14,7 @@ func capture(label: String) -> void:
 		print(label, " calls ", RenderingServer.get_rendering_info(RenderingServer.RENDERING_INFO_TOTAL_DRAW_CALLS_IN_FRAME))
 
 func measure(label: String) -> void:
-	if DisplayServer.get_name() == "headless" or not "--measure" in OS.get_cmdline_user_args():
+	if not "--measure" in OS.get_cmdline_user_args():
 		return
 	for i in 30:
 		await process_frame
@@ -37,9 +37,23 @@ func run() -> void:
 	await capture("start")
 	farm.journal.open()
 	await capture("journal")
+	farm.journal.options = true
+	farm.journal.refresh()
+	await capture("settings")
+	farm.journal.options = false
 	farm.journal.close()
 	player.position = Vector3(0,0,1.22)
 	await capture("focus")
+	assert(player.settings.hold and not player.probe.continuous_enabled)
+	player.apply_settings()
+	Input.action_press("extract")
+	await capture("impact")
+	for i in 34:
+		await physics_frame
+	Input.action_release("extract")
+	assert(player.bag.grams == 1 and block.volume.remaining == 624)
+	player.bag.take_all()
+	print("PASS single press and cosmetic pickup")
 	player.position = Vector3(0,0,2.9)
 	var skin := block._skin
 	for chunk in block._chunks.values():
@@ -70,7 +84,7 @@ func run() -> void:
 	print("cut through publication us ", Time.get_ticks_usec()-start)
 	player.position.z = 1.24
 	await capture("cut")
-	farm.get_node("HUD").banner("Prado   ·   Manos de campo","+10 % de potencia   /   La granja · 20 %","power")
+	farm.get_node("HUD").banner("Prado   ·   Ojo de campo","+0,6 m al recoger restos   /   La granja · 20 %","reach")
 	for frame in 36:
 		await process_frame
 	await capture("banner")
@@ -89,6 +103,38 @@ func run() -> void:
 			await capture(child.get_script().resource_path.get_file().get_basename())
 			child.close()
 	assert(screens == 2)
+	if "--measure" in OS.get_cmdline_user_args():
+		var big: CheeseBlock = farm.blocks.peak
+		while big.updating():
+			await process_frame
+		for id in ["meadow","hay"]:
+			assert(farm.world.remove(id,farm.world.left[id]))
+		assert(player.probe.continuous_enabled)
+		player.settings.hold = false
+		player.apply_settings()
+		assert(not player.probe.continuous_enabled)
+		farm.world.unlock("peak")
+		player.position = Vector3(-7,0,7.3)
+		player.rotation = Vector3.ZERO
+		player.camera.rotation.x = -.14
+		player.bag.take_all()
+		for u in player.progress.TREE.items:
+			player.progress.levels[u.id] = 1
+		player.progress.equip("knife")
+		player.settings.hold = true
+		player.apply_settings()
+		await physics_frame
+		await physics_frame
+		assert(player.probe.target == big and not player.probe.wait_release)
+		var tally := [0]
+		player.probe.harvested.connect(func(_t,_pos,_g): tally[0] += 1)
+		Input.action_press("extract")
+		for i in 3:
+			player.position.x = -7.3+i*.3
+			await measure("continuous "+str(i))
+		Input.action_release("extract")
+		print("continuous hits ",tally[0]," g ",player.bag.grams)
+		assert(tally[0] >= 10 and player.bag.grams == big.volume.total-big.volume.remaining)
 	if DisplayServer.get_name() == "headless":
 		OS.delay_msec(850)
 	print("PASS art")

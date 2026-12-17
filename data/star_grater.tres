@@ -1,0 +1,18 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://data/constellation.gd" id="1"]
+[ext_resource type="Texture2D" path="res://data/icons/grater.svg" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "grater"
+title = "Rallador"
+description = "Mantén R para rallar el queso ya cortado. Mejora el lote, el ritmo y la movilidad."
+icon = ExtResource("2")
+tint = Color(1.0000, 0.6118, 0.7294, 1)
+atlas_position = Vector2(380, 141)
+center_id = "origin_grater"
+scope = "grater"
+tool_id = "grater"
+mastery = "rhythm"
+nodes = ["grate","prado_grate","aldea_grate","feria_grate","comarca_grate","cumbre_grate","fine","hopper","basket","aldea_master","glide","coast","rhythm"]

@@ -1,17 +1,21 @@
-[gd_resource type="Resource" script_class="Upgrade" format=3]
+[gd_resource type="Resource" script_class="Upgrade" format=3 uid="uid://dkcsnjsec687y"]
 
-[ext_resource type="Script" path="res://data/upgrade.gd" id="1"]
-[ext_resource type="Texture2D" path="res://data/icons/star.svg" id="2"]
+[ext_resource type="Script" uid="uid://tgmijunl7gri" path="res://data/upgrade.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cft2e6fioiayh" path="res://data/icons/star.svg" id="2"]
 
 [resource]
 script = ExtResource("1")
 id = "merchant"
 title = "Comerciante experto"
-description = "Cobra una prima por elaborar el queso."
+description = "Prima por cortado y rallado +5 %."
 icon = ExtResource("2")
-category = "Economía"
-position = Vector2(390, 544)
-base_cents = 40000
-dependencies = ["fair"]
-modifiers = {"processed_pct":10}
+category = "Elaborados"
+constellation = "commerce"
+scope = "commerce"
+track = "merchant"
+depth = 2
+position = Vector2(263, -27)
+base_cents = 21000
+dependencies = ["deli","fair"]
+modifiers = {"processed_pct":5}
 special = true

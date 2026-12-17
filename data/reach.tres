@@ -1,17 +1,21 @@
-[gd_resource type="Resource" script_class="Upgrade" format=3]
+[gd_resource type="Resource" script_class="Upgrade" format=3 uid="uid://bulglsaqe5ko1"]
 
-[ext_resource type="Script" path="res://data/upgrade.gd" id="1"]
-[ext_resource type="Texture2D" path="res://data/icons/reach.svg" id="2"]
+[ext_resource type="Script" uid="uid://tgmijunl7gri" path="res://data/upgrade.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://qh8y1o1ak4os" path="res://data/icons/reach.svg" id="2"]
 
 [resource]
 script = ExtResource("1")
 id = "reach"
 title = "Brazo largo"
-description = "Llega más lejos sin cambiar de posición."
+description = "Alcance +0,35 m."
 icon = ExtResource("2")
-category = "Fuerza"
-position = Vector2(-410, 136)
+category = "Alcance"
+constellation = "manual"
+scope = "hands"
+track = "reach"
+depth = 1
+position = Vector2(5, -146)
 base_cents = 150
-dependencies = ["power"]
+dependencies = []
 modifiers = {"reach_m":0.35}
 special = false

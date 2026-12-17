@@ -1,17 +1,21 @@
-[gd_resource type="Resource" script_class="Upgrade" format=3]
+[gd_resource type="Resource" script_class="Upgrade" format=3 uid="uid://dftuhh11dl7ik"]
 
-[ext_resource type="Script" path="res://data/upgrade.gd" id="1"]
-[ext_resource type="Texture2D" path="res://data/icons/power.svg" id="2"]
+[ext_resource type="Script" uid="uid://tgmijunl7gri" path="res://data/upgrade.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bcyuaxhkbx1oi" path="res://data/icons/power.svg" id="2"]
 
 [resource]
 script = ExtResource("1")
 id = "force"
 title = "Pulso de hierro"
-description = "Extrae porciones mayores con cada gesto."
+description = "+5 g por golpe con las manos."
 icon = ExtResource("2")
-category = "Fuerza"
-position = Vector2(-330, 544)
+category = "Presa"
+constellation = "manual"
+scope = "hands"
+track = "force"
+depth = 2
+position = Vector2(-114, 136)
 base_cents = 9000
-dependencies = ["depth"]
-modifiers = {"power_pct":80}
+dependencies = ["power"]
+modifiers = {"power_pct":50}
 special = false

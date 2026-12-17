@@ -48,6 +48,8 @@ func run() -> void:
 			debug_panel = child
 	assert(tree_ui.visible and not shop.visible)
 	var graph = tree_ui.graph
+	tree_ui.enter(p.stars.manual)
+	await frames(24)
 	var click := InputEventMouseButton.new()
 	click.button_index = MOUSE_BUTTON_LEFT
 	click.position = graph.global_position + graph.offset + power.position*graph.zoom
@@ -114,23 +116,27 @@ func run() -> void:
 	assert(not farmer.modal and panel.visible)
 	print("PASS shop and dependencies")
 	# Test the original kit here. Advanced chapters are covered by skills.gd.
+	var pending := p.TREE.items.filter(func(u): return not p.level(u.id))
+	while pending:
+		var n_before := pending.size()
+		for item in pending.duplicate():
+			if p.buy(item,wallet):
+				pending.erase(item)
+		assert(pending.size() < n_before)
 	for u in p.TREE.items:
-		if not p.level(u.id):
-			assert(p.buy(u,wallet))
 		var money := wallet.cents
 		assert(not p.buy(u,wallet) and wallet.cents == money)
 	assert(p.equip("hands"))
-	p.practice(5500)
 	assert(farmer.speed <= p.walk*1.35 and farmer.probe.tool.reach <= 4.2)
-	assert(farmer.probe.tool.interval >= .2 and farmer.probe.tool.power_g == 53)
-	assert(bag.capacity == 5000 and market.bonus_percent == 18 and market.processed_bonus == 18)
+	assert(farmer.probe.tool.interval >= .2 and farmer.probe.tool.power_g == 21)
+	assert(bag.capacity == 5000 and market.bonus_percent == 12 and market.processed_bonus == 9)
 	p.passive = {"power_pct":10}
 	p.temporary = {"power_pct":10}
-	p.robots = {"power_pct":10}
-	assert(p.stats().tool.power_g == 56)
+	p.automation = {"power_pct":10}
+	assert(p.stats().tool.power_g == 24)
 	p.passive.clear()
 	p.temporary.clear()
-	p.robots.clear()
+	p.automation.clear()
 	var key := InputEventKey.new()
 	key.physical_keycode = KEY_2
 	key.pressed = true
@@ -147,22 +153,23 @@ func run() -> void:
 	await frames(2)
 	assert(bag.amount(p.RAW) == 1800)
 	Input.action_press("process_cheese")
-	await frames(105)
+	await frames(ceil(2*t.seconds*60)+1)
 	Input.action_release("process_cheese")
-	assert(bag.amount(t.output) == 1200 and bag.grams == 1800)
+	assert(bag.amount(t.output) == 2*t.batch_g and bag.grams == 1800)
 	assert(p.equip("grater"))
 	Input.action_press("process_cheese")
-	await frames(73)
+	await frames(ceil(farmer.probe.tool.seconds*60)+1)
 	Input.action_release("process_cheese")
-	assert(bag.amount(p.RAW) == 600 and bag.amount(t.output) == 600)
-	assert(bag.amount(grater.tool.output) == 600 and bag.grams == 1800)
+	assert(bag.amount(p.RAW) == 1800-2*t.batch_g and bag.amount(t.output) == 2*t.batch_g-farmer.probe.tool.batch_g)
+	assert(bag.amount(grater.tool.output) == farmer.probe.tool.batch_g and bag.grams == 1800)
 	var before := wallet.cents
-	assert(market.sell(bag,wallet) == 6828)
-	assert(market.sell(bag,wallet) == 0 and wallet.cents == before+6828)
+	var quoted := market.value(bag)
+	assert(quoted > 1800 and market.sell(bag,wallet) == quoted)
+	assert(market.sell(bag,wallet) == 0 and wallet.cents == before+quoted)
 	print("PASS limits, modifiers, cut, grate and mixed sale")
 	debug_panel.open()
 	debug_panel.reset()
-	assert(p.hand_grams == 0 and farmer.probe.tool.power_g == 1)
+	assert(farmer.probe.tool.power_g == 1)
 	assert(p.levels.is_empty() and not p.earned and wallet.cents == 0 and bag.capacity == 100)
 	debug_panel.close()
 	print("PASS reset")

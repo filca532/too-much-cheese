@@ -7,11 +7,15 @@
 
 [resource]
 script = ExtResource("1")
-power_g = 24
-radius = 0.1
+power_g = 40
+strength_scale_g = 12
+radius = 0.116
 reach = 1.9
 interval = 0.45
 pattern = 2
+shaving = true
+scatter = 0.78
+resistance_factor = 0.55
 animation = &"knife"
 batch_g = 200
 seconds = 1.15

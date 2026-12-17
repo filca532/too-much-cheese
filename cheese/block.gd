@@ -7,6 +7,7 @@ signal traces
 const D = preload("res://data/world.gd")
 var block_id := ""
 var kind := ""
+var golden := false
 var locked := false
 var restored: CheeseVolume
 var pieces: Array[Vector3i] = []
@@ -44,6 +45,7 @@ var _elapsed := 0.0
 var _pending: Array[Vector3i] = []
 var _chunks: Dictionary[Vector3i, CheeseChunk] = {}
 @export var variety: ShaderMaterial = preload("res://art/emmental.tres")
+var flesh: ShaderMaterial
 var _skin: ShaderMaterial
 var _highlight := 0.0
 var _pulse: Tween
@@ -52,6 +54,8 @@ func _ready() -> void:
 	action = &"extract"
 	continuous = true
 	prompt = "Clic izq.   ·   Arrancar queso"
+	flesh = variety.duplicate()
+	flesh.set_shader_parameter("base_color",variety.get_shader_parameter("interior"))
 	_skin = variety.duplicate()
 	_skin.set_shader_parameter("extent", Vector3(dimensions)*voxel_size)
 	_prepare_block()
@@ -145,18 +149,22 @@ func progress() -> float:
 	return 1.0 - float(volume.remaining) / volume.total
 
 func use(point: Vector3, tool: HarvestTool, bag: Inventory, _wallet: Wallet) -> int:
+	golden = false
 	if not volume or locked:
 		return 0
-	var power := D.power(tool.power_g,kind,tool.pattern == HarvestTool.Pattern.SLICE) if kind else tool.power_g
+	var power := D.power(tool.power_g,kind,tool.resistance_factor) if kind else tool.power_g
 	var amount := volume.carve(to_local(point), tool, mini(power,bag.free_space()))
+	if amount:
+		_skin.set_shader_parameter("contact",to_local(point))
 	return _collect(amount,bag)
 
 func gather(eye: Vector3, tool: HarvestTool, bag: Inventory) -> int:
+	golden = false
 	if locked or not pieces or not tool.power_g:
 		return 0
 	var local := to_local(eye)
-	var near := pieces.filter(func(p): return local.distance_to((Vector3(p)+Vector3.ONE*.5)*voxel_size) <= 2.8)
-	var power := D.power(tool.power_g,kind,tool.pattern == HarvestTool.Pattern.SLICE)
+	var near := pieces.filter(func(p): return local.distance_to((Vector3(p)+Vector3.ONE*.5)*voxel_size) <= tool.gather_reach)
+	var power := D.power(tool.power_g,kind,tool.resistance_factor)
 	return _collect(volume.sweep(near,mini(power,bag.free_space())),bag)
 
 func _collect(amount: int, bag: Inventory) -> int:
@@ -166,9 +174,9 @@ func _collect(amount: int, bag: Inventory) -> int:
 		_locate()
 		removed.emit(amount)
 		focus(_highlight > 0.0)
-		_skin.set_shader_parameter("glow", 0.28)
+		_skin.set_shader_parameter("impulse", minf(.24,.09+.015*sqrt(amount)))
 		_pulse = create_tween()
-		_pulse.tween_property(_skin, "shader_parameter/glow", _highlight, 0.16)
+		_pulse.tween_property(_skin, "shader_parameter/impulse", 0.0, 0.16)
 		info_changed.emit()
 		if volume.remaining == 0 and stock_index == stock_count:
 			completed.emit()

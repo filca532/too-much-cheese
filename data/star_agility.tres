@@ -1,0 +1,18 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://data/constellation.gd" id="1"]
+[ext_resource type="Texture2D" path="res://data/icons/move.svg" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "agility"
+title = "Agilidad"
+description = "Muévete por los senderos y aprende a trabajar mientras caminas."
+icon = ExtResource("2")
+tint = Color(0.5569, 0.8314, 1.0000, 1)
+atlas_position = Vector2(380, -141)
+center_id = "origin_agility"
+scope = "global"
+tool_id = ""
+mastery = "stride"
+nodes = ["move","stride","run","dash","walk","balance","prado_walk","aldea_walk","feria_walk","comarca_walk","cumbre_walk"]

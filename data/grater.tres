@@ -1,8 +1,8 @@
-[gd_resource type="Resource" script_class="Upgrade" format=3]
+[gd_resource type="Resource" script_class="Upgrade" format=3 uid="uid://c47bsd5wwy0b"]
 
-[ext_resource type="Script" path="res://data/upgrade.gd" id="1"]
+[ext_resource type="Script" uid="uid://tgmijunl7gri" path="res://data/upgrade.gd" id="1"]
 [ext_resource type="Resource" path="res://tools/grater.tres" id="2"]
-[ext_resource type="Texture2D" path="res://data/icons/grater.svg" id="3"]
+[ext_resource type="Texture2D" uid="uid://bcuc7rb5ak34g" path="res://data/icons/grater.svg" id="3"]
 
 [resource]
 script = ExtResource("1")
@@ -11,6 +11,6 @@ title = "Rallador manual"
 description = "Mantén R para convertir el queso cortado en rallado. Solo procesa."
 icon = ExtResource("3")
 category = "Manual"
-base_cents = 45000
-dependencies = ["knife"]
+base_cents = 78000
+dependencies = Array[String](["knife"])
 tool = ExtResource("2")

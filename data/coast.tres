@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Upgrade" format=3]
+
+[ext_resource type="Script" path="res://data/upgrade.gd" id="1"]
+[ext_resource type="Texture2D" path="res://data/icons/clock.svg" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "coast"
+title = "Rallado en ruta"
+description = "Marcha al rallar +15 %."
+icon = ExtResource("2")
+category = "En marcha"
+constellation = "grater"
+scope = "grater"
+track = "coast"
+depth = 2
+position = Vector2(-128, 250)
+base_cents = 17200
+dependencies = ["glide"]
+modifiers = {"grate_move_pct":15}
+special = true

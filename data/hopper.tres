@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Upgrade" format=3]
+
+[ext_resource type="Script" path="res://data/upgrade.gd" id="1"]
+[ext_resource type="Texture2D" path="res://data/icons/grater.svg" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "hopper"
+title = "Boca ancha"
+description = "Cantidad por lote +100 g."
+icon = ExtResource("2")
+category = "Carga"
+constellation = "grater"
+scope = "grater"
+track = "hopper"
+depth = 1
+position = Vector2(137, -77)
+base_cents = 6200
+dependencies = []
+modifiers = {"batch_g":100}
+special = false

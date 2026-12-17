@@ -6,6 +6,7 @@ signal awarded(id: String)
 signal passive_acquired(id: String)
 const D = preload("res://data/world.gd")
 var p: Progression
+var legacy := false
 var left := {}
 var opened := {}
 var gifts := {}
@@ -34,7 +35,7 @@ var active := "farm"
 func _init(progress: Progression) -> void:
 	p = progress
 	for id in D.BLOCKS:
-		left[id] = D.BLOCKS[id].grams
+		left[id] = D.mass(id,legacy)
 	check()
 	p.purchased.connect(check)
 
@@ -43,7 +44,7 @@ func state(id: String) -> String:
 		return "Bloqueado"
 	if left[id] == 0:
 		return "Completado"
-	return "Disponible" if left[id] == D.BLOCKS[id].grams else "En curso"
+	return "Disponible" if left[id] == D.mass(id,legacy) else "En curso"
 
 func blocks(zone: String) -> Array:
 	return left.keys().filter(func(id): return D.BLOCKS[id].zone == zone)
@@ -55,7 +56,7 @@ func progress(zone: String) -> float:
 	var ids := blocks(zone)
 	var total := 0.0
 	for id in ids:
-		total += 1.0-float(left[id])/D.BLOCKS[id].grams
+		total += 1.0-float(left[id])/D.mass(id,legacy)
 	return total/maxi(1,ids.size())
 
 func reason(rule: Dictionary, zone: String) -> String:

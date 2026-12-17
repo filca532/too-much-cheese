@@ -18,156 +18,207 @@
 script = ExtResource("skill")
 id = "aldea_grip"
 title = "Agarre envolvente"
-description = "Arranca porciones mayores con las manos y el cuchillo."
+description = "Fuerza +60 %."
 icon = ExtResource("power")
-category = "Fuerza"
-position = Vector2(-330, 1888)
+category = "Presa"
+constellation = "manual"
+scope = "hands"
+track = "power"
+depth = 1
 base_cents = 347000
-dependencies = ["prado_master"]
+dependencies = ["prado_grip"]
 modifiers = {"power_pct":60}
+special = false
 
 [sub_resource type="Resource" id="aldea_reach"]
 script = ExtResource("skill")
 id = "aldea_reach"
 title = "Borde lejano"
-description = "Llega más lejos al extraer queso con ambas herramientas."
+description = "Alcance +0,2 m."
 icon = ExtResource("reach")
-category = "Fuerza"
-position = Vector2(-330, 2048)
+category = "Alcance"
+constellation = "manual"
+scope = "hands"
+track = "reach"
+depth = 1
 base_cents = 484000
-dependencies = ["aldea_grip"]
+dependencies = ["prado_reach"]
 modifiers = {"reach_m":0.2}
+special = false
 
 [sub_resource type="Resource" id="aldea_blade"]
 script = ExtResource("skill")
 id = "aldea_blade"
 title = "Hoja ancha"
-description = "Extrae más masa y profundiza el corte del cuchillo."
+description = "Profundidad de la lámina +10 %. Fuerza +25 %."
 icon = ExtResource("knife")
-category = "Fuerza"
-position = Vector2(-330, 2208)
+category = "Filo"
+constellation = "knife"
+scope = "knife"
+track = "depth"
+depth = 2
 base_cents = 671000
-dependencies = ["aldea_reach"]
+dependencies = ["prado_blade"]
 modifiers = {"depth_pct":10,"power_pct":25}
+special = true
 
 [sub_resource type="Resource" id="aldea_bag"]
 script = ExtResource("skill")
 id = "aldea_bag"
-title = "Alforjas"
-description = "Aumenta la capacidad compartida de la mochila."
+title = "Alforjas de reparto"
+description = "Capacidad +2000 g."
 icon = ExtResource("bag")
-category = "Transporte"
-position = Vector2(-110, 1888)
+category = "Bolsas"
+constellation = "transport"
+scope = "global"
+track = "bag8"
+depth = 5
 base_cents = 358000
-dependencies = ["prado_master"]
+dependencies = ["prado_bag"]
 modifiers = {"capacity_g":2000}
+special = true
 
 [sub_resource type="Resource" id="aldea_walk"]
 script = ExtResource("skill")
 id = "aldea_walk"
 title = "Paso seguro"
-description = "Avanza mientras mantienes R para cortar o rallar. La velocidad se calcula sobre la marcha normal."
+description = "Marcha al procesar +10 %."
 icon = ExtResource("move")
-category = "Transporte"
-position = Vector2(-110, 2048)
+category = "En marcha"
+constellation = "agility"
+scope = "global"
+track = "balance"
+depth = 2
 base_cents = 468000
-dependencies = ["aldea_bag"]
-modifiers = {"work_move_pct":20}
+dependencies = ["prado_walk"]
+modifiers = {"work_move_pct":10}
+special = true
 
 [sub_resource type="Resource" id="aldea_counter"]
 script = ExtResource("skill")
 id = "aldea_counter"
 title = "Puesto de camino"
-description = "Vende y abre los puestos desde más lejos."
+description = "Alcance en puestos +0,25 m."
 icon = ExtResource("discount")
-category = "Transporte"
-position = Vector2(-110, 2208)
+category = "Puestos"
+constellation = "transport"
+scope = "global"
+track = "counter"
+depth = 1
 base_cents = 627000
-dependencies = ["aldea_walk"]
+dependencies = ["prado_counter"]
 modifiers = {"counter_m":0.25}
+special = false
 
 [sub_resource type="Resource" id="aldea_cut"]
 script = ExtResource("skill")
 id = "aldea_cut"
 title = "Láminas iguales"
-description = "Acorta el tiempo de cada lote de corte."
+description = "Velocidad de corte +25 %."
 icon = ExtResource("knife")
-category = "Agilidad"
-position = Vector2(110, 1888)
+category = "Corte"
+constellation = "knife"
+scope = "knife"
+track = "cut"
+depth = 1
 base_cents = 330000
-dependencies = ["prado_master"]
+dependencies = ["prado_cut"]
 modifiers = {"cut_pct":25}
+special = false
 
 [sub_resource type="Resource" id="aldea_grate"]
 script = ExtResource("skill")
 id = "aldea_grate"
 title = "Rallado continuo"
-description = "Termina antes cada lote de queso rallado."
+description = "Velocidad de rallado +25 %."
 icon = ExtResource("grater")
-category = "Agilidad"
-position = Vector2(110, 2048)
+category = "Cadencia"
+constellation = "grater"
+scope = "grater"
+track = "grate"
+depth = 1
 base_cents = 446000
-dependencies = ["aldea_cut"]
+dependencies = ["prado_grate"]
 modifiers = {"grate_pct":25}
+special = false
 
 [sub_resource type="Resource" id="aldea_batch"]
 script = ExtResource("skill")
 id = "aldea_batch"
 title = "Bandeja de servicio"
-description = "Procesa más gramos por lote con ambos utensilios."
+description = "Cantidad por lote +100 g."
 icon = ExtResource("clock")
-category = "Agilidad"
-position = Vector2(110, 2208)
+category = "Corte"
+constellation = "knife"
+scope = "knife"
+track = "artisan"
+depth = 2
 base_cents = 649000
-dependencies = ["aldea_grate"]
+dependencies = ["prado_batch"]
 modifiers = {"batch_g":100}
+special = true
 
 [sub_resource type="Resource" id="aldea_sale"]
 script = ExtResource("skill")
 id = "aldea_sale"
 title = "Clientela fija"
-description = "Mejora el precio de los tres tipos de queso."
+description = "Precio de venta +2 %."
 icon = ExtResource("sale")
-category = "Economía"
-position = Vector2(330, 1888)
+category = "Ventas"
+constellation = "commerce"
+scope = "commerce"
+track = "trade"
+depth = 2
 base_cents = 385000
-dependencies = ["prado_master"]
-modifiers = {"sale_pct":5}
+dependencies = ["prado_sale"]
+modifiers = {"sale_pct":2}
+special = true
 
 [sub_resource type="Resource" id="aldea_quality"]
 script = ExtResource("skill")
 id = "aldea_quality"
 title = "Surtido de casa"
-description = "Cobra más por el queso cortado y rallado."
+description = "Prima por cortado y rallado +2 %."
 icon = ExtResource("cheese")
-category = "Economía"
-position = Vector2(330, 2048)
+category = "Elaborados"
+constellation = "commerce"
+scope = "commerce"
+track = "deli"
+depth = 1
 base_cents = 523000
-dependencies = ["aldea_sale"]
-modifiers = {"processed_pct":7}
+dependencies = ["prado_quality"]
+modifiers = {"processed_pct":2}
+special = false
 
 [sub_resource type="Resource" id="aldea_order"]
 script = ExtResource("skill")
 id = "aldea_order"
 title = "Pedido vecinal"
-description = "Gana una prima en toda la venta si llenas la mochila, incluso con una mezcla."
+description = "Prima con la mochila llena +2 %."
 icon = ExtResource("bag")
-category = "Economía"
-position = Vector2(330, 2208)
+category = "Entrega"
+constellation = "commerce"
+scope = "commerce"
+track = "full"
+depth = 1
 base_cents = 682000
-dependencies = ["aldea_quality"]
-modifiers = {"full_pct":6}
+dependencies = ["prado_order"]
+modifiers = {"full_pct":2}
+special = false
 
 [sub_resource type="Resource" id="aldea_master"]
 script = ExtResource("skill")
 id = "aldea_master"
 title = "Proveedor de la aldea"
-description = "Añade espacio para procesar porciones mayores en cada tanda."
+description = "Cantidad por lote +150 g."
 icon = ExtResource("star")
-category = "Maestría"
-position = Vector2(0, 2368)
+category = "Carga"
+constellation = "grater"
+scope = "grater"
+track = "basket"
+depth = 2
 base_cents = 1155000
-dependencies = ["aldea_blade","aldea_counter","aldea_batch","aldea_order"]
+dependencies = ["basket"]
 modifiers = {"batch_g":150}
 special = true
 

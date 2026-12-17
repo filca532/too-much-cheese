@@ -126,25 +126,23 @@ func _ready() -> void:
 	_stock.offset_bottom = -64
 
 func _input(event: InputEvent) -> void:
-	if event.is_action_pressed(&"input_info") and not _player.modal:
+	if OS.is_debug_build() and event.is_action_pressed(&"input_info") and not _player.modal:
 		_info.visible = not _info.visible
 
 func _process(_delta: float) -> void:
 	if not _player:
 		return
 	var t := _player.probe.tool
+	var action := "Mantén clic" if _player.probe.continuous_enabled else "Clic"
 	if t.batch_g > 0 and not _bag.amount(t.source):
-		_stock.text = "Necesitas queso cortado   ·   2 para cortar" if not t.power_g else "Mantén clic para extraer queso bruto"
+		_stock.text = "Necesitas queso cortado   ·   2 para cortar" if not t.power_g else action+" para extraer queso bruto"
 	elif t.batch_g > 0:
 		_stock.text = "Mantén R   ·   %s → %s   ·   %d %% " % [t.source.processing,t.output.processing,100*_player.processing/t.seconds]
 	else:
-		var hint := "Mantén clic para extraer   ·   E en los puestos"
+		var hint := action+" para extraer   ·   E en los puestos"
 		if _bag.free_space() > 0 and not (_target is SaleStall):
-			var total := _player.progress.hand_grams
-			var level := t.practice_bonus(total)+1
-			if level <= t.practice_thresholds_g.size():
-				var left := t.practice_thresholds_g[level-1]-total
-				hint = "Mantén clic   ·   Nivel %d   ·   %s más para %s por golpe" % [level,mass(left),mass(t.power_g+1)]
+			if not _player.hold_unlocked:
+				hint = "%d g por golpe   ·   Completa el Cheddar para mantener el clic" % t.power_g
 		_stock.text = hint
 	if not _info.visible:
 		return
@@ -162,7 +160,7 @@ func bind(player: Farmer, market: Market) -> void:
 	player.wallet.changed.connect(_balance)
 	player.probe.focused.connect(_focus)
 	player.probe.harvested.connect(_pickup)
-	market.sold.connect(_sale)
+	market.completed.connect(_sale)
 	_inventory(_bag.grams,_bag.capacity)
 	_balance(player.wallet.cents)
 
@@ -175,10 +173,15 @@ static func mass(grams: int) -> String:
 
 func _money(cents: int) -> String:
 	@warning_ignore("integer_division")
-	return "%d,%02d €" % [cents / 100, cents % 100]
+	var euros := str(cents / 100)
+	for i in range(euros.length()-3,0,-3):
+		euros = euros.insert(i,".")
+	return "%s,%02d €" % [euros, cents % 100]
 
 func _balance(cents: int) -> void:
 	_cash.text = _money(cents)
+	var width := _cash.get_theme_default_font().get_string_size(_cash.text,HORIZONTAL_ALIGNMENT_LEFT,-1,26).x
+	_cash.add_theme_font_size_override("font_size",mini(26,floori(26*184/maxf(1,width))))
 
 func _inventory(amount: int, capacity: int) -> void:
 	_weight.text = "%s  /  %s" % [mass(amount),mass(capacity)]
@@ -237,23 +240,39 @@ func _update_target() -> void:
 			_meter.value = _target.progress()*100
 			_meter.show()
 
-func _pickup(tool: HarvestTool, _point: Vector3, amount: int) -> void:
+var sale_hint := ""
+var streak := 0
+var last_pickup := -1.0
+
+func _pickup(_tool: HarvestTool, _point: Vector3, amount: int) -> void:
+	var now: float = get_parent().world.seconds
+	streak = streak+amount if now-last_pickup < .82 else amount
+	last_pickup = now
 	var text := "+" + mass(amount)
-	if _player.progress.equipped == "hands" and tool.practice_bonus(_player.progress.hand_grams) > tool.practice_bonus(_player.progress.hand_grams-amount):
-		text += "   ·   ¡Más práctica!   %s por golpe" % mass(_player.probe.tool.power_g)
+	if streak > amount:
+		text += "   ·   Serie de "+mass(streak)
 	if _target and _target.progress() == 1.0:
 		text += "   ·   ¡Bloque completado!"
 	_show_notice(text, 1.0)
 
-func _sale(proceeds: int) -> void:
-	var message := "+ " + _money(proceeds)
+func _sale(sale: Market.Sale) -> void:
+	if sale.origin != Market.Sale.Origin.MANUAL:
+		return
+	streak = 0
+	sale_hint = ""
 	var p := _player.progress
 	var power := p.find("power")
 	if power and p.available(power) and _player.wallet.cents >= p.price(power):
-		message += "   ·   Mejora tu agarre en el puesto verde"
+		sale_hint = "Mejora tu agarre en el puesto verde"
 	elif p.find("bag") and p.available(p.find("bag")) and _player.wallet.cents >= p.find("bag").base_cents:
-		message += "   ·   Amplía la mochila en el puesto verde"
-	_show_notice(message,2.5)
+		sale_hint = "Amplía la mochila en el puesto verde"
+
+func sale_presenting(active: bool) -> void:
+	_prompt.visible = not active or not (_target is SaleStall and not _target.is_shop and not _bag.grams)
+	if not active and sale_hint:
+		if _target is SaleStall and not _target.is_shop and not _bag.grams:
+			_show_notice(sale_hint,2.5)
+		sale_hint = ""
 
 func _show_notice(text: String, hold: float) -> void:
 	if _fade:
@@ -274,7 +293,7 @@ func guide(point: Vector3, distance: float) -> void:
 	var direction := "Gira a la derecha" if local.x > 0 else "Gira a la izquierda"
 	if local.z < 0 and absf(local.x) < -local.z*.4:
 		direction = "Abajo" if local.y < -.35 else "Arriba" if local.y > .35 else "Delante"
-	var hint := "Acércate" if distance > 2.8 else "Mantén F para recoger"
+	var hint := "Acércate" if distance > _player.probe.tool.gather_reach else "Mantén F para recoger"
 	if not _player.probe.tool.power_g:
 		hint = "Equipa las manos con 1"
 	elif not _bag.free_space():
@@ -303,10 +322,6 @@ func banner(title: String, detail: String, icon: String) -> void:
 	text.add_theme_font_size_override("font_size",19)
 	panel.size = panel.get_combined_minimum_size()+Vector2(32,16)
 	panel.position.x = (get_viewport().get_visible_rect().size.x-panel.size.x)*.5
-	var sound := AudioStreamPlayer.new()
-	panel.add_child(sound)
-	sound.stream = Tones.note(540,1480,.72)
-	sound.play()
 	var tween := panel.create_tween()
 	tween.tween_property(panel,"position:y",32,.42).from(-140).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
 	tween.tween_interval(3)

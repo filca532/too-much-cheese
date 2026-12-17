@@ -11,10 +11,10 @@ func _ready() -> void:
 			sphere.rings = 3
 			var arrays := sphere.get_mesh_arrays()
 			var points: PackedVector3Array = arrays[Mesh.ARRAY_VERTEX]
-			var scale_m := Vector3(0.042, 0.016+i*0.003, 0.052-i*0.006)
+			var scale_m: Vector3 = [Vector3(.009,.007,.01),Vector3(.014,.007,.068),Vector3(.051,.031,.042)][i]
 			for j in points.size():
 				var p := points[j]
-				var wobble := 1.0 + 0.16*sin(p.dot(Vector3(5, 3, 7))+float(i)*2.1)
+				var wobble := 1.0 + 0.31*sin(p.dot(Vector3(5, 3, 7))+float(i)*2.1)
 				points[j] = p*scale_m*wobble
 			arrays[Mesh.ARRAY_VERTEX] = points
 			var fragment := ArrayMesh.new()
@@ -22,16 +22,20 @@ func _ready() -> void:
 			fragment.surface_set_material(0, material)
 			fragments.append(fragment)
 	mesh = fragments.pick_random()
-	# Three short cream strokes expand with the burst.
-	var marks := Node3D.new()
-	add_child(marks)
-	for i in 3:
-		var ray := Node3D.new()
-		marks.add_child(ray)
-		ray.rotation.z = (i-1)*.92
-		var stroke := Geometry.box(ray, Vector3.UP*.105, Vector3(.009,.058,.009), Geometry.P.CLOUD)
-		stroke.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
-	marks.scale = Vector3.ONE*.2
-	var tween := create_tween()
-	tween.tween_property(marks,"scale",Vector3.ONE,.085)
-	tween.tween_callback(marks.hide)
+	var fade := Curve.new()
+	fade.add_point(Vector2(0,1))
+	fade.add_point(Vector2(.55,.94))
+	fade.add_point(Vector2(1,0))
+	scale_amount_curve = fade
+
+func fire(origin: Vector3, material: Material, shape: int, count: int, strength: float) -> void:
+	global_position = origin
+	mesh = fragments[shape]
+	material_override = material
+	amount = count
+	lifetime = .32 if shape == 0 else .44
+	initial_velocity_min = strength*.5
+	initial_velocity_max = strength*1.65
+	gravity = Vector3.DOWN*(3 if shape == 0 else 8)
+	restart()
+	emitting = true

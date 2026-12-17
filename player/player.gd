@@ -19,22 +19,42 @@ var progress: Progression
 var modal := false
 var processing := 0.0
 var work_move := 0.0
+var hold_unlocked := false
+var settings := {"bob":1.0,"shake":.55,"motion":1.0,"particles":1.0,"effects":.75,"ambient":.45,"mouse":1.0,"hold":true}
+var kick := 0.0
+var impact := 1.0
 var _phase := 0.0
 var controls_active := true
 var last_motion_ms: int = -1
 
 func _ready() -> void:
+	var config := ConfigFile.new()
+	if not get_tree().get_script() and config.load("user://sensaciones.cfg") == OK:
+		for key in settings:
+			var value = config.get_value("feel",key,settings[key])
+			if typeof(value) == typeof(settings[key]):
+				settings[key] = value if key == "hold" else clampf(value,.1 if key == "mouse" else 0,2 if key == "mouse" else 1)
+	apply_settings()
+	probe.harvested.connect(func(_t, _pos, n): kick = minf(1.0,sqrt(n/50.0))*impact)
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 	probe.add_exception(self)
 	probe.bag = bag
 	probe.wallet = wallet
 	progress = Progression.new(bag.capacity, speed, sprint_speed)
-	probe.harvested.connect(func(_tool: HarvestTool, _point: Vector3, amount: int):
-		if progress.equipped == "hands":
-			progress.practice(amount))
 	probe.harvested.connect($Camera/Hands.play)
 	progress.updated.connect(refresh)
 	refresh()
+
+func apply_settings(save := false) -> void:
+	probe.continuous_enabled = hold_unlocked and settings.hold
+	$Camera/Hands.settings = settings
+	$Camera/Hands.foley.effects = settings.effects
+	$Camera/Hands.foley.air.volume_db = linear_to_db(maxf(.00001,settings.ambient)) - 14
+	if save:
+		var config := ConfigFile.new()
+		for key in settings:
+			config.set_value("feel",key,settings[key])
+		config.save("user://sensaciones.cfg")
 
 func refresh() -> void:
 	var s := progress.stats()
@@ -80,8 +100,8 @@ func _input(event: InputEvent) -> void:
 		if movement == Vector2.ZERO:
 			return
 		last_motion_ms = Time.get_ticks_msec()
-		rotate_y(-movement.x * sensitivity)
-		camera.rotation.x = clampf(camera.rotation.x - movement.y * sensitivity, -1.53, 1.53)
+		rotate_y(-movement.x * sensitivity * settings.mouse)
+		camera.rotation.x = clampf(camera.rotation.x - movement.y * sensitivity * settings.mouse, -1.53, 1.53)
 
 func _physics_process(delta: float) -> void:
 	var t := probe.tool
@@ -89,7 +109,10 @@ func _physics_process(delta: float) -> void:
 	probe.input_enabled = controls_active and not working
 	if working:
 		if processing == 0:
-			$Camera/Hands.work(t)
+			for item in bag.contents():
+				if item.processing == t.source.processing:
+					$Camera/Hands.work(t,str(item.variety))
+					break
 		processing += delta
 		if processing + .00001 >= t.seconds:
 			bag.process_batch(t)
@@ -117,4 +140,6 @@ func _physics_process(delta: float) -> void:
 		var travel := get_real_velocity().length()
 		_phase += travel * delta * bob_frequency
 		offset = sin(_phase) * bob_amplitude * minf(travel / speed, 1.0)
-	camera.position.y = lerpf(camera.position.y, eye_height + offset, 1.0 - exp(-18.0 * delta))
+	camera.position.y = lerpf(camera.position.y, eye_height + offset * settings.bob, 1.0 - exp(-18.0 * delta))
+	kick = move_toward(kick,0,delta*6)
+	camera.v_offset = .009*kick*sin(kick*5.0)*settings.shake

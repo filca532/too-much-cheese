@@ -15,3 +15,8 @@ extends Resource
 @export var dependencies: Array[String] = []
 @export var special := false
 @export var tool: HarvestTool
+
+@export var constellation: String
+@export var scope: String
+@export var track: String
+@export var depth: int

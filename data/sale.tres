@@ -1,17 +1,21 @@
-[gd_resource type="Resource" script_class="Upgrade" format=3]
+[gd_resource type="Resource" script_class="Upgrade" format=3 uid="uid://hn4i3x5o8dbn"]
 
-[ext_resource type="Script" path="res://data/upgrade.gd" id="1"]
-[ext_resource type="Texture2D" path="res://data/icons/sale.svg" id="2"]
+[ext_resource type="Script" uid="uid://tgmijunl7gri" path="res://data/upgrade.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cu7g3tqmp5ugc" path="res://data/icons/sale.svg" id="2"]
 
 [resource]
 script = ExtResource("1")
 id = "sale"
 title = "Trato justo"
-description = "Mejora la tarifa de todos los quesos."
+description = "Precio de venta +6 %."
 icon = ExtResource("2")
-category = "Economía"
-position = Vector2(330, 0)
-base_cents = 80
+category = "Ventas"
+constellation = "commerce"
+scope = "commerce"
+track = "sale"
+depth = 1
+position = Vector2(-130, -81)
+base_cents = 150
 dependencies = []
 modifiers = {"sale_pct":6}
 special = false

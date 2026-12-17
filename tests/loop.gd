@@ -104,21 +104,25 @@ func run() -> void:
 	assert(player.bag.grams == 1)
 	assert(farm.get_node("HUD")._progress.text.contains("624 g"))
 	await capture("grab")
-	await frames(20)
-	assert(player.bag.grams == 2 and large.volume.total-large.volume.remaining == 2)
-	print("PASS hands 1 g per hit")
+	await frames(50)
+	assert(player.bag.grams == 1 and large.volume.total-large.volume.remaining == 1)
+	Input.action_release("extract")
+	print("PASS hands 1 g, no repeat while locked")
 	for i in 125:
 		if player.bag.free_space() == 0:
 			break
 		player.position.x = -.18 + (i%10)*.04
 		player.camera.rotation.x = -.02 * (i/10 % 6)
-		await frames(31)
+		await frames(1)
+		Input.action_press("extract")
+		await frames(30)
+		Input.action_release("extract")
 		while large.updating():
 			OS.delay_msec(1)
 			await process_frame
 	Input.action_release("extract")
 	assert(player.bag.grams == 100 and large.volume.total-large.volume.remaining == 100)
-	assert(player.progress.hand_grams == 100 and player.probe.tool.power_g == 10)
+	assert(player.probe.tool.power_g == 1)
 	assert(farm.get_node("HUD")._full.visible)
 	print("PASS fill")
 	await capture("carved")
@@ -135,6 +139,13 @@ func run() -> void:
 		Input.action_release("interact")
 		await frames(3)
 	assert(player.wallet.cents == 100 and player.bag.grams == 0)
+	# Two more full loads now fund both starter skills.
+	for trip in 2:
+		while player.bag.free_space():
+			var cell := large.volume.fragments().front() as Vector3i
+			var point := large.to_global((Vector3(cell)+Vector3.ONE*.5)*large.voxel_size)
+			assert(large.use(point,player.probe.tool,player.bag,null) > 0)
+		assert(stall.market.sell(player.bag,player.wallet) == 100)
 	var store: SaleStall = farm.get_node("Shop")
 	await walk_to(store.to_global(Vector3(0,0,2.15)))
 	player.rotation = store.rotation
@@ -149,15 +160,16 @@ func run() -> void:
 		if child.get_script() == preload("res://ui/skills.gd"):
 			child.select(player.progress.find("power"))
 			child.transact(player.progress.find("power"))
-			assert(player.probe.tool.power_g == 11 and player.wallet.cents == 50)
+			assert(player.probe.tool.power_g == 2 and player.wallet.cents == 240)
 			child.select(player.progress.find("bag"))
 			child.transact(player.progress.find("bag"))
 			child.close()
-	assert(player.bag.capacity == 150 and player.wallet.cents == 0)
+	assert(player.bag.capacity == 150 and player.wallet.cents == 120)
 	print("PASS sale and first upgrade")
 	# Equip the late manual kit to clear the small block in one load.
 	assert(small.locked)
-	farm.world.unlock("mill")
+	assert(farm.world.remove("meadow",farm.world.left.meadow))
+	assert(not player.probe.continuous_enabled)
 	for u in player.progress.TREE.items:
 		player.progress.levels[u.id] = 1
 	assert(player.progress.equip("knife"))
@@ -189,7 +201,11 @@ func run() -> void:
 	await frames(3)
 	assert(not is_instance_valid(small) and player.bag.grams == total)
 	assert(farm.get_node("HUD")._progress.text.is_empty())
-	print("PASS complete ",total)
+	assert(not player.hold_unlocked and not player.probe.continuous_enabled)
+	assert(farm.world.remove("hay",farm.world.left.hay))
+	assert(player.hold_unlocked and player.probe.continuous_enabled)
+	print("PASS Gouda ",total," g stays locked, Cheddar unlocks continuous extraction")
+	await frames(40)
 	# The dummy mixer follows wall time even when physics runs accelerated.
 	OS.delay_msec(850)
 	await frames(10)

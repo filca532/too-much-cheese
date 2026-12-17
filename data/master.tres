@@ -1,17 +1,21 @@
-[gd_resource type="Resource" script_class="Upgrade" format=3]
+[gd_resource type="Resource" script_class="Upgrade" format=3 uid="uid://cl8qs28ra622i"]
 
-[ext_resource type="Script" path="res://data/upgrade.gd" id="1"]
-[ext_resource type="Texture2D" path="res://data/icons/star.svg" id="2"]
+[ext_resource type="Script" uid="uid://tgmijunl7gri" path="res://data/upgrade.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cft2e6fioiayh" path="res://data/icons/star.svg" id="2"]
 
 [resource]
 script = ExtResource("1")
 id = "master"
-title = "Maestro quesero"
-description = "Domina los cuatro oficios y procesa grandes porciones."
+title = "Maestro del filo"
+description = "Cantidad por lote +200 g. Fuerza +60 %."
 icon = ExtResource("2")
-category = "Agilidad"
-position = Vector2(0, 1088)
+category = "Acero"
+constellation = "knife"
+scope = "knife"
+track = "master"
+depth = 3
+position = Vector2(56, 241)
 base_cents = 190000
-dependencies = ["giant","bag8","rhythm","merchant"]
-modifiers = {"batch_g":200,"power_pct":115}
+dependencies = ["steel","artisan"]
+modifiers = {"batch_g":200,"power_pct":60}
 special = true

@@ -42,7 +42,36 @@
 [ext_resource type="Resource" path="res://data/comarca.tres" id="comarca"]
 [ext_resource type="Resource" path="res://data/cumbre.tres" id="cumbre"]
 
+[ext_resource type="Resource" path="res://data/star_manual.tres" id="star_manual"]
+[ext_resource type="Resource" path="res://data/star_transport.tres" id="star_transport"]
+[ext_resource type="Resource" path="res://data/star_agility.tres" id="star_agility"]
+[ext_resource type="Resource" path="res://data/star_commerce.tres" id="star_commerce"]
+[ext_resource type="Resource" path="res://data/star_knife.tres" id="star_knife"]
+[ext_resource type="Resource" path="res://data/star_grater.tres" id="star_grater"]
+[ext_resource type="Resource" path="res://data/area.tres" id="area"]
+[ext_resource type="Resource" path="res://data/gather.tres" id="gather"]
+[ext_resource type="Resource" path="res://data/sweep.tres" id="sweep"]
+[ext_resource type="Resource" path="res://data/counter.tres" id="counter"]
+[ext_resource type="Resource" path="res://data/porter.tres" id="porter"]
+[ext_resource type="Resource" path="res://data/run.tres" id="run"]
+[ext_resource type="Resource" path="res://data/dash.tres" id="dash"]
+[ext_resource type="Resource" path="res://data/walk.tres" id="walk"]
+[ext_resource type="Resource" path="res://data/balance.tres" id="balance"]
+[ext_resource type="Resource" path="res://data/full.tres" id="full"]
+[ext_resource type="Resource" path="res://data/reserve.tres" id="reserve"]
+[ext_resource type="Resource" path="res://data/edge.tres" id="edge"]
+[ext_resource type="Resource" path="res://data/wide.tres" id="wide"]
+[ext_resource type="Resource" path="res://data/slice.tres" id="slice"]
+[ext_resource type="Resource" path="res://data/clean.tres" id="clean"]
+[ext_resource type="Resource" path="res://data/steel.tres" id="steel"]
+[ext_resource type="Resource" path="res://data/fine.tres" id="fine"]
+[ext_resource type="Resource" path="res://data/hopper.tres" id="hopper"]
+[ext_resource type="Resource" path="res://data/basket.tres" id="basket"]
+[ext_resource type="Resource" path="res://data/glide.tres" id="glide"]
+[ext_resource type="Resource" path="res://data/coast.tres" id="coast"]
+
 [resource]
 script = ExtResource("1")
+constellations = Array[Resource]([ExtResource("star_manual"), ExtResource("star_transport"), ExtResource("star_agility"), ExtResource("star_commerce"), ExtResource("star_knife"), ExtResource("star_grater")])
 chapters = Array[Resource]([ExtResource("prado"), ExtResource("aldea"), ExtResource("feria"), ExtResource("comarca"), ExtResource("cumbre")])
-items = Array[ExtResource("2")]([ExtResource("power"), ExtResource("reach"), ExtResource("press"), ExtResource("expert"), ExtResource("depth"), ExtResource("force"), ExtResource("giant"), ExtResource("bag"), ExtResource("move"), ExtResource("stride"), ExtResource("bag2"), ExtResource("bag3"), ExtResource("bag4"), ExtResource("bag5"), ExtResource("bag6"), ExtResource("bag7"), ExtResource("bag8"), ExtResource("speed"), ExtResource("tempo"), ExtResource("swift"), ExtResource("filo"), ExtResource("grate"), ExtResource("artisan"), ExtResource("rhythm"), ExtResource("sale"), ExtResource("discount"), ExtResource("trade"), ExtResource("deli"), ExtResource("fair"), ExtResource("merchant"), ExtResource("master"), ExtResource("knife"), ExtResource("grater")])
+items = Array[ExtResource("2")]([ExtResource("power"), ExtResource("reach"), ExtResource("press"), ExtResource("expert"), ExtResource("depth"), ExtResource("force"), ExtResource("giant"), ExtResource("bag"), ExtResource("move"), ExtResource("stride"), ExtResource("bag2"), ExtResource("bag3"), ExtResource("bag4"), ExtResource("bag5"), ExtResource("bag6"), ExtResource("bag7"), ExtResource("bag8"), ExtResource("speed"), ExtResource("tempo"), ExtResource("swift"), ExtResource("filo"), ExtResource("grate"), ExtResource("artisan"), ExtResource("rhythm"), ExtResource("sale"), ExtResource("discount"), ExtResource("trade"), ExtResource("deli"), ExtResource("fair"), ExtResource("merchant"), ExtResource("master"), ExtResource("knife"), ExtResource("grater"), ExtResource("area"), ExtResource("gather"), ExtResource("sweep"), ExtResource("counter"), ExtResource("porter"), ExtResource("run"), ExtResource("dash"), ExtResource("walk"), ExtResource("balance"), ExtResource("full"), ExtResource("reserve"), ExtResource("edge"), ExtResource("wide"), ExtResource("slice"), ExtResource("clean"), ExtResource("steel"), ExtResource("fine"), ExtResource("hopper"), ExtResource("basket"), ExtResource("glide"), ExtResource("coast")])

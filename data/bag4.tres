@@ -7,10 +7,13 @@
 script = ExtResource("1")
 id = "bag4"
 title = "Bolsa doble"
-description = "Transporta hasta 600 g por viaje."
+description = "Capacidad +200 g."
 icon = ExtResource("2")
-category = "Transporte"
-position = Vector2(-165, 408)
+category = "Bolsas"
+constellation = "transport"
+scope = "global"
+track = "bag3"
+depth = 2
 base_cents = 540
 dependencies = ["bag3"]
 modifiers = {"capacity_g":200}
