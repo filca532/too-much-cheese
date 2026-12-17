@@ -33,6 +33,8 @@ func run() -> void:
 	await capture("manual")
 	key(KEY_ENTER)
 	assert(p.level("power"))
+	assert(panel.graph.current == p.find("prado_grip"))
+	assert(panel.purchase.disabled and not p.level("prado_grip"))
 	key(KEY_ESCAPE)
 	assert(not panel.graph.star and panel.visible)
 	assert(p.stats(null,"knife").tool.power_g == 40)
@@ -69,6 +71,7 @@ func run() -> void:
 				assert(before != preview,skill.id)
 				var money := wallet.cents
 				panel.transact(skill)
+				assert(panel.graph.current == panel.graph.active(skill))
 				assert(wallet.cents == money-skill.base_cents)
 				assert(not p.buy(skill,wallet) and panel.values(null) == preview)
 				pending.erase(id)

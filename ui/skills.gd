@@ -218,7 +218,7 @@ func refresh() -> void:
 	if ranks.size() > 1:
 		for rank: Upgrade in ranks:
 			if rank != u and p.shown(rank):
-				button(details,("Ver   " if p.level(rank.id) else "Siguiente   ")+rank.title,select.bind(rank))
+				button(details,"Ver   "+rank.title,select.bind(rank))
 
 func values(extra: Upgrade) -> Dictionary:
 	var s := p.stats(extra,"hands")
@@ -263,6 +263,7 @@ func transact(u: Upgrade) -> void:
 			if p.shown(skill):
 				revealed.append(skill.id)
 		graph.celebrate(revealed)
+		graph.current = graph.active(u)
 		notice.text = u.title+"   ·   "+u.description
 		if feedback:
 			feedback.kill()
